@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "taskId": "AX-P09-04",
+  "commit": "5f329d715680a0820e3fd9c038d71f337df697e3",
+  "files": {
+    "commands.log": "19277936381655642b5c1542ee844f27a1b738759d4799c56512ebcc709ae82f",
+    "implementation.md": "e089f7ae5b8fb77832a60e4a759595cf423367e0bc14258baefb79863d72ec7e",
+    "observed-results.json": "88656675dbf92209070ba2290db879a92848005fae9ea520f09cafa58298c9cc",
+    "request.md": "5128ead6fb31ae8d61d6f54d6c10388f46255a4eafdb95c2e1fb78e157ffe22a",
+    "conclusion.md": "67cbfab47b2b8952a6bf5419ccd43ead0da55d93b47d3403308766d66b1a23c9"
+  },
+  "evidenceIndex": [
+    "src/main/java/vn/edu/dlu/autograderx/application/RubricEngine.java",
+    "src/main/java/vn/edu/dlu/autograderx/cli/GradeCommand.java"
+  ],
+  "researchDataObserved": false
+}

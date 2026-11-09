@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "taskId": "AX-P00-02",
+  "commit": "5f329d715680a0820e3fd9c038d71f337df697e3",
+  "files": {
+    "commands.log": "ac0f4601d42681261a546f1391b646b4031c342896f2361b16874ec4827fc3a3",
+    "implementation.md": "651dc668d9a515098d2e49d5d729c6ec2065ca1b714f663665a745c1f29240b6",
+    "observed-results.json": "372b72b802e388326be9eda50a40355bcb0be72b6de5ede306bbc3bfbe413d25",
+    "request.md": "421ec78244c0884e6f236d0ddfbf1f942077ef34fd59ed72b1d98addb61cc567",
+    "conclusion.md": "bc97a7f59a7c9b73f98a86379ee654ebe0a4484219262934792f9882afb974a6"
+  },
+  "evidenceIndex": [
+    "docs/baseline/baseline-audit.md",
+    "docs/baseline/static-findings.json"
+  ],
+  "researchDataObserved": false
+}

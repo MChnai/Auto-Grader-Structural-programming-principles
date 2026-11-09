@@ -1,0 +1,202 @@
+schemaVersion: 1
+id: T09_MAX_ADJACENT
+version: 1.0.0
+language: C++
+standard: c++17
+constraints:
+  minN: 0
+  maxN: 100000
+  minValue: -1000000000
+  maxValue: 1000000000
+limits:
+  timeMs: 5000
+  buildTimeMs: 30000
+  memoryMb: 256
+  pids: 32
+  outputBytes: 1000000
+  cpus: 1.0
+suite:
+  version: 1.0.0
+  approvalHash: 98a3ece0b3e2399aac1c510e0d0a38b66d0a15eaa1696fe5f383321faac293fe
+  approvedBy: AUTO_GENERATED_DEMO_VERIFIED_LOCAL_NOT_TEACHER_APPROVAL
+  tests:
+  - id: t01
+    input: '2
+
+      0 0
+
+      '
+    expected: '0
+
+      '
+    origin: FIXED
+    visibility: PUBLIC
+  - id: t02
+    input: '2
+
+      1 0
+
+      '
+    expected: '1
+
+      '
+    origin: FIXED
+    visibility: PUBLIC
+  - id: t03
+    input: '2
+
+      -1 0
+
+      '
+    expected: '1
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t04
+    input: '5
+
+      1 2 1 2 0
+
+      '
+    expected: '2
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t05
+    input: '3
+
+      -5 -2 -3
+
+      '
+    expected: '3
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t06
+    input: '3
+
+      -1 0 1
+
+      '
+    expected: '1
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t07
+    input: '3
+
+      7 7 7
+
+      '
+    expected: '0
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t08
+    input: '5
+
+      2 3 5 4 11
+
+      '
+    expected: '7
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t09
+    input: '3
+
+      0 0 0
+
+      '
+    expected: '0
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t10
+    input: '5
+
+      3 -1 2 -3 1
+
+      '
+    expected: '5
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t11
+    input: '20
+
+      0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19
+
+      '
+    expected: '1
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t12
+    input: '20
+
+      20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1
+
+      '
+    expected: '1
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t13
+    input: '3
+
+      1000000 -1000000 0
+
+      '
+    expected: '2000000
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t14
+    input: '5
+
+      -3 -3 2 2 0
+
+      '
+    expected: '5
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t15
+    input: '100
+
+      -15 -8 -9 -4 -10 16 9 -12 -1 0 2 20 10 -9 9 -12 15 -8 1 -15 -17 -11 19 -5 -17
+      4 -4 -5 -1 15 19 -11 12 19 8 5 11 -19 8 12 -9 -14 -5 -20 -18 -8 -16 -13 -17
+      5 -12 -16 7 -13 -8 -20 -1 10 6 3 18 7 -7 19 -4 -3 12 -7 18 -1 8 -10 1 -18 -18
+      14 3 -2 -2 3 -7 3 9 6 -15 -5 2 7 6 -7 11 -17 5 10 -2 -6 -19 7 -8 -16
+
+      '
+    expected: '32
+
+      '
+    origin: FIXED
+    visibility: SECRET
+rubric:
+  id: correctness-only
+  version: 1.0.0
+  maxScore: 10.0
+  weights:
+    correctness: 1.0
+  missingPolicy: EXCLUDE
+  roundingScale: 2
+oracle: APPROVED_OUTPUT
+comparison: TRAILING
+absoluteEpsilon: 0.0
+relativeEpsilon: 0.0

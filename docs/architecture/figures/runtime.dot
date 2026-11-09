@@ -1,0 +1,20 @@
+digraph Runtime {
+ graph [rankdir=TB, bgcolor="white", pad="0.15", ranksep="0.3", nodesep="0.18"];
+ node [shape=box, style="rounded,filled", fillcolor="#f4f6f8", color="#758290", fontname="DejaVu Sans", fontsize=11, margin="0.15,0.1"];
+ edge [color="#576574", arrowsize=0.65];
+ CLI [label="Picocli commands"];
+ F [label="LocalAssessmentFacade"];
+ Data [label="ProblemLoader\nSafeArchive"];
+ App [label="AssessmentService"];
+ Ev [label="FileEvidenceRepository\nVerify  Explain  Export"];
+ Build [label="BuildService"];
+ Runner [label="SandboxRunner"];
+ Policy [label="GradingPolicy"];
+ Feedback [label="FeedbackProvider"];
+ Docker [label="DockerSandbox\nBuild volume and isolated runs", fillcolor="#e8eef5"];
+ CLI -> F; F -> Data; F -> App; F -> Ev;
+ App -> Build; App -> Runner; App -> Policy; App -> Feedback;
+ Build -> Docker; Runner -> Docker;
+ {rank=same;Data;App;Ev;}
+ {rank=same;Build;Runner;Policy;Feedback;}
+}

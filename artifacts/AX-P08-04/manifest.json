@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "taskId": "AX-P08-04",
+  "commit": "5f329d715680a0820e3fd9c038d71f337df697e3",
+  "files": {
+    "commands.log": "ac0f4601d42681261a546f1391b646b4031c342896f2361b16874ec4827fc3a3",
+    "implementation.md": "e097ffaf3df7a2cd0edb7187e7e787cf84ab15dbaf1573b31f8c97c36f04a6c9",
+    "observed-results.json": "52ec93150390afe1c4e3be624759c8a8b86efb0054094337fe202e0fbc33bc60",
+    "request.md": "008f9f78e71ba8d2b34688903a5ae0fa1c3aaf06d5d2fe3b5613fcae22409011",
+    "conclusion.md": "3de91b4d23033b62bb5deffb12fe875ab37e870dd76c333a2597108a045b98cd"
+  },
+  "evidenceIndex": [
+    "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.AiAdapterTest.xml",
+    "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.OrchestrationTest.xml",
+    "src/main/java/vn/edu/dlu/autograderx/adapters/feedback/RuleFeedback.java",
+    "src/main/java/vn/edu/dlu/autograderx/adapters/ai/VerifiedAiFeedback.java"
+  ],
+  "researchDataObserved": false
+}

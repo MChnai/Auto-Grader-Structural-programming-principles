@@ -1,40 +1,27 @@
+# AutoGrader-X changelog
+
+## 2.0.0 — 2026-11-09
+
+- Hợp nhất source CLI đã cập nhật, 40 bài LTCT và ba mẫu điểm trung gian trong một dự án.
+- Một manifest quản lý 123 ZIP và điểm kỳ vọng; một runner chấm AC/WA/CE/PARTIAL qua Docker.
+- Chuẩn hóa đường dẫn problems/submissions/submission_sources/testcases/statements/courses; loại bản sao lồng nhau.
+- Nâng version Maven/CLI/provenance/SARIF lên 2.0.0; giữ version/hash dữ liệu không thay đổi.
+- Bổ sung hướng dẫn PowerShell, hướng dẫn GitHub giữ lịch sử V1 và Git bundle cho nhánh release.
+- Lưu nguyên evidence lịch sử; ghi rõ hai run cũ không qua kiểm tra hash.
+- Kiểm chứng: 75 JUnit lõi đạt, 80 cấu hình Java đạt, integrity dữ liệu đạt. Docker E2E V2 cần chạy trên máy có Docker.
+
+## Changelog kế thừa
+
 # Changelog
 
-Ghi nhận những thay đổi được thực hiện trong AutoGrader-X. Changelog theo từng milestone kỹ thuật; không mặc định một chức năng hoàn thiện nếu chưa có test và minh chứng.
+## 0.3.0 2026 11 08
 
-## [Unreleased] — P00.1 Repository baseline
+- Tách CLI Java 21 khỏi Spring/Swing; bảo toàn mã V2 trong legacy.
+- Thêm domain/ports, Docker-only build/run, fail-closed verdict, safe archive và bounded I/O.
+- Thêm problem/evidence/feedback schemas, approved suite, dual Java oracle và immutable run store.
+- Thêm rubric, exporters, COUNT_DISTINCT generator/metamorphic/shrinker và selectors.
+- Thêm token fingerprints/spans, offline feedback và optional AI SPI mặc định tắt.
+- Thêm source Clang tool, Docker build helper, fixtures và integration profile chưa được chạy trong Docker.
+- Bổ sung evidence thật, protocol RQ1–RQ8, báo cáo và traceability theo 67 task.
 
-### Added
-- Tài liệu khởi tạo, kiến trúc, định hướng nghiên cứu và quy trình branch/PR.
-- `scripts/check_repo_hygiene.py` để kiểm tra nguồn và các file được Git theo dõi.
-- GitHub Actions workflow cho Java 21 + Maven baseline verification.
-- Pull Request template và mã SHA-256 của ZIP nguồn.
-- `docs/baseline/README.md` cho thông tin snapshot và các giới hạn kiểm chứng.
-
-### Changed
-- Làm sạch `.gitignore`, loại dòng `>>>>>>> feature/rest-api-controllers`.
-- Bổ sung ignore cho `target/`, `.class`, `.jar`, IDE files và kết quả thực nghiệm sinh ra; không bỏ các fixture `.zip`, `.out`.
-
-### Unchanged
-- Không sửa nghiệp vụ Java, Maven POM hoặc test V2 trong P00.1.
-- Không merge `main`/`develop`, không push hoặc tạo PR từ bản ZIP.
-
-## [baseline/autograderv2] — Original imported snapshot
-
-- Snapshot source Java và test fixtures từ `AutoGraderv2.zip`.
-- Bỏ qua file build đã được sinh trước đó (không xem là source).
-- Các vấn đề kiến trúc và an toàn hiện tại được ghi nhận; chưa tuyên bố đã được sửa.
-
-
-## P00.3 — Regression tests (unreleased)
-
-### Added
-- JUnit 5 regression tests for eight existing components.
-- AC, WA, CE, RE and TLE regression scenarios.
-- Known-defect registry based on P00.2.
-- Cross-platform regression fixtures.
-
-### Unchanged
-- Production Java source and pom.xml remain unchanged.
-- Known defects have not been fixed.
-- No local merge into main or develop.
+Không tuyên bố scientific release, Windows portability hoặc Docker E2E đã nghiệm thu.

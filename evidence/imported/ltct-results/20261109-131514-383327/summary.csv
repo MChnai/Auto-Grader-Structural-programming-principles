@@ -1,0 +1,3 @@
+﻿problem,variant,status,expected,actual,score,exit,reason,run
+T01_TIME,VALIDATE,PASS,,,,0,,
+T01_TIME,AC,PASS,ACCEPTED,ACCEPTED,10.0,0,,G:\STUDY\HKI_3Year\DACN\AutoGrader-X_Source_CapNhat\AutoGrader-X\workspace\course-packs\AutoGrader-X_LTCT\results\20261109-131514-383327\runs\T01_TIME-AC

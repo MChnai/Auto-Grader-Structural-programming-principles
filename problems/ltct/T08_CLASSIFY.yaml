@@ -1,0 +1,169 @@
+schemaVersion: 1
+id: T08_CLASSIFY
+version: 1.0.0
+language: C++
+standard: c++17
+constraints:
+  minN: 0
+  maxN: 100000
+  minValue: -1000000000
+  maxValue: 1000000000
+limits:
+  timeMs: 5000
+  buildTimeMs: 30000
+  memoryMb: 256
+  pids: 32
+  outputBytes: 1000000
+  cpus: 1.0
+suite:
+  version: 1.0.0
+  approvalHash: 9832bb2ffc08617f7f711aa899f3301c803ee31e29015683afe48f272ac33e60
+  approvedBy: AUTO_GENERATED_DEMO_VERIFIED_LOCAL_NOT_TEACHER_APPROVAL
+  tests:
+  - id: t01
+    input: '0
+
+      '
+    expected: 'KEM
+
+      '
+    origin: FIXED
+    visibility: PUBLIC
+  - id: t02
+    input: '2.9
+
+      '
+    expected: 'KEM
+
+      '
+    origin: FIXED
+    visibility: PUBLIC
+  - id: t03
+    input: '3
+
+      '
+    expected: 'YEU
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t04
+    input: '4.9
+
+      '
+    expected: 'YEU
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t05
+    input: '5
+
+      '
+    expected: 'TRUNG_BINH
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t06
+    input: '6.4
+
+      '
+    expected: 'TRUNG_BINH
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t07
+    input: '6.5
+
+      '
+    expected: 'TRUNG_BINH_KHA
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t08
+    input: '6.9
+
+      '
+    expected: 'TRUNG_BINH_KHA
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t09
+    input: '7
+
+      '
+    expected: 'KHA
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t10
+    input: '7.9
+
+      '
+    expected: 'KHA
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t11
+    input: '8
+
+      '
+    expected: 'GIOI
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t12
+    input: '8.9
+
+      '
+    expected: 'GIOI
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t13
+    input: '9
+
+      '
+    expected: 'XUAT_SAC
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t14
+    input: '9.9
+
+      '
+    expected: 'XUAT_SAC
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t15
+    input: '10
+
+      '
+    expected: 'XUAT_SAC
+
+      '
+    origin: FIXED
+    visibility: SECRET
+rubric:
+  id: correctness-only
+  version: 1.0.0
+  maxScore: 10.0
+  weights:
+    correctness: 1.0
+  missingPolicy: EXCLUDE
+  roundingScale: 2
+oracle: APPROVED_OUTPUT
+comparison: TRAILING
+absoluteEpsilon: 0.0
+relativeEpsilon: 0.0

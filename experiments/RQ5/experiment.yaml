@@ -1,0 +1,26 @@
+schemaVersion: 1
+experimentId: RQ5-protocol-v1
+topic: Verified feedback
+protocolHash: 7376a0b315586b4d8ccd6b652c3f5404e7a9d6894a081b73ad013e921f38ab27
+status: NOT_RUN
+observedSampleSize: 0
+primaryMetricFrozen: true
+seeds:
+- 20261108
+- 20261109
+- 20261110
+- 20261111
+- 20261112
+- 20261113
+- 20261114
+- 20261115
+- 20261116
+- 20261117
+bootstrapSeed: 20261108
+bootstrapReplicates: 10000
+confidenceLevel: 0.95
+dataset: null
+runIds: []
+blockers:
+- Independent licensed datasets or expert reference unavailable
+- Docker/Clang runtime evidence unavailable

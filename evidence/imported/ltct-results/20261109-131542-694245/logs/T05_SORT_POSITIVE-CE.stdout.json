@@ -1,0 +1,42 @@
+{
+  "assessmentStatus" : "COMPILE_ERROR",
+  "build" : {
+    "artifact" : null,
+    "executionStatus" : "BUILD_FAILED",
+    "id" : "build-3d56cd42-ed49-4af9-811e-f20d2e11dce7",
+    "imageDigest" : "sha256:53eac8006892261bf6b41847a171c0abdd7bc1ef18d76bf327fbbe1f6a7e87ec",
+    "profile" : "release",
+    "reason" : "DOCKER_STATE_OBSERVED",
+    "sourceHash" : "73e64fee6997aed5ce8c84ad68a98a0cd09bd619255a2691917b7b41bbe36275",
+    "stderr" : "/src/main.cpp: In function 'int main()':\n/src/main.cpp:2:33: error: expected ';' before 'return'\n    2 | int main(){std::cout << \"broken\" return 0;}\n      |                                 ^~~~~~~\n      |                                 ;\n",
+    "wallMs" : 1808
+  },
+  "createdAt" : "2026-11-09T06:26:35.843660100Z",
+  "executionStatus" : "BUILD_FAILED",
+  "feedback" : [ ],
+  "imageDigest" : "sha256:53eac8006892261bf6b41847a171c0abdd7bc1ef18d76bf327fbbe1f6a7e87ec",
+  "limitations" : [ "Wall clock includes Docker attach/start overhead; no arbitrary subtraction", "CPU and peak RSS are unavailable and remain null", "Only release profile is enabled; no memory-safety score is inferred", "Hash integrity does not provide authenticity against a writer replacing the entire manifest" ],
+  "mode" : "GRADE",
+  "problemHash" : "8b869b63aedd92862d9ec764c4250e30dbb2c4de3d4881d5bfea37c393079840",
+  "problemId" : "T05_SORT_POSITIVE",
+  "problemVersion" : "1.0.0",
+  "runId" : "run-bf641b28-62d9-4523-a9e2-01c80d38e468",
+  "schemaVersion" : 1,
+  "score" : {
+    "components" : [ {
+      "name" : "correctness",
+      "observedRatio" : 0.0,
+      "points" : 0.0,
+      "status" : "OBSERVED",
+      "weight" : 1.0
+    } ],
+    "decision" : "GRADED",
+    "maxScore" : 10.0,
+    "rubricId" : "correctness-only",
+    "rubricVersion" : "1.0.0",
+    "total" : 0.0
+  },
+  "submissionHash" : "1fb7c8befc076ad82fb6c73a5af7b65b50774e6338de9bc418ce55ddb2b33549",
+  "suiteHash" : "0972a6f956e0541d2f28e7fb09fc76dff0938952426ac10cdedd831fa9a2df0e",
+  "tests" : [ ]
+}

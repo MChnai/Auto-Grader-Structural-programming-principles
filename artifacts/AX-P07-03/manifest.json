@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "taskId": "AX-P07-03",
+  "commit": "5f329d715680a0820e3fd9c038d71f337df697e3",
+  "files": {
+    "commands.log": "08b3b25785e2e8fee00c697150dba39933b1250661504c9ccaa4bc399fcad94f",
+    "implementation.md": "ac6ff5d955c15faa13270ac35309a61a646e43bdf8a6dc0e9e2afb7b3649b509",
+    "observed-results.json": "762f5791b7c6465435db7417586026752b20384cf1928a4db299672c75baa2be",
+    "request.md": "292cb0b80d0074fac7d3a909cc95a85ac607048147bbf058c103a6d3cf326f13",
+    "conclusion.md": "dd4950625e383a1e257616a55d0c27f59ab6d1bb4f6eb75b6f522eb41bd0e49b"
+  },
+  "evidenceIndex": [
+    "src/main/java/vn/edu/dlu/autograderx/adapters/similarity/TokenSimilarity.java"
+  ],
+  "researchDataObserved": false
+}

@@ -1,0 +1,32 @@
+Usage: autograder [-hV] [--debug] [--quiet] [--format=<format>]
+                  [--image=<image>] [COMMAND]
+CLI đánh giá C/C++ và lưu bằng chứng
+      --debug             Print exception class to stderr (no source/test
+                            contents)
+      --format=<format>   Output format; report export also accepts
+                            markdown/csv/jsonl/sarif
+  -h, --help              Show this help message and exit.
+      --image=<image>     Local sandbox image ID sha256:... or
+                            repository@sha256:...
+      --quiet             Suppress nonessential diagnostics
+  -V, --version           Print version information and exit.
+Commands:
+  grade                         Secure grading; legacy grade ZIP -t DIR is
+                                  supported
+  similarity, check-plagiarism  Token Winnowing similarity; human review only
+  problem                       Problem schema validation and inventory
+  dataset                       Local dataset provenance, hash and split checks
+  evidence                      Inspect and verify immutable run artifacts
+  report                        Export a verified assessment
+  test                          Research test generation and selection
+  mutation                      Mutation capabilities and evidence status
+  analyze                       Experimental isolated Clang AST and CFG
+                                  extraction
+  feedback                      Offline feedback grounded in execution evidence
+  reliability                   Repeat exact configurations; infrastructure
+                                  errors remain separate
+  research                      Verify a reproduction manifest before secure
+                                  replay
+  doctor                        Check actual Docker, cgroup, seccomp and pinned
+                                  image availability
+  config                        Inspect capability and sandbox requirements

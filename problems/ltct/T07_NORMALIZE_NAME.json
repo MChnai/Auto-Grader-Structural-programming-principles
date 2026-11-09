@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "T07_NORMALIZE_NAME",
+  "version": "1.0.0",
+  "language": "C++",
+  "standard": "c++17",
+  "constraints": {
+    "minN": 0,
+    "maxN": 100000,
+    "minValue": -1000000000,
+    "maxValue": 1000000000
+  },
+  "limits": {
+    "timeMs": 5000,
+    "buildTimeMs": 30000,
+    "memoryMb": 256,
+    "pids": 32,
+    "outputBytes": 1000000,
+    "cpus": 1.0
+  },
+  "suite": {
+    "version": "1.0.0",
+    "approvalHash": "154d579b11f99f27abe7a4cd16ece131695e586c6e229d80d2168007501728ac",
+    "approvedBy": "AUTO_GENERATED_DEMO_VERIFIED_LOCAL_NOT_TEACHER_APPROVAL",
+    "tests": [
+      {
+        "id": "t01",
+        "input": "\n",
+        "expected": "\n",
+        "origin": "FIXED",
+        "visibility": "PUBLIC"
+      },
+      {
+        "id": "t02",
+        "input": "a\n",
+        "expected": "A\n",
+        "origin": "FIXED",
+        "visibility": "PUBLIC"
+      },
+      {
+        "id": "t03",
+        "input": "NGUYEN VAN AN\n",
+        "expected": "Nguyen Van An\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t04",
+        "input": "  trAn   nGoc nHu y  \n",
+        "expected": "Tran Ngoc Nhu Y\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t05",
+        "input": "\tLE\tTHI\tB\t\n",
+        "expected": "Le Thi B\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t06",
+        "input": "nGuYeN\n",
+        "expected": "Nguyen\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t07",
+        "input": "   \n",
+        "expected": "\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t08",
+        "input": "a b c\n",
+        "expected": "A B C\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t09",
+        "input": "Tran Van\n",
+        "expected": "Tran Van\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t10",
+        "input": "hoAng\tANH\n",
+        "expected": "Hoang Anh\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t11",
+        "input": "  DLU\n",
+        "expected": "Dlu\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t12",
+        "input": "aN\n",
+        "expected": "An\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t13",
+        "input": "aBC XYZ\n",
+        "expected": "Abc Xyz\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t14",
+        "input": "one TWO three\n",
+        "expected": "One Two Three\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t15",
+        "input": "  first  last  \n",
+        "expected": "First Last\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      }
+    ]
+  },
+  "rubric": {
+    "id": "correctness-only",
+    "version": "1.0.0",
+    "maxScore": 10.0,
+    "weights": {
+      "correctness": 1.0
+    },
+    "missingPolicy": "EXCLUDE",
+    "roundingScale": 2
+  },
+  "oracle": "APPROVED_OUTPUT",
+  "comparison": "EXACT",
+  "absoluteEpsilon": 0.0,
+  "relativeEpsilon": 0.0
+}

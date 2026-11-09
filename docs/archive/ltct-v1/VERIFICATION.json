@@ -1,0 +1,813 @@
+{
+  "scope": "Native GCC verification of authored trusted samples; NOT AutoGrader Docker execution",
+  "problems": 40,
+  "testcases": 600,
+  "submissionVariants": 120,
+  "passed": 120,
+  "failed": 0,
+  "seconds": 60.38,
+  "javaSchemaValidation": "NOT_RUN_JAR_NOT_AVAILABLE",
+  "dockerGrade": "NOT_RUN_DOCKER_UNAVAILABLE",
+  "results": [
+    {
+      "problem": "T01_ARITH",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T01_ARITH",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T01_ARITH",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T01_TRIANGLE",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T01_TRIANGLE",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T01_TRIANGLE",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T01_TIME",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T01_TIME",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T01_TIME",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T01_POWER",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T01_POWER",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T01_POWER",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T02_CIRCLE",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T02_CIRCLE",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T02_CIRCLE",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T02_TRAPEZOID",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T02_TRAPEZOID",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T02_TRAPEZOID",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T02_CYLINDER",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T02_CYLINDER",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T02_CYLINDER",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T02_DISTANCE",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T02_DISTANCE",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T02_DISTANCE",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T03_LINEAR",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T03_LINEAR",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T03_LINEAR",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T03_CALCULATOR",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T03_CALCULATOR",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T03_CALCULATOR",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T03_BASE",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T03_BASE",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T03_BASE",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T03_PERFECT",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T03_PERFECT",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T03_PERFECT",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T04_MENU_DIGITS",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T04_MENU_DIGITS",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T04_MENU_DIGITS",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T04_MENU_BASE",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T04_MENU_BASE",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T04_MENU_BASE",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T04_MENU_PRIME",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T04_MENU_PRIME",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T04_MENU_PRIME",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T04_MENU_DIVISORS",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T04_MENU_DIVISORS",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T04_MENU_DIVISORS",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T05_FIND",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T05_FIND",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T05_FIND",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T05_LAST_PRIME",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T05_LAST_PRIME",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T05_LAST_PRIME",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T05_MODE",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T05_MODE",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T05_MODE",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T05_ODD_COUNT",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T05_ODD_COUNT",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T05_ODD_COUNT",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T05_SORT_POSITIVE",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T05_SORT_POSITIVE",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T05_SORT_POSITIVE",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T05_UNIQUE",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T05_UNIQUE",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T05_UNIQUE",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T06_TRANSPOSE",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T06_TRANSPOSE",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T06_TRANSPOSE",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T06_ADD",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T06_ADD",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T06_ADD",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T06_MULTIPLY",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T06_MULTIPLY",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T06_MULTIPLY",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T06_SPIRAL",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T06_SPIRAL",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T06_SPIRAL",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T07_REVERSE",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T07_REVERSE",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T07_REVERSE",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T07_PALINDROME",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T07_PALINDROME",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T07_PALINDROME",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T07_NORMALIZE_NAME",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T07_NORMALIZE_NAME",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T07_NORMALIZE_NAME",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T07_WORD_COUNT",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T07_WORD_COUNT",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T07_WORD_COUNT",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T07_REMOVE_DIGITS",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T07_REMOVE_DIGITS",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T07_REMOVE_DIGITS",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T07_FIND_SUBSTRING",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T07_FIND_SUBSTRING",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T07_FIND_SUBSTRING",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T08_FRACTION_REDUCE",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T08_FRACTION_REDUCE",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T08_FRACTION_REDUCE",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T08_FRACTION_SUM",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T08_FRACTION_SUM",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T08_FRACTION_SUM",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T08_STUDENT_SORT",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T08_STUDENT_SORT",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T08_STUDENT_SORT",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T08_CLASSIFY",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T08_CLASSIFY",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T08_CLASSIFY",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T09_DYNAMIC_MEAN",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T09_DYNAMIC_MEAN",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T09_DYNAMIC_MEAN",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T09_DYNAMIC_SQUARES",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T09_DYNAMIC_SQUARES",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T09_DYNAMIC_SQUARES",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T09_MAX_ADJACENT",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T09_MAX_ADJACENT",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T09_MAX_ADJACENT",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    },
+    {
+      "problem": "T09_CIRCULAR_SUM",
+      "variant": "AC",
+      "passed": true,
+      "matchingTests": 15,
+      "totalTests": 15
+    },
+    {
+      "problem": "T09_CIRCULAR_SUM",
+      "variant": "WA",
+      "passed": true,
+      "matchingTests": 0,
+      "totalTests": 15
+    },
+    {
+      "problem": "T09_CIRCULAR_SUM",
+      "variant": "CE",
+      "compileRejected": true,
+      "passed": true
+    }
+  ]
+}

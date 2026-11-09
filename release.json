@@ -1,0 +1,38 @@
+{
+  "project": "AutoGrader-X",
+  "version": "2.0.0",
+  "releaseDate": "2026-11-09",
+  "repository": "https://github.com/MChnai/Auto-Grader-Structural-programming-principles.git",
+  "baseCommit": "03e147520bdb9da5f5137c9e7e1048aa210a56b9",
+  "course": {
+    "problems": 40,
+    "testcases": 600,
+    "submissionVariants": 123,
+    "AC": 40,
+    "WA": 40,
+    "CE": 40,
+    "PARTIAL": 3
+  },
+  "inputs": [
+    {
+      "filename": "AutoGrader-X_Source_CapNhat(2).zip",
+      "sha256": "bb93c33e1269165d88bfc928c24885cca57efc8b220c2781cf2903dfd9195f01",
+      "bytes": 17976355
+    },
+    {
+      "filename": "AutoGrader-X_LTCT_Pack(1).zip",
+      "sha256": "0dbede2d3ed92048df251b449ed348b7b6df08a4b0067fa4263ccb3dfb1d39eb",
+      "bytes": 2375550
+    },
+    {
+      "filename": "AutoGrader-X_DiemThanhPhan(1).zip",
+      "sha256": "0f4963b8fff0f6b1a318ff8b39cc633f7626ad13f7d9b2374075a7e6d0048cb6",
+      "bytes": 8942
+    }
+  ],
+  "notes": [
+    "V2 unifies the three user supplied archives.",
+    "Original immutable runs are preserved under evidence/imported/.",
+    "Per-machine image IDs are historical data, not active configuration."
+  ]
+}

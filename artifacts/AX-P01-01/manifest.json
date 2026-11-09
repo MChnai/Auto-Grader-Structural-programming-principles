@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "taskId": "AX-P01-01",
+  "commit": "5f329d715680a0820e3fd9c038d71f337df697e3",
+  "files": {
+    "commands.log": "42830b3b3b439c5ac06416f4c1860c965c0cdc61f5ea686a7165d6afabb1a323",
+    "implementation.md": "660e897ceb710185317c97ee946747de04a03c4db0f6f43ce823f2eb2ffd44fd",
+    "observed-results.json": "7d039487d0dd0c938cd3538ca7410b21139906393da65535be5b8413f1075bb5",
+    "request.md": "0e314d8697d2487a21eccac03c1c499a2d94ff9e7e990dcbab53bf041c311a33",
+    "conclusion.md": "6d46aa816ea166fe532089b06794cd53dbc8611050841b17e3a6eaf2cc85bf94"
+  },
+  "evidenceIndex": [
+    "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.CliTest.xml",
+    "artifacts/verification/cli/commands.json",
+    "src/main/java/vn/edu/dlu/autograderx/cli/AutoGraderCommand.java",
+    "src/main/java/vn/edu/dlu/autograderx/application/AssessmentService.java"
+  ],
+  "researchDataObserved": false
+}

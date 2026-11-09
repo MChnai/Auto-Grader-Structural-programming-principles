@@ -1,0 +1,42 @@
+{
+  "assessmentStatus" : "NOT_GRADED",
+  "build" : {
+    "artifact" : null,
+    "executionStatus" : "INFRA_FAILURE",
+    "id" : "build-not-completed",
+    "imageDigest" : null,
+    "profile" : "release",
+    "reason" : "PIPELINE_OR_CLEANUP_ERROR: IOException",
+    "sourceHash" : null,
+    "stderr" : "",
+    "wallMs" : 0
+  },
+  "createdAt" : "2026-11-09T06:04:09.599919Z",
+  "executionStatus" : "INFRA_FAILURE",
+  "feedback" : [ ],
+  "imageDigest" : null,
+  "limitations" : [ "PIPELINE_OR_CLEANUP_ERROR: IOException", "No student penalty is applied on pipeline or cleanup failure" ],
+  "mode" : "GRADE",
+  "problemHash" : "6e31318f5d268d7d2b4f5685f10127e48d93574a6959fe0f15f64ddf20f27fee",
+  "problemId" : "T01_TIME",
+  "problemVersion" : "1.0.0",
+  "runId" : "run-e1edbc9b-3a1d-4092-9ad8-45081c8f8985",
+  "schemaVersion" : 1,
+  "score" : {
+    "components" : [ {
+      "name" : "correctness",
+      "observedRatio" : null,
+      "points" : null,
+      "status" : "NOT_GRADED",
+      "weight" : 1.0
+    } ],
+    "decision" : "NOT_GRADED",
+    "maxScore" : 10.0,
+    "rubricId" : "correctness-only",
+    "rubricVersion" : "1.0.0",
+    "total" : null
+  },
+  "submissionHash" : "aecfcfa42cc43b9eda9825b7329ee22cb44920b950208d8a0819deb2d3544761",
+  "suiteHash" : "49615461df3447c7372f00f9528121035ff42b62df4dc2839a7496e1360b7f22",
+  "tests" : [ ]
+}

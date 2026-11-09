@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "taskId": "AX-P02-01",
+  "commit": "5f329d715680a0820e3fd9c038d71f337df697e3",
+  "files": {
+    "commands.log": "ac0f4601d42681261a546f1391b646b4031c342896f2361b16874ec4827fc3a3",
+    "implementation.md": "9a37a3b9c46cb5a45cb1dee80a9ea50a49611077bdc01acef5232f6b130759f9",
+    "observed-results.json": "dff3bb2483ebb504bd62596978eeada576389d9d904c50ce39d350c3e92a5441",
+    "request.md": "31b4ecd9c1095ae3660b5c2a49513b515004afa6eb3a6a37ff249b66aed82e09",
+    "conclusion.md": "78e4e9f79e62289ee1d66e2d11d91eb01b0beb8dd64dffb43b649db49122bacc"
+  },
+  "evidenceIndex": [
+    "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.OrchestrationTest.xml",
+    "artifacts/verification/cli/commands.json",
+    "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+    "src/main/java/vn/edu/dlu/autograderx/adapters/archive/SafeArchive.java"
+  ],
+  "researchDataObserved": false
+}

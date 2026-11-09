@@ -1,0 +1,30 @@
+{
+  "problem": "problems/T01_TIME.json",
+  "problemFileSha256": "b97c209798441c9557e519186392ec649c7fbdec3f0d7531b22606f7f4dabfb3",
+  "cases": [
+    {
+      "id": "TIME_PARTIAL_02",
+      "zip": "submissions/SV004_TIME_02.zip",
+      "expectedScore": 2.0,
+      "expectedAcceptedTests": 3,
+      "bug": "Dùng n làm số giây còn lại, thay vì n % 60.",
+      "expectedAssessment": "WRONG_ANSWER"
+    },
+    {
+      "id": "TIME_PARTIAL_04",
+      "zip": "submissions/SV005_TIME_04.zip",
+      "expectedScore": 4.0,
+      "expectedAcceptedTests": 6,
+      "bug": "Dùng n / 60 làm số phút còn lại, thay vì (n % 3600) / 60.",
+      "expectedAssessment": "WRONG_ANSWER"
+    },
+    {
+      "id": "TIME_PARTIAL_08",
+      "zip": "submissions/SV006_TIME_08.zip",
+      "expectedScore": 8.0,
+      "expectedAcceptedTests": 12,
+      "bug": "Lấy số giờ modulo 24, làm mất số ngày.",
+      "expectedAssessment": "WRONG_ANSWER"
+    }
+  ]
+}

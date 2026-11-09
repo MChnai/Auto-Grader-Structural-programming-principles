@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "origin": "authored regression fixtures; not a research dataset",
+  "license": "CC0-1.0 for new samples only",
+  "cases": [
+    {
+      "id": "ac",
+      "archive": "ac.zip",
+      "expected": "ACCEPTED",
+      "sha256": "8b6bf7b696215935d15248907b628bc179633b1ffb00b0ba03c6e311a7e94b5d",
+      "executionStatus": "NOT_RUN"
+    },
+    {
+      "id": "wa",
+      "archive": "wa.zip",
+      "expected": "WRONG_ANSWER",
+      "sha256": "b51ced59a6b87e344ac7fe993c9165b5454125651725b93d5ede77c93dd6d0d2",
+      "executionStatus": "NOT_RUN"
+    },
+    {
+      "id": "ce",
+      "archive": "ce.zip",
+      "expected": "COMPILE_ERROR",
+      "sha256": "df11debb81689d01e27a0036e9fb943cc5131eee2760eb7be57777dcc696d5fa",
+      "executionStatus": "NOT_RUN"
+    },
+    {
+      "id": "tle",
+      "archive": "tle.zip",
+      "expected": "TLE",
+      "sha256": "eba5e12ec637fb0131387c02b4f2fc53bb99ed1785e286bd05f63ba281794171",
+      "executionStatus": "NOT_RUN"
+    },
+    {
+      "id": "re",
+      "archive": "re.zip",
+      "expected": "RUNTIME_ERROR",
+      "sha256": "5cceef578693bcd3b9e4621502482ae496048d09d7e8678455ddfcf83a5fee1d",
+      "executionStatus": "NOT_RUN"
+    },
+    {
+      "id": "ole",
+      "archive": "ole.zip",
+      "expected": "OLE",
+      "sha256": "32df50f62fbd3f5273ca9614025f73db27512fed51fea35417a1ebd3672072cf",
+      "executionStatus": "NOT_RUN"
+    },
+    {
+      "id": "eof",
+      "archive": "eof.zip",
+      "expected": "ACCEPTED_ON_EMPTY_INPUT_ONLY",
+      "sha256": "d1df528b5cdfc92c0fac292ed9a21bd8d0a24a2d328b0477ef5315e449aa553e",
+      "executionStatus": "NOT_RUN"
+    },
+    {
+      "id": "mle",
+      "archive": "mle.zip",
+      "expected": "MLE",
+      "sha256": "2f21e2566fe6817c1a46d527eb4f316964b467358dc02bc3325ae54f1f08dfe5",
+      "executionStatus": "NOT_RUN"
+    },
+    {
+      "id": "multi",
+      "archive": "multi.zip",
+      "expected": "ACCEPTED",
+      "sha256": "086eed1eadfbb92f7650e3ada8309d5af29f35bc1d7cd71b8336e6ada842e38d",
+      "executionStatus": "NOT_RUN"
+    }
+  ]
+}

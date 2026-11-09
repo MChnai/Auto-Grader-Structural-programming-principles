@@ -1,0 +1,418 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "runId": {
+      "type": "string"
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "problemId": {
+      "type": "string"
+    },
+    "problemVersion": {
+      "type": "string"
+    },
+    "submissionHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "problemHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "suiteHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "imageDigest": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "GRADE"
+      ]
+    },
+    "executionStatus": {
+      "type": "string",
+      "enum": [
+        "COMPLETED",
+        "BUILD_FAILED",
+        "TIMED_OUT",
+        "RESOURCE_EXCEEDED",
+        "INFRA_FAILURE",
+        "UNSUPPORTED",
+        "INCONCLUSIVE"
+      ]
+    },
+    "assessmentStatus": {
+      "type": "string",
+      "enum": [
+        "ACCEPTED",
+        "WRONG_ANSWER",
+        "COMPILE_ERROR",
+        "RUNTIME_ERROR",
+        "TLE",
+        "MLE",
+        "OLE",
+        "SANITIZER_FINDING",
+        "NOT_GRADED"
+      ]
+    },
+    "build": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "executionStatus": {
+          "type": "string",
+          "enum": [
+            "COMPLETED",
+            "BUILD_FAILED",
+            "TIMED_OUT",
+            "RESOURCE_EXCEEDED",
+            "INFRA_FAILURE",
+            "UNSUPPORTED",
+            "INCONCLUSIVE"
+          ]
+        },
+        "artifact": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "imageDigest": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "profile": {
+          "type": "string"
+        },
+        "sourceHash": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "stderr": {
+          "type": "string"
+        },
+        "wallMs": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "executionStatus",
+        "artifact",
+        "imageDigest",
+        "profile",
+        "sourceHash",
+        "stderr",
+        "wallMs",
+        "reason"
+      ]
+    },
+    "tests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "testId": {
+            "type": "string"
+          },
+          "executionStatus": {
+            "type": "string",
+            "enum": [
+              "COMPLETED",
+              "BUILD_FAILED",
+              "TIMED_OUT",
+              "RESOURCE_EXCEEDED",
+              "INFRA_FAILURE",
+              "UNSUPPORTED",
+              "INCONCLUSIVE"
+            ]
+          },
+          "assessmentStatus": {
+            "type": "string",
+            "enum": [
+              "ACCEPTED",
+              "WRONG_ANSWER",
+              "COMPILE_ERROR",
+              "RUNTIME_ERROR",
+              "TLE",
+              "MLE",
+              "OLE",
+              "SANITIZER_FINDING",
+              "NOT_GRADED"
+            ]
+          },
+          "exitCode": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "wallMs": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "cpuMs": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "peakMemoryBytes": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "inputHash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "expectedHash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "stdoutHash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "stderrHash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "imageDigest": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^sha256:[a-f0-9]{64}$"
+          },
+          "truncated": {
+            "type": "boolean"
+          },
+          "visibility": {
+            "type": "string",
+            "enum": [
+              "PUBLIC",
+              "SECRET"
+            ]
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "testId",
+          "executionStatus",
+          "assessmentStatus",
+          "exitCode",
+          "wallMs",
+          "cpuMs",
+          "peakMemoryBytes",
+          "inputHash",
+          "expectedHash",
+          "stdoutHash",
+          "stderrHash",
+          "imageDigest",
+          "truncated",
+          "visibility",
+          "reason"
+        ]
+      }
+    },
+    "score": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "rubricId": {
+          "type": "string"
+        },
+        "rubricVersion": {
+          "type": "string"
+        },
+        "total": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "maxScore": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "components": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "weight": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "observedRatio": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 1
+              },
+              "points": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "NOT_GRADED",
+                  "UNSUPPORTED",
+                  "OBSERVED"
+                ]
+              }
+            },
+            "required": [
+              "name",
+              "weight",
+              "observedRatio",
+              "points",
+              "status"
+            ]
+          }
+        },
+        "decision": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "rubricId",
+        "rubricVersion",
+        "total",
+        "maxScore",
+        "components",
+        "decision"
+      ]
+    },
+    "feedback": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "OBSERVATION"
+            ]
+          },
+          "evidenceId": {
+            "type": "string"
+          },
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "ACCEPTED",
+              "WRONG_ANSWER",
+              "COMPILE_ERROR",
+              "RUNTIME_ERROR",
+              "TLE",
+              "MLE",
+              "OLE",
+              "SANITIZER_FINDING",
+              "NOT_GRADED"
+            ]
+          },
+          "message": {
+            "type": "string"
+          },
+          "language": {
+            "type": "string",
+            "enum": [
+              "vi",
+              "en"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "evidenceId",
+          "verdict",
+          "message",
+          "language"
+        ]
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "runId",
+    "createdAt",
+    "problemId",
+    "problemVersion",
+    "submissionHash",
+    "problemHash",
+    "suiteHash",
+    "imageDigest",
+    "mode",
+    "executionStatus",
+    "assessmentStatus",
+    "build",
+    "tests",
+    "score",
+    "feedback",
+    "limitations"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:autograder-x:evidence:1"
+}

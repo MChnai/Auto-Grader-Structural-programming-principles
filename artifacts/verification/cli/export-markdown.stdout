@@ -1,0 +1,32 @@
+# Kết quả chấm AutoGrader X
+
+Run: `run-c8f3b16d-b218-47f1-82d1-5070487a6da0`
+
+Bài toán: `COUNT_DISTINCT` · NOT_GRADED
+
+Điểm: Chưa chấm / 10.0
+
+Rubric: `correctness-only` version `1.0.0`
+
+| Tiêu chí | Trọng số | Tỷ lệ quan sát | Điểm | Trạng thái |
+|---|---:|---:|---:|---|
+| correctness | 1.0 | null | null | NOT_GRADED |
+
+| Test ID | Execution | Verdict | Wall ms |
+|---|---|---|---:|
+
+Problem SHA256: `1dc60b0d90707b8bbc007fc31a2ebbff62e434ece4a4a3a0fb18696bfebcea98`
+
+Suite SHA256: `118886666fcf75d5b5e9e6b556e88f645832a850479d7e1565890a2fd325cdf8`
+
+Submission SHA256: `8b6bf7b696215935d15248907b628bc179633b1ffb00b0ba03c6e311a7e94b5d`
+
+Image digest: `null`
+
+
+Giới hạn
+
+- Wall clock includes Docker attach/start overhead; no arbitrary subtraction
+- CPU and peak RSS are unavailable and remain null
+- Only release profile is enabled; no memory-safety score is inferred
+- Hash integrity does not provide authenticity against a writer replacing the entire manifest

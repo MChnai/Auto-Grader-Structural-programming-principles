@@ -1,0 +1,49 @@
+{
+    "assessmentStatus": "COMPILE_ERROR",
+    "build": {
+        "artifact": null,
+        "executionStatus": "BUILD_FAILED",
+        "id": "build-c7c86495-fc1b-4d7f-9f91-83225b24014f",
+        "imageDigest": "sha256:53eac8006892261bf6b41847a171c0abdd7bc1ef18d76bf327fbbe1f6a7e87ec",
+        "profile": "release",
+        "reason": "NO_SOURCE",
+        "sourceHash": "13de442bc36f6d675d9d86fc6d5e1d79657d9029aa8a130d86afa5fd77743f33",
+        "stderr": "No supported translation unit",
+        "wallMs": 0
+    },
+    "createdAt": "2026-11-08T16:20:36.275931600Z",
+    "executionStatus": "BUILD_FAILED",
+    "feedback": [],
+    "imageDigest": "sha256:53eac8006892261bf6b41847a171c0abdd7bc1ef18d76bf327fbbe1f6a7e87ec",
+    "limitations": [
+        "Wall clock includes Docker attach/start overhead; no arbitrary subtraction",
+        "CPU and peak RSS are unavailable and remain null",
+        "Only release profile is enabled; no memory-safety score is inferred",
+        "Hash integrity does not provide authenticity against a writer replacing the entire manifest"
+    ],
+    "mode": "GRADE",
+    "problemHash": "1dc60b0d90707b8bbc007fc31a2ebbff62e434ece4a4a3a0fb18696bfebcea98",
+    "problemId": "COUNT_DISTINCT",
+    "problemVersion": "1.0.0",
+    "runId": "run-83937f17-5b9a-4ee3-9af9-be7a2c3afbc8",
+    "schemaVersion": 1,
+    "score": {
+        "components": [
+            {
+                "name": "correctness",
+                "observedRatio": 0.0,
+                "points": 0.0,
+                "status": "OBSERVED",
+                "weight": 1.0
+            }
+        ],
+        "decision": "GRADED",
+        "maxScore": 10.0,
+        "rubricId": "correctness-only",
+        "rubricVersion": "1.0.0",
+        "total": 0.0
+    },
+    "submissionHash": "b0c3e372c7192db4399322dec882f7d9e47c345cb159b154d25d2c2f3742fb71",
+    "suiteHash": "118886666fcf75d5b5e9e6b556e88f645832a850479d7e1565890a2fd325cdf8",
+    "tests": []
+}

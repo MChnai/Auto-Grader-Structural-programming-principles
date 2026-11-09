@@ -1,0 +1,12 @@
+{
+  "cgroupVersion" : "2",
+  "clang" : "NOT_PROBED",
+  "dockerVersion" : "29.2.1",
+  "imageConfigured" : true,
+  "imageDigest" : "sha256:53eac8006892261bf6b41847a171c0abdd7bc1ef18d76bf327fbbe1f6a7e87ec",
+  "java" : "21.0.12.1",
+  "osType" : "linux",
+  "policySupport" : "AVAILABLE",
+  "securityOptions" : [ "name=seccomp,profile=builtin", "name=cgroupns" ],
+  "status" : "PASS"
+}

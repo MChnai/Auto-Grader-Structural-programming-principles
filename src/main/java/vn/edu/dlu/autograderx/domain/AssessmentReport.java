@@ -1,0 +1,6 @@
+package vn.edu.dlu.autograderx.domain;
+import java.util.*;
+public record AssessmentReport(int schemaVersion,String runId,String createdAt,String problemId,String problemVersion,String submissionHash,String problemHash,String suiteHash,String imageDigest,String mode,Status.Execution executionStatus,Status.Assessment assessmentStatus,BuildEvidence build,List<ExecutionEvidence> tests,ScoreBreakdown score,List<Feedback> feedback,List<String> limitations) {
+ public AssessmentReport {if(schemaVersion!=1||runId==null||!runId.matches("[A-Za-z0-9_-]{1,100}")||problemId==null||problemVersion==null||createdAt==null||submissionHash==null||!submissionHash.matches("[a-f0-9]{64}")||problemHash==null||!problemHash.matches("[a-f0-9]{64}")||suiteHash==null||!suiteHash.matches("[a-f0-9]{64}"))throw new IllegalArgumentException("assessment identity/hash invalid");java.time.Instant.parse(createdAt);Objects.requireNonNull(executionStatus);Objects.requireNonNull(assessmentStatus);Objects.requireNonNull(build);Objects.requireNonNull(score);tests=List.copyOf(tests);feedback=List.copyOf(feedback);limitations=List.copyOf(limitations);}
+ public record Feedback(String id,String kind,String evidenceId,String verdict,String message,String language){}
+}

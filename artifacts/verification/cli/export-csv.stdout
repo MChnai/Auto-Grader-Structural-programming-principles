@@ -1,0 +1,2 @@
+runId,problemId,executionStatus,assessmentStatus,score,maxScore
+"run-c8f3b16d-b218-47f1-82d1-5070487a6da0","COUNT_DISTINCT","INFRA_FAILURE","NOT_GRADED",,10.0

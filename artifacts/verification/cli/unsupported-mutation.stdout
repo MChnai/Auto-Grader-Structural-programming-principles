@@ -1,0 +1,6 @@
+{
+  "feature" : "Clang mutation generation and compiled-mutant classification",
+  "reason" : "Capability is not verified in this version; see docs/feature-matrix.md",
+  "schemaVersion" : 1,
+  "status" : "UNSUPPORTED"
+}

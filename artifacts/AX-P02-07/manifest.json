@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "taskId": "AX-P02-07",
+  "commit": "5f329d715680a0820e3fd9c038d71f337df697e3",
+  "files": {
+    "commands.log": "42830b3b3b439c5ac06416f4c1860c965c0cdc61f5ea686a7165d6afabb1a323",
+    "implementation.md": "a312dc548c9b2b3cec1d9437e0080dd022f4be8bafd4eaa72653a75cf5ce5f22",
+    "observed-results.json": "c74e1e530917fb804a1b38e3cf4ceb4ec4067c7858edbd3c0f33ecd9f75367ce",
+    "request.md": "2864063d5f3a771086bc2fef54bad3db21ab7a99a38a2f44e3234b0d60190eec",
+    "conclusion.md": "661bd3c154051ed3392573f0192f600d7becca515508b5dbe981fabfd69fc951"
+  },
+  "evidenceIndex": [
+    "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.ProcessIoTest.xml",
+    "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+    "src/main/java/vn/edu/dlu/autograderx/adapters/archive/SafeArchive.java"
+  ],
+  "researchDataObserved": false
+}

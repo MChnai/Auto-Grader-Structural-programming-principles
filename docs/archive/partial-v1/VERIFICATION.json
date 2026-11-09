@@ -1,0 +1,255 @@
+{
+  "nativeVerification": "GCC C++17, authored examples only",
+  "dockerGrading": "NOT_RUN_HERE",
+  "results": [
+    {
+      "id": "TIME_PARTIAL_02",
+      "nativeAcceptedTests": 3,
+      "testCount": 15,
+      "calculatedScore": 2.0,
+      "tests": [
+        {
+          "testId": "t01",
+          "input": "0",
+          "accepted": true
+        },
+        {
+          "testId": "t02",
+          "input": "1",
+          "accepted": true
+        },
+        {
+          "testId": "t03",
+          "input": "59",
+          "accepted": true
+        },
+        {
+          "testId": "t04",
+          "input": "60",
+          "accepted": false
+        },
+        {
+          "testId": "t05",
+          "input": "61",
+          "accepted": false
+        },
+        {
+          "testId": "t06",
+          "input": "3599",
+          "accepted": false
+        },
+        {
+          "testId": "t07",
+          "input": "3600",
+          "accepted": false
+        },
+        {
+          "testId": "t08",
+          "input": "3661",
+          "accepted": false
+        },
+        {
+          "testId": "t09",
+          "input": "3770",
+          "accepted": false
+        },
+        {
+          "testId": "t10",
+          "input": "86399",
+          "accepted": false
+        },
+        {
+          "testId": "t11",
+          "input": "86400",
+          "accepted": false
+        },
+        {
+          "testId": "t12",
+          "input": "90000",
+          "accepted": false
+        },
+        {
+          "testId": "t13",
+          "input": "1000000000",
+          "accepted": false
+        },
+        {
+          "testId": "t14",
+          "input": "7200",
+          "accepted": false
+        },
+        {
+          "testId": "t15",
+          "input": "3601",
+          "accepted": false
+        }
+      ]
+    },
+    {
+      "id": "TIME_PARTIAL_04",
+      "nativeAcceptedTests": 6,
+      "testCount": 15,
+      "calculatedScore": 4.0,
+      "tests": [
+        {
+          "testId": "t01",
+          "input": "0",
+          "accepted": true
+        },
+        {
+          "testId": "t02",
+          "input": "1",
+          "accepted": true
+        },
+        {
+          "testId": "t03",
+          "input": "59",
+          "accepted": true
+        },
+        {
+          "testId": "t04",
+          "input": "60",
+          "accepted": true
+        },
+        {
+          "testId": "t05",
+          "input": "61",
+          "accepted": true
+        },
+        {
+          "testId": "t06",
+          "input": "3599",
+          "accepted": true
+        },
+        {
+          "testId": "t07",
+          "input": "3600",
+          "accepted": false
+        },
+        {
+          "testId": "t08",
+          "input": "3661",
+          "accepted": false
+        },
+        {
+          "testId": "t09",
+          "input": "3770",
+          "accepted": false
+        },
+        {
+          "testId": "t10",
+          "input": "86399",
+          "accepted": false
+        },
+        {
+          "testId": "t11",
+          "input": "86400",
+          "accepted": false
+        },
+        {
+          "testId": "t12",
+          "input": "90000",
+          "accepted": false
+        },
+        {
+          "testId": "t13",
+          "input": "1000000000",
+          "accepted": false
+        },
+        {
+          "testId": "t14",
+          "input": "7200",
+          "accepted": false
+        },
+        {
+          "testId": "t15",
+          "input": "3601",
+          "accepted": false
+        }
+      ]
+    },
+    {
+      "id": "TIME_PARTIAL_08",
+      "nativeAcceptedTests": 12,
+      "testCount": 15,
+      "calculatedScore": 8.0,
+      "tests": [
+        {
+          "testId": "t01",
+          "input": "0",
+          "accepted": true
+        },
+        {
+          "testId": "t02",
+          "input": "1",
+          "accepted": true
+        },
+        {
+          "testId": "t03",
+          "input": "59",
+          "accepted": true
+        },
+        {
+          "testId": "t04",
+          "input": "60",
+          "accepted": true
+        },
+        {
+          "testId": "t05",
+          "input": "61",
+          "accepted": true
+        },
+        {
+          "testId": "t06",
+          "input": "3599",
+          "accepted": true
+        },
+        {
+          "testId": "t07",
+          "input": "3600",
+          "accepted": true
+        },
+        {
+          "testId": "t08",
+          "input": "3661",
+          "accepted": true
+        },
+        {
+          "testId": "t09",
+          "input": "3770",
+          "accepted": true
+        },
+        {
+          "testId": "t10",
+          "input": "86399",
+          "accepted": true
+        },
+        {
+          "testId": "t11",
+          "input": "86400",
+          "accepted": false
+        },
+        {
+          "testId": "t12",
+          "input": "90000",
+          "accepted": false
+        },
+        {
+          "testId": "t13",
+          "input": "1000000000",
+          "accepted": false
+        },
+        {
+          "testId": "t14",
+          "input": "7200",
+          "accepted": true
+        },
+        {
+          "testId": "t15",
+          "input": "3601",
+          "accepted": true
+        }
+      ]
+    }
+  ]
+}

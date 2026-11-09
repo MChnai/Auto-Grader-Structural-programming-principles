@@ -1,0 +1,24 @@
+{
+  "pairs" : [ {
+    "astScore" : null,
+    "behaviorScore" : null,
+    "caveat" : "Similarity suggests manual review; no plagiarism decision or score penalty. AST/CFG/behavior fusion has not been evaluated.",
+    "cfgScore" : null,
+    "fusionScore" : null,
+    "k" : 5,
+    "leftId" : "submission-0",
+    "matchedFingerprintCount" : 0,
+    "matchesLeft" : [ ],
+    "matchesRight" : [ ],
+    "modelVersion" : "token-winnowing-1",
+    "reviewSuggested" : false,
+    "rightId" : "submission-1",
+    "schemaVersion" : 1,
+    "status" : "EXPERIMENTAL",
+    "tokenScore" : 0.0,
+    "w" : 4
+  } ],
+  "schemaVersion" : 1,
+  "scoringEffect" : "NONE",
+  "thresholdPercent" : 40.0
+}

@@ -1,0 +1,169 @@
+schemaVersion: 1
+id: T02_TRAPEZOID
+version: 1.0.0
+language: C++
+standard: c++17
+constraints:
+  minN: 0
+  maxN: 100000
+  minValue: -1000000000
+  maxValue: 1000000000
+limits:
+  timeMs: 5000
+  buildTimeMs: 30000
+  memoryMb: 256
+  pids: 32
+  outputBytes: 1000000
+  cpus: 1.0
+suite:
+  version: 1.0.0
+  approvalHash: 32f2423ff47f0ef590c1ff1b3c0d35d31a217475e7b065ef996d7da1b5e67c7f
+  approvedBy: AUTO_GENERATED_DEMO_VERIFIED_LOCAL_NOT_TEACHER_APPROVAL
+  tests:
+  - id: t01
+    input: '10 4 4
+
+      '
+    expected: '24.0 28.0
+
+      '
+    origin: FIXED
+    visibility: PUBLIC
+  - id: t02
+    input: '5 5 2
+
+      '
+    expected: '14.0 10.0
+
+      '
+    origin: FIXED
+    visibility: PUBLIC
+  - id: t03
+    input: '2 1 1
+
+      '
+    expected: '5.23606797749979 1.5
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t04
+    input: '20 10 7
+
+      '
+    expected: '47.20465053408525 105.0
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t05
+    input: '100 1 2
+
+      '
+    expected: '200.0807751281751 101.0
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t06
+    input: '8 6 3
+
+      '
+    expected: '20.32455532033676 21.0
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t07
+    input: '9 3 4
+
+      '
+    expected: '22.0 24.0
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t08
+    input: '12 4 3
+
+      '
+    expected: '26.0 24.0
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t09
+    input: '2 2 10
+
+      '
+    expected: '24.0 20.0
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t10
+    input: '50 40 12
+
+      '
+    expected: '116.0 540.0
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t11
+    input: '7 1 4
+
+      '
+    expected: '18.0 16.0
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t12
+    input: '100 100 100
+
+      '
+    expected: '400.0 10000.0
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t13
+    input: '11 6 2
+
+      '
+    expected: '23.40312423743285 17.0
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t14
+    input: '10 8 0.5
+
+      '
+    expected: '20.23606797749979 4.5
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t15
+    input: '4 2 8
+
+      '
+    expected: '22.1245154965971 24.0
+
+      '
+    origin: FIXED
+    visibility: SECRET
+rubric:
+  id: correctness-only
+  version: 1.0.0
+  maxScore: 10.0
+  weights:
+    correctness: 1.0
+  missingPolicy: EXCLUDE
+  roundingScale: 2
+oracle: APPROVED_OUTPUT
+comparison: FLOAT
+absoluteEpsilon: 1.0e-06
+relativeEpsilon: 1.0e-08

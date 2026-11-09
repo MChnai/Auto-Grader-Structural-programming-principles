@@ -1,0 +1,92 @@
+[
+  {
+    "file": "src/main/java/vn/edu/dlu/autograderx/application/RubricEngine.java",
+    "line": 7,
+    "symbol": "public ScoreBreakdown score"
+  },
+  {
+    "file": "src/main/java/vn/edu/dlu/autograderx/application/AssessmentService.java",
+    "line": 11,
+    "symbol": "public AssessmentReport assess"
+  },
+  {
+    "file": "src/main/java/vn/edu/dlu/autograderx/application/AssessmentService.java",
+    "line": 26,
+    "symbol": "private Status.Assessment classify"
+  },
+  {
+    "file": "src/main/java/vn/edu/dlu/autograderx/adapters/similarity/TokenSimilarity.java",
+    "line": 12,
+    "symbol": "public List<Token> tokenize"
+  },
+  {
+    "file": "src/main/java/vn/edu/dlu/autograderx/adapters/similarity/TokenSimilarity.java",
+    "line": 32,
+    "symbol": "compareFiles"
+  },
+  {
+    "file": "src/main/java/vn/edu/dlu/autograderx/adapters/archive/SafeArchive.java",
+    "line": 11,
+    "symbol": "public Path extract"
+  },
+  {
+    "file": "src/main/java/vn/edu/dlu/autograderx/adapters/data/FileEvidenceRepository.java",
+    "line": 9,
+    "symbol": "public Path save"
+  },
+  {
+    "file": "src/main/java/vn/edu/dlu/autograderx/adapters/data/FileEvidenceRepository.java",
+    "line": 24,
+    "symbol": "Map<String,Object> verify"
+  },
+  {
+    "file": "src/main/java/vn/edu/dlu/autograderx/adapters/data/ProblemLoader.java",
+    "line": 9,
+    "symbol": "public ProblemSpecification load"
+  },
+  {
+    "file": "src/main/java/vn/edu/dlu/autograderx/adapters/data/ProblemLoader.java",
+    "line": 18,
+    "symbol": "public static void requireApproved"
+  },
+  {
+    "file": "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+    "line": 35,
+    "symbol": "public BuildEvidence build"
+  },
+  {
+    "file": "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+    "line": 48,
+    "symbol": "public RunResult run"
+  },
+  {
+    "file": "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+    "line": 32,
+    "symbol": "securityArguments"
+  },
+  {
+    "file": "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+    "line": 61,
+    "symbol": "private RunResult container"
+  },
+  {
+    "file": "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/ProcessIo.java",
+    "line": 11,
+    "symbol": "public Result run"
+  },
+  {
+    "file": "src/main/java/vn/edu/dlu/autograderx/adapters/feedback/RuleFeedback.java",
+    "line": 6,
+    "symbol": "public List<AssessmentReport.Feedback> generate"
+  },
+  {
+    "file": "src/main/java/vn/edu/dlu/autograderx/adapters/app/LocalBatchFacade.java",
+    "line": 8,
+    "symbol": "public Map<String,Object> run"
+  },
+  {
+    "file": "src/main/java/vn/edu/dlu/autograderx/adapters/ai/VerifiedAiFeedback.java",
+    "line": 11,
+    "symbol": "public Result generate"
+  }
+]

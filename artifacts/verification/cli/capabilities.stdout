@@ -1,0 +1,15 @@
+{
+  "capabilities" : {
+    "AIProvider" : "UNSUPPORTED",
+    "AST_CFG_Fusion" : "UNSUPPORTED",
+    "COUNT_DISTINCT_Generator" : "EXPERIMENTAL",
+    "clangAnalysis" : "EXPERIMENTAL",
+    "dockerGrading" : "EXPERIMENTAL",
+    "problemEvidenceRubric" : "AVAILABLE",
+    "scientificRQ1_RQ8" : "NOT_EVALUATED",
+    "tokenSimilarity" : "EXPERIMENTAL"
+  },
+  "imagePinned" : false,
+  "sandboxRequired" : true,
+  "version" : "0.3.0"
+}

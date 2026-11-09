@@ -1,0 +1,42 @@
+{
+  "assessmentStatus" : "COMPILE_ERROR",
+  "build" : {
+    "artifact" : null,
+    "executionStatus" : "BUILD_FAILED",
+    "id" : "build-3255f35d-6028-4865-9438-195ec708ab9a",
+    "imageDigest" : "sha256:53eac8006892261bf6b41847a171c0abdd7bc1ef18d76bf327fbbe1f6a7e87ec",
+    "profile" : "release",
+    "reason" : "DOCKER_STATE_OBSERVED",
+    "sourceHash" : "35276c3b41a6c2b71412704a982d21ed24016e098ff910cb32c15c280610593a",
+    "stderr" : "/src/main.cpp: In function 'int main()':\n/src/main.cpp:2:33: error: expected ';' before 'return'\n    2 | int main(){std::cout << \"broken\" return 0;}\n      |                                 ^~~~~~~\n      |                                 ;\n",
+    "wallMs" : 1492
+  },
+  "createdAt" : "2026-11-09T06:27:41.105275800Z",
+  "executionStatus" : "BUILD_FAILED",
+  "feedback" : [ ],
+  "imageDigest" : "sha256:53eac8006892261bf6b41847a171c0abdd7bc1ef18d76bf327fbbe1f6a7e87ec",
+  "limitations" : [ "Wall clock includes Docker attach/start overhead; no arbitrary subtraction", "CPU and peak RSS are unavailable and remain null", "Only release profile is enabled; no memory-safety score is inferred", "Hash integrity does not provide authenticity against a writer replacing the entire manifest" ],
+  "mode" : "GRADE",
+  "problemHash" : "1618707d0293844173cb51e7d2c3cc2d53cddce7d54cd0f79f98f53c9ddfa980",
+  "problemId" : "T06_TRANSPOSE",
+  "problemVersion" : "1.0.0",
+  "runId" : "run-02e4fe97-2cd0-4e8d-9c68-13e7af1e04c8",
+  "schemaVersion" : 1,
+  "score" : {
+    "components" : [ {
+      "name" : "correctness",
+      "observedRatio" : 0.0,
+      "points" : 0.0,
+      "status" : "OBSERVED",
+      "weight" : 1.0
+    } ],
+    "decision" : "GRADED",
+    "maxScore" : 10.0,
+    "rubricId" : "correctness-only",
+    "rubricVersion" : "1.0.0",
+    "total" : 0.0
+  },
+  "submissionHash" : "84832d451846c42162af78e8951aedd6998b5e583bdfdf8b1090d6bf5f405935",
+  "suiteHash" : "18bb787b506782125e793345da2535d11e74f4c974777306f11f85f73ab0b72a",
+  "tests" : [ ]
+}

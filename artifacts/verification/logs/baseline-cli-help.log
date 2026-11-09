@@ -1,0 +1,7 @@
+Usage: autograder [-hV] [COMMAND]
+Hệ thống chấm điểm bài nộp & kiểm tra đạo văn tự động - Trường Đại Học Đà Lạt
+  -h, --help      Show this help message and exit.
+  -V, --version   Print version information and exit.
+Commands:
+  grade             Biên dịch và chấm điểm bài nộp ZIP
+  check-plagiarism  Kiểm tra độ tương đồng mã nguồn giữa danh sách file ZIP

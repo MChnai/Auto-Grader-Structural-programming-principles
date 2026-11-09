@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "taskId": "AX-P11-05",
+  "commit": "5f329d715680a0820e3fd9c038d71f337df697e3",
+  "files": {
+    "commands.log": "19277936381655642b5c1542ee844f27a1b738759d4799c56512ebcc709ae82f",
+    "implementation.md": "19305b80c9b76516e25c64602dc638a01e43b96f108899e2242ffa031ed9a3a1",
+    "observed-results.json": "7871053b7aa64f273accf74f867af1e5158bf45757bdb46fac5be08ad2308c36",
+    "request.md": "b7fcb464d8b77040abd45414dc01915028fe21e989b170fc50752a27ebd344c5",
+    "conclusion.md": "79297205e4185058f2d7f0375c3f875924eee66f236788a2fa6b1f6b66c42384"
+  },
+  "evidenceIndex": [
+    "experiments/protocol-v1.md",
+    "scripts/analyze_paired.py"
+  ],
+  "researchDataObserved": false
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string"
+      },
+      "kind": {
+        "type": "string",
+        "enum": [
+          "OBSERVATION"
+        ]
+      },
+      "evidenceId": {
+        "type": "string"
+      },
+      "verdict": {
+        "type": "string",
+        "enum": [
+          "ACCEPTED",
+          "WRONG_ANSWER",
+          "COMPILE_ERROR",
+          "RUNTIME_ERROR",
+          "TLE",
+          "MLE",
+          "OLE",
+          "SANITIZER_FINDING",
+          "NOT_GRADED"
+        ]
+      },
+      "message": {
+        "type": "string"
+      },
+      "language": {
+        "type": "string",
+        "enum": [
+          "vi",
+          "en"
+        ]
+      }
+    },
+    "required": [
+      "id",
+      "kind",
+      "evidenceId",
+      "verdict",
+      "message",
+      "language"
+    ]
+  }
+}

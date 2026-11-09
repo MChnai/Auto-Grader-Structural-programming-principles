@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "baseDigest": "gcc@sha256:d47e63a2a4621ff4da4e0825bfe8c52c2e65e957333d7878e5c3a6eee2cd525e",
+  "imageId": "sha256:53eac8006892261bf6b41847a171c0abdd7bc1ef18d76bf327fbbe1f6a7e87ec",
+  "toolchainBuild": "apt packages resolved during build; runtime image pinned; not a bit-identical image-build claim"
+}

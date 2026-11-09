@@ -1,0 +1,362 @@
+[
+  {
+    "id": "T01_ARITH",
+    "title": "Năm phép toán số nguyên",
+    "topic": 1,
+    "printedPage": 26,
+    "pdfPage": 26,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T01_TRIANGLE",
+    "title": "Chu vi và diện tích tam giác",
+    "topic": 1,
+    "printedPage": 26,
+    "pdfPage": 26,
+    "testCount": 15,
+    "comparison": "FLOAT"
+  },
+  {
+    "id": "T01_TIME",
+    "title": "Đổi giây thành giờ:phút:giây",
+    "topic": 1,
+    "printedPage": 26,
+    "pdfPage": 26,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T01_POWER",
+    "title": "Tổng hai lũy thừa",
+    "topic": 1,
+    "printedPage": 27,
+    "pdfPage": 27,
+    "testCount": 15,
+    "comparison": "FLOAT"
+  },
+  {
+    "id": "T02_CIRCLE",
+    "title": "Hàm tính chu vi, diện tích hình tròn",
+    "topic": 2,
+    "printedPage": 44,
+    "pdfPage": 44,
+    "testCount": 15,
+    "comparison": "FLOAT"
+  },
+  {
+    "id": "T02_TRAPEZOID",
+    "title": "Hình thang cân",
+    "topic": 2,
+    "printedPage": 45,
+    "pdfPage": 45,
+    "testCount": 15,
+    "comparison": "FLOAT"
+  },
+  {
+    "id": "T02_CYLINDER",
+    "title": "Các đại lượng của hình trụ",
+    "topic": 2,
+    "printedPage": 46,
+    "pdfPage": 46,
+    "testCount": 15,
+    "comparison": "FLOAT"
+  },
+  {
+    "id": "T02_DISTANCE",
+    "title": "Khoảng cách hai điểm",
+    "topic": 2,
+    "printedPage": 47,
+    "pdfPage": 47,
+    "testCount": 15,
+    "comparison": "FLOAT"
+  },
+  {
+    "id": "T03_LINEAR",
+    "title": "Phương trình bậc nhất",
+    "topic": 3,
+    "printedPage": 69,
+    "pdfPage": 69,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T03_CALCULATOR",
+    "title": "Máy tính dùng switch",
+    "topic": 3,
+    "printedPage": 69,
+    "pdfPage": 69,
+    "testCount": 15,
+    "comparison": "FLOAT"
+  },
+  {
+    "id": "T03_BASE",
+    "title": "Đổi cơ số 2 đến 16",
+    "topic": 3,
+    "printedPage": 70,
+    "pdfPage": 70,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T03_PERFECT",
+    "title": "Kiểm tra số hoàn chỉnh",
+    "topic": 3,
+    "printedPage": 71,
+    "pdfPage": 71,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T04_MENU_DIGITS",
+    "title": "Menu đếm, đảo và tổng chữ số",
+    "topic": 4,
+    "printedPage": 91,
+    "pdfPage": 91,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T04_MENU_BASE",
+    "title": "Menu đổi cơ số",
+    "topic": 4,
+    "printedPage": 91,
+    "pdfPage": 91,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T04_MENU_PRIME",
+    "title": "Menu số nguyên tố",
+    "topic": 4,
+    "printedPage": 92,
+    "pdfPage": 92,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T04_MENU_DIVISORS",
+    "title": "Menu ước số và lũy thừa hai",
+    "topic": 4,
+    "printedPage": 92,
+    "pdfPage": 92,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T05_FIND",
+    "title": "Vị trí xuất hiện đầu tiên",
+    "topic": 5,
+    "printedPage": 114,
+    "pdfPage": 114,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T05_LAST_PRIME",
+    "title": "Vị trí số nguyên tố cuối cùng",
+    "topic": 5,
+    "printedPage": 114,
+    "pdfPage": 114,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T05_MODE",
+    "title": "Phần tử xuất hiện nhiều nhất",
+    "topic": 5,
+    "printedPage": 114,
+    "pdfPage": 114,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T05_ODD_COUNT",
+    "title": "Đếm số lẻ trong mảng",
+    "topic": 5,
+    "printedPage": 114,
+    "pdfPage": 114,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T05_SORT_POSITIVE",
+    "title": "Sắp số dương, giữ vị trí phần tử khác",
+    "topic": 5,
+    "printedPage": 114,
+    "pdfPage": 114,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T05_UNIQUE",
+    "title": "Xóa phần tử trùng, giữ lần đầu",
+    "topic": 5,
+    "printedPage": 115,
+    "pdfPage": 115,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T06_TRANSPOSE",
+    "title": "Ma trận chuyển vị",
+    "topic": 6,
+    "printedPage": 146,
+    "pdfPage": 146,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T06_ADD",
+    "title": "Cộng hai ma trận",
+    "topic": 6,
+    "printedPage": 146,
+    "pdfPage": 146,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T06_MULTIPLY",
+    "title": "Nhân hai ma trận",
+    "topic": 6,
+    "printedPage": 146,
+    "pdfPage": 146,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T06_SPIRAL",
+    "title": "Điền ma trận xoắn ốc",
+    "topic": 6,
+    "printedPage": 145,
+    "pdfPage": 145,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T07_REVERSE",
+    "title": "Đảo ngược chuỗi",
+    "topic": 7,
+    "printedPage": 165,
+    "pdfPage": 165,
+    "testCount": 15,
+    "comparison": "EXACT"
+  },
+  {
+    "id": "T07_PALINDROME",
+    "title": "Kiểm tra chuỗi đối xứng",
+    "topic": 7,
+    "printedPage": 165,
+    "pdfPage": 165,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T07_NORMALIZE_NAME",
+    "title": "Chuẩn hóa tên",
+    "topic": 7,
+    "printedPage": 166,
+    "pdfPage": 166,
+    "testCount": 15,
+    "comparison": "EXACT"
+  },
+  {
+    "id": "T07_WORD_COUNT",
+    "title": "Đếm từ",
+    "topic": 7,
+    "printedPage": 166,
+    "pdfPage": 166,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T07_REMOVE_DIGITS",
+    "title": "Xóa ký tự số",
+    "topic": 7,
+    "printedPage": 166,
+    "pdfPage": 166,
+    "testCount": 15,
+    "comparison": "EXACT"
+  },
+  {
+    "id": "T07_FIND_SUBSTRING",
+    "title": "Tìm vị trí chuỗi con",
+    "topic": 7,
+    "printedPage": 166,
+    "pdfPage": 166,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T08_FRACTION_REDUCE",
+    "title": "Rút gọn phân số bằng struct",
+    "topic": 8,
+    "printedPage": 187,
+    "pdfPage": 187,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T08_FRACTION_SUM",
+    "title": "Tổng mảng phân số",
+    "topic": 8,
+    "printedPage": 187,
+    "pdfPage": 187,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T08_STUDENT_SORT",
+    "title": "Sắp sinh viên theo điểm",
+    "topic": 8,
+    "printedPage": 186,
+    "pdfPage": 186,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T08_CLASSIFY",
+    "title": "Xếp loại học lực sinh viên",
+    "topic": 8,
+    "printedPage": 186,
+    "pdfPage": 186,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T09_DYNAMIC_MEAN",
+    "title": "Mảng động: trung bình cộng",
+    "topic": 9,
+    "printedPage": 229,
+    "pdfPage": 229,
+    "testCount": 15,
+    "comparison": "FLOAT"
+  },
+  {
+    "id": "T09_DYNAMIC_SQUARES",
+    "title": "Mảng động: tổng bình phương",
+    "topic": 9,
+    "printedPage": 229,
+    "pdfPage": 229,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T09_MAX_ADJACENT",
+    "title": "Độ lệch hai phần tử liên tiếp",
+    "topic": 9,
+    "printedPage": 229,
+    "pdfPage": 229,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  },
+  {
+    "id": "T09_CIRCULAR_SUM",
+    "title": "Tổng k phần tử liên tiếp xoay vòng",
+    "topic": 9,
+    "printedPage": 229,
+    "pdfPage": 229,
+    "testCount": 15,
+    "comparison": "TRAILING"
+  }
+]

@@ -1,0 +1,288 @@
+{
+  "mode": "validate",
+  "results": [
+    {
+      "problem": "T01_ARITH",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_POWER",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_TIME",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_TRIANGLE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T02_CIRCLE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T02_CYLINDER",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T02_DISTANCE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T02_TRAPEZOID",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T03_BASE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T03_CALCULATOR",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T03_LINEAR",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T03_PERFECT",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T04_MENU_BASE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T04_MENU_DIGITS",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T04_MENU_DIVISORS",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T04_MENU_PRIME",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_FIND",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_LAST_PRIME",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_MODE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_ODD_COUNT",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_SORT_POSITIVE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_UNIQUE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T06_ADD",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T06_MULTIPLY",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T06_SPIRAL",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T06_TRANSPOSE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_FIND_SUBSTRING",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_NORMALIZE_NAME",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_PALINDROME",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_REMOVE_DIGITS",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_REVERSE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_WORD_COUNT",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T08_CLASSIFY",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T08_FRACTION_REDUCE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T08_FRACTION_SUM",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T08_STUDENT_SORT",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T09_CIRCULAR_SUM",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T09_DYNAMIC_MEAN",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T09_DYNAMIC_SQUARES",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T09_MAX_ADJACENT",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    }
+  ],
+  "passed": 40,
+  "failed": 0,
+  "blocked": 0
+}

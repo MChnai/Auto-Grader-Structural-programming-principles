@@ -1,0 +1,650 @@
+{
+  "projectVersion": "2.0.0",
+  "mode": "validate",
+  "selectedSubmissions": 123,
+  "results": [
+    {
+      "problem": "T01_ARITH",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_ARITH",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_POWER",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_POWER",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_TIME",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_TIME",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_TRIANGLE",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_TRIANGLE",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T02_CIRCLE",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T02_CIRCLE",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T02_CYLINDER",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T02_CYLINDER",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T02_DISTANCE",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T02_DISTANCE",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T02_TRAPEZOID",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T02_TRAPEZOID",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T03_BASE",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T03_BASE",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T03_CALCULATOR",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T03_CALCULATOR",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T03_LINEAR",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T03_LINEAR",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T03_PERFECT",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T03_PERFECT",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T04_MENU_BASE",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T04_MENU_BASE",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T04_MENU_DIGITS",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T04_MENU_DIGITS",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T04_MENU_DIVISORS",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T04_MENU_DIVISORS",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T04_MENU_PRIME",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T04_MENU_PRIME",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_FIND",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_FIND",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_LAST_PRIME",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_LAST_PRIME",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_MODE",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_MODE",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_ODD_COUNT",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_ODD_COUNT",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_SORT_POSITIVE",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_SORT_POSITIVE",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_UNIQUE",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_UNIQUE",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T06_ADD",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T06_ADD",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T06_MULTIPLY",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T06_MULTIPLY",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T06_SPIRAL",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T06_SPIRAL",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T06_TRANSPOSE",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T06_TRANSPOSE",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_FIND_SUBSTRING",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_FIND_SUBSTRING",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_NORMALIZE_NAME",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_NORMALIZE_NAME",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_PALINDROME",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_PALINDROME",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_REMOVE_DIGITS",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_REMOVE_DIGITS",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_REVERSE",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_REVERSE",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_WORD_COUNT",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_WORD_COUNT",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T08_CLASSIFY",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T08_CLASSIFY",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T08_FRACTION_REDUCE",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T08_FRACTION_REDUCE",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T08_FRACTION_SUM",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T08_FRACTION_SUM",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T08_STUDENT_SORT",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T08_STUDENT_SORT",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T09_CIRCULAR_SUM",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T09_CIRCULAR_SUM",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T09_DYNAMIC_MEAN",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T09_DYNAMIC_MEAN",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T09_DYNAMIC_SQUARES",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T09_DYNAMIC_SQUARES",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T09_MAX_ADJACENT",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T09_MAX_ADJACENT",
+      "caseId": "VALIDATE-yaml",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    }
+  ],
+  "passed": 80,
+  "failed": 0,
+  "blocked": 0
+}

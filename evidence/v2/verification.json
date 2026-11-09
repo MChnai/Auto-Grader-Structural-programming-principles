@@ -1,0 +1,52 @@
+{
+  "projectVersion": "2.0.0",
+  "build": {
+    "status": "PASS",
+    "java": "21.0.13",
+    "maven": "3.9.9",
+    "compilerTarget": 21,
+    "command": "mvn -B -ntp -Dmaven.compiler.release= -Dmaven.compiler.source=21 -Dmaven.compiler.target=21 clean verify",
+    "environmentNote": "Container includes the Java 21 compiler module but not ct.sym. Local validation uses source/target 21. The project POM retains release 21 for a full JDK."
+  },
+  "junit": {
+    "tests": 75,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "course": {
+    "problems": 40,
+    "testcases": 600,
+    "submissionVariants": 123,
+    "integrity": "PASS"
+  },
+  "problemValidation": {
+    "formats": [
+      "json",
+      "yaml"
+    ],
+    "passed": 80,
+    "failed": 0,
+    "blocked": 0
+  },
+  "historicalEvidence": {
+    "total": 124,
+    "passed": 122,
+    "failed": 2,
+    "unchangedFromInputs": true
+  },
+  "blockedHandling": {
+    "validated": 1,
+    "blocked": 3,
+    "expected": 3,
+    "status": "PASS"
+  },
+  "dockerE2E": {
+    "status": "NOT_RUN_HERE",
+    "reason": "Docker CLI/daemon unavailable in packaging environment"
+  },
+  "jar": {
+    "path": "dist/autograder-x-cli.jar",
+    "sha256": "9b4dcb955f85c262fb0d8fdb2e2591ca8a224b5cc612933554e60726c4648319"
+  }
+}

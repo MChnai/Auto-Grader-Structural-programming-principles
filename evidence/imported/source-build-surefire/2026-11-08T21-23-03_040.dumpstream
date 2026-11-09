@@ -1,0 +1,5 @@
+# Created at 2026-11-08T21:23:03.173
+Boot Manifest-JAR contains absolute paths in classpath 'G:\STUDY\HKI_3Year\DACN\AutoGrader-X_Source_CapNhat\AutoGrader-X\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

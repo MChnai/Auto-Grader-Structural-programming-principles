@@ -1,0 +1,5 @@
+**/target
+.git
+legacy
+artifacts
+workspace

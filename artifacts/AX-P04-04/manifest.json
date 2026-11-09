@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "taskId": "AX-P04-04",
+  "commit": "5f329d715680a0820e3fd9c038d71f337df697e3",
+  "files": {
+    "commands.log": "42830b3b3b439c5ac06416f4c1860c965c0cdc61f5ea686a7165d6afabb1a323",
+    "implementation.md": "9b60ae81edaf70ecf63d72ce674a6f57f4bf074bfa05d9feb3e7b539cd220062",
+    "observed-results.json": "f82e02c70b9541b6a14480676c323981115a4c56bff0372c29068f294af5331b",
+    "request.md": "d598f421ca71f7f89481f815725c2c8cc6db6de530fd73a1b29ee159e6583e22",
+    "conclusion.md": "bf1167378f1430dda3369de9b62c2eb0f0d30cec7941ac1daa5579bf0cff6e30"
+  },
+  "evidenceIndex": [
+    "tools/clang-analyzer/main.cpp",
+    "docker/Dockerfile"
+  ],
+  "researchDataObserved": false
+}

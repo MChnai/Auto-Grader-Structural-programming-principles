@@ -1,0 +1,923 @@
+[0.001s][warning][perf,memops] Cannot use file /tmp/hsperfdata_agent/6 because it is locked by another process (errno = 11)
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< vn.edu.dlu:autograder >------------------------
+[INFO] Building AutoGrader CLI 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ autograder ---
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ autograder ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ autograder ---
+[INFO] skip non existing resourceDirectory /workspace/scratch/7e099f3e1a3f/source/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ autograder ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.1.2:test (default-test) @ autograder ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running vn.edu.dlu.autograder.regression.ArchiveRegressionTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.105 s -- in vn.edu.dlu.autograder.regression.ArchiveRegressionTest
+[INFO] Running vn.edu.dlu.autograder.regression.SimilarityRegressionTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in vn.edu.dlu.autograder.regression.SimilarityRegressionTest
+[INFO] Running vn.edu.dlu.autograder.checker.OutputCheckerTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.025 s -- in vn.edu.dlu.autograder.checker.OutputCheckerTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.3.0:jar (default-jar) @ autograder ---
+[INFO] Building jar: /workspace/scratch/7e099f3e1a3f/source/target/autograder-1.0.0.jar
+[INFO] 
+[INFO] --- shade:3.5.1:shade (default) @ autograder ---
+[INFO] Including com.github.docker-java:docker-java-core:jar:3.3.6 in the shaded jar.
+[INFO] Including com.github.docker-java:docker-java-api:jar:3.3.6 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.core:jackson-annotations:jar:2.15.3 in the shaded jar.
+[INFO] Including com.github.docker-java:docker-java-transport:jar:3.3.6 in the shaded jar.
+[INFO] Including org.slf4j:slf4j-api:jar:2.0.9 in the shaded jar.
+[INFO] Including commons-io:commons-io:jar:2.13.0 in the shaded jar.
+[INFO] Including org.apache.commons:commons-compress:jar:1.21 in the shaded jar.
+[INFO] Including org.apache.commons:commons-lang3:jar:3.13.0 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.core:jackson-databind:jar:2.15.3 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.core:jackson-core:jar:2.15.3 in the shaded jar.
+[INFO] Including com.google.guava:guava:jar:19.0 in the shaded jar.
+[INFO] Including org.bouncycastle:bcpkix-jdk18on:jar:1.76 in the shaded jar.
+[INFO] Including org.bouncycastle:bcprov-jdk18on:jar:1.76 in the shaded jar.
+[INFO] Including org.bouncycastle:bcutil-jdk18on:jar:1.76 in the shaded jar.
+[INFO] Including com.github.docker-java:docker-java-transport-zerodep:jar:3.3.6 in the shaded jar.
+[INFO] Including net.java.dev.jna:jna:jar:5.13.0 in the shaded jar.
+[INFO] Including info.picocli:picocli:jar:4.7.5 in the shaded jar.
+[INFO] Including org.springframework.boot:spring-boot-starter-web:jar:3.2.0 in the shaded jar.
+[INFO] Including org.springframework.boot:spring-boot-starter:jar:3.2.0 in the shaded jar.
+[INFO] Including org.springframework.boot:spring-boot:jar:3.2.0 in the shaded jar.
+[INFO] Including org.springframework.boot:spring-boot-autoconfigure:jar:3.2.0 in the shaded jar.
+[INFO] Including org.springframework.boot:spring-boot-starter-logging:jar:3.2.0 in the shaded jar.
+[INFO] Including ch.qos.logback:logback-classic:jar:1.4.11 in the shaded jar.
+[INFO] Including ch.qos.logback:logback-core:jar:1.4.11 in the shaded jar.
+[INFO] Including org.apache.logging.log4j:log4j-to-slf4j:jar:2.21.1 in the shaded jar.
+[INFO] Including org.apache.logging.log4j:log4j-api:jar:2.21.1 in the shaded jar.
+[INFO] Including org.slf4j:jul-to-slf4j:jar:2.0.9 in the shaded jar.
+[INFO] Including jakarta.annotation:jakarta.annotation-api:jar:2.1.1 in the shaded jar.
+[INFO] Including org.springframework:spring-core:jar:6.1.1 in the shaded jar.
+[INFO] Including org.springframework:spring-jcl:jar:6.1.1 in the shaded jar.
+[INFO] Including org.yaml:snakeyaml:jar:2.2 in the shaded jar.
+[INFO] Including org.springframework.boot:spring-boot-starter-json:jar:3.2.0 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.15.3 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.15.3 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.15.3 in the shaded jar.
+[INFO] Including org.springframework.boot:spring-boot-starter-tomcat:jar:3.2.0 in the shaded jar.
+[INFO] Including org.apache.tomcat.embed:tomcat-embed-core:jar:10.1.16 in the shaded jar.
+[INFO] Including org.apache.tomcat.embed:tomcat-embed-el:jar:10.1.16 in the shaded jar.
+[INFO] Including org.apache.tomcat.embed:tomcat-embed-websocket:jar:10.1.16 in the shaded jar.
+[INFO] Including org.springframework:spring-web:jar:6.1.1 in the shaded jar.
+[INFO] Including org.springframework:spring-beans:jar:6.1.1 in the shaded jar.
+[INFO] Including io.micrometer:micrometer-observation:jar:1.12.0 in the shaded jar.
+[INFO] Including io.micrometer:micrometer-commons:jar:1.12.0 in the shaded jar.
+[INFO] Including org.springframework:spring-webmvc:jar:6.1.1 in the shaded jar.
+[INFO] Including org.springframework:spring-aop:jar:6.1.1 in the shaded jar.
+[INFO] Including org.springframework:spring-context:jar:6.1.1 in the shaded jar.
+[INFO] Including org.springframework:spring-expression:jar:6.1.1 in the shaded jar.
+[INFO] Including org.springdoc:springdoc-openapi-starter-webmvc-ui:jar:2.3.0 in the shaded jar.
+[INFO] Including org.springdoc:springdoc-openapi-starter-webmvc-api:jar:2.3.0 in the shaded jar.
+[INFO] Including org.springdoc:springdoc-openapi-starter-common:jar:2.3.0 in the shaded jar.
+[INFO] Including io.swagger.core.v3:swagger-core-jakarta:jar:2.2.19 in the shaded jar.
+[INFO] Including io.swagger.core.v3:swagger-annotations-jakarta:jar:2.2.19 in the shaded jar.
+[INFO] Including io.swagger.core.v3:swagger-models-jakarta:jar:2.2.19 in the shaded jar.
+[INFO] Including jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.1 in the shaded jar.
+[INFO] Including jakarta.activation:jakarta.activation-api:jar:2.1.2 in the shaded jar.
+[INFO] Including jakarta.validation:jakarta.validation-api:jar:3.0.2 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.15.3 in the shaded jar.
+[INFO] Including org.webjars:swagger-ui:jar:5.10.3 in the shaded jar.
+[INFO] Dependency-reduced POM written at: /workspace/scratch/7e099f3e1a3f/source/dependency-reduced-pom.xml
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] springdoc-openapi-starter-common-2.3.0.jar, springdoc-openapi-starter-webmvc-api-2.3.0.jar, springdoc-openapi-starter-webmvc-ui-2.3.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/COPYRIGHT
+[WARNING] spring-aop-6.1.1.jar, spring-beans-6.1.1.jar, spring-context-6.1.1.jar, spring-core-6.1.1.jar, spring-expression-6.1.1.jar, spring-jcl-6.1.1.jar, spring-web-6.1.1.jar, spring-webmvc-6.1.1.jar define 2 overlapping resources: 
+[WARNING]   - META-INF/license.txt
+[WARNING]   - META-INF/notice.txt
+[WARNING] autograder-1.0.0.jar, bcpkix-jdk18on-1.76.jar, bcprov-jdk18on-1.76.jar, bcutil-jdk18on-1.76.jar, commons-compress-1.21.jar, commons-io-2.13.0.jar, commons-lang3-3.13.0.jar, docker-java-api-3.3.6.jar, docker-java-core-3.3.6.jar, docker-java-transport-3.3.6.jar, docker-java-transport-zerodep-3.3.6.jar, guava-19.0.jar, jackson-annotations-2.15.3.jar, jackson-core-2.15.3.jar, jackson-databind-2.15.3.jar, jackson-dataformat-yaml-2.15.3.jar, jackson-datatype-jdk8-2.15.3.jar, jackson-datatype-jsr310-2.15.3.jar, jackson-module-parameter-names-2.15.3.jar, jakarta.activation-api-2.1.2.jar, jakarta.annotation-api-2.1.1.jar, jakarta.validation-api-3.0.2.jar, jakarta.xml.bind-api-4.0.1.jar, jna-5.13.0.jar, jul-to-slf4j-2.0.9.jar, log4j-api-2.21.1.jar, log4j-to-slf4j-2.21.1.jar, logback-classic-1.4.11.jar, logback-core-1.4.11.jar, micrometer-commons-1.12.0.jar, micrometer-observation-1.12.0.jar, picocli-4.7.5.jar, slf4j-api-2.0.9.jar, snakeyaml-2.2.jar, spring-aop-6.1.1.jar, spring-beans-6.1.1.jar, spring-boot-3.2.0.jar, spring-boot-autoconfigure-3.2.0.jar, spring-boot-starter-3.2.0.jar, spring-boot-starter-json-3.2.0.jar, spring-boot-starter-logging-3.2.0.jar, spring-boot-starter-tomcat-3.2.0.jar, spring-boot-starter-web-3.2.0.jar, spring-context-6.1.1.jar, spring-core-6.1.1.jar, spring-expression-6.1.1.jar, spring-jcl-6.1.1.jar, spring-web-6.1.1.jar, spring-webmvc-6.1.1.jar, springdoc-openapi-starter-common-2.3.0.jar, springdoc-openapi-starter-webmvc-api-2.3.0.jar, springdoc-openapi-starter-webmvc-ui-2.3.0.jar, swagger-annotations-jakarta-2.2.19.jar, swagger-core-jakarta-2.2.19.jar, swagger-models-jakarta-2.2.19.jar, swagger-ui-5.10.3.jar, tomcat-embed-core-10.1.16.jar, tomcat-embed-el-10.1.16.jar, tomcat-embed-websocket-10.1.16.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] bcpkix-jdk18on-1.76.jar, bcprov-jdk18on-1.76.jar, bcutil-jdk18on-1.76.jar, jackson-core-2.15.3.jar, jackson-databind-2.15.3.jar, jackson-dataformat-yaml-2.15.3.jar, jackson-datatype-jdk8-2.15.3.jar, jackson-datatype-jsr310-2.15.3.jar, jackson-module-parameter-names-2.15.3.jar, jul-to-slf4j-2.0.9.jar, picocli-4.7.5.jar, slf4j-api-2.0.9.jar, snakeyaml-2.2.jar define 1 overlapping classes: 
+[WARNING]   - META-INF.versions.9.module-info
+[WARNING] docker-java-transport-zerodep-3.3.6.jar, jackson-annotations-2.15.3.jar, jackson-core-2.15.3.jar, jackson-databind-2.15.3.jar, jackson-dataformat-yaml-2.15.3.jar, jackson-datatype-jdk8-2.15.3.jar, jackson-datatype-jsr310-2.15.3.jar, jackson-module-parameter-names-2.15.3.jar, log4j-api-2.21.1.jar, log4j-to-slf4j-2.21.1.jar, micrometer-commons-1.12.0.jar, micrometer-observation-1.12.0.jar, swagger-annotations-jakarta-2.2.19.jar, swagger-core-jakarta-2.2.19.jar, swagger-models-jakarta-2.2.19.jar, tomcat-embed-core-10.1.16.jar, tomcat-embed-el-10.1.16.jar, tomcat-embed-websocket-10.1.16.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/NOTICE
+[WARNING] commons-compress-1.21.jar, commons-io-2.13.0.jar, commons-lang3-3.13.0.jar, docker-java-transport-zerodep-3.3.6.jar, spring-boot-3.2.0.jar, spring-boot-autoconfigure-3.2.0.jar, spring-boot-starter-3.2.0.jar, spring-boot-starter-json-3.2.0.jar, spring-boot-starter-logging-3.2.0.jar, spring-boot-starter-tomcat-3.2.0.jar, spring-boot-starter-web-3.2.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/NOTICE.txt
+[WARNING] docker-java-transport-zerodep-3.3.6.jar, log4j-api-2.21.1.jar, log4j-to-slf4j-2.21.1.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/DEPENDENCIES
+[WARNING] spring-aop-6.1.1.jar, spring-beans-6.1.1.jar, spring-context-6.1.1.jar, spring-webmvc-6.1.1.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/spring.tooling
+[WARNING] commons-compress-1.21.jar, commons-io-2.13.0.jar, commons-lang3-3.13.0.jar, docker-java-transport-zerodep-3.3.6.jar, jul-to-slf4j-2.0.9.jar, slf4j-api-2.0.9.jar, spring-boot-3.2.0.jar, spring-boot-autoconfigure-3.2.0.jar, spring-boot-starter-3.2.0.jar, spring-boot-starter-json-3.2.0.jar, spring-boot-starter-logging-3.2.0.jar, spring-boot-starter-tomcat-3.2.0.jar, spring-boot-starter-web-3.2.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/LICENSE.txt
+[WARNING] spring-aop-6.1.1.jar, spring-beans-6.1.1.jar, spring-boot-3.2.0.jar, spring-boot-autoconfigure-3.2.0.jar, spring-context-6.1.1.jar, spring-core-6.1.1.jar, spring-web-6.1.1.jar, springdoc-openapi-starter-common-2.3.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/spring/aot.factories
+[WARNING] spring-boot-3.2.0.jar, spring-boot-autoconfigure-3.2.0.jar, springdoc-openapi-starter-common-2.3.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/spring-configuration-metadata.json
+[WARNING] spring-web-6.1.1.jar, tomcat-embed-el-10.1.16.jar, tomcat-embed-websocket-10.1.16.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/web-fragment.xml
+[WARNING] docker-java-transport-zerodep-3.3.6.jar, jackson-annotations-2.15.3.jar, jackson-core-2.15.3.jar, jackson-databind-2.15.3.jar, jackson-dataformat-yaml-2.15.3.jar, jackson-datatype-jdk8-2.15.3.jar, jackson-datatype-jsr310-2.15.3.jar, jackson-module-parameter-names-2.15.3.jar, jna-5.13.0.jar, log4j-api-2.21.1.jar, log4j-to-slf4j-2.21.1.jar, micrometer-commons-1.12.0.jar, micrometer-observation-1.12.0.jar, springdoc-openapi-starter-common-2.3.0.jar, springdoc-openapi-starter-webmvc-api-2.3.0.jar, springdoc-openapi-starter-webmvc-ui-2.3.0.jar, swagger-annotations-jakarta-2.2.19.jar, swagger-core-jakarta-2.2.19.jar, swagger-models-jakarta-2.2.19.jar, tomcat-embed-core-10.1.16.jar, tomcat-embed-el-10.1.16.jar, tomcat-embed-websocket-10.1.16.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/LICENSE
+[WARNING] spring-boot-3.2.0.jar, spring-boot-autoconfigure-3.2.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/additional-spring-configuration-metadata.json
+[WARNING] jakarta.activation-api-2.1.2.jar, jakarta.annotation-api-2.1.1.jar, jakarta.xml.bind-api-4.0.1.jar define 2 overlapping resources: 
+[WARNING]   - META-INF/LICENSE.md
+[WARNING]   - META-INF/NOTICE.md
+[WARNING] maven-shade-plugin has detected that some files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the file is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Replacing original artifact with shaded artifact.
+[INFO] Replacing /workspace/scratch/7e099f3e1a3f/source/target/autograder-1.0.0.jar with /workspace/scratch/7e099f3e1a3f/source/target/autograder-1.0.0-shaded.jar
+[INFO] 
+[INFO] --- shade:3.5.1:shade (build-cli-jar) @ autograder ---
+[INFO] Including com.github.docker-java:docker-java-core:jar:3.3.6 in the shaded jar.
+[INFO] Including com.github.docker-java:docker-java-api:jar:3.3.6 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.core:jackson-annotations:jar:2.15.3 in the shaded jar.
+[INFO] Including com.github.docker-java:docker-java-transport:jar:3.3.6 in the shaded jar.
+[INFO] Including org.slf4j:slf4j-api:jar:2.0.9 in the shaded jar.
+[INFO] Including commons-io:commons-io:jar:2.13.0 in the shaded jar.
+[INFO] Including org.apache.commons:commons-compress:jar:1.21 in the shaded jar.
+[INFO] Including org.apache.commons:commons-lang3:jar:3.13.0 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.core:jackson-databind:jar:2.15.3 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.core:jackson-core:jar:2.15.3 in the shaded jar.
+[INFO] Including com.google.guava:guava:jar:19.0 in the shaded jar.
+[INFO] Including org.bouncycastle:bcpkix-jdk18on:jar:1.76 in the shaded jar.
+[INFO] Including org.bouncycastle:bcprov-jdk18on:jar:1.76 in the shaded jar.
+[INFO] Including org.bouncycastle:bcutil-jdk18on:jar:1.76 in the shaded jar.
+[INFO] Including com.github.docker-java:docker-java-transport-zerodep:jar:3.3.6 in the shaded jar.
+[INFO] Including net.java.dev.jna:jna:jar:5.13.0 in the shaded jar.
+[INFO] Including info.picocli:picocli:jar:4.7.5 in the shaded jar.
+[INFO] Including org.springframework.boot:spring-boot-starter-web:jar:3.2.0 in the shaded jar.
+[INFO] Including org.springframework.boot:spring-boot-starter:jar:3.2.0 in the shaded jar.
+[INFO] Including org.springframework.boot:spring-boot:jar:3.2.0 in the shaded jar.
+[INFO] Including org.springframework.boot:spring-boot-autoconfigure:jar:3.2.0 in the shaded jar.
+[INFO] Including org.springframework.boot:spring-boot-starter-logging:jar:3.2.0 in the shaded jar.
+[INFO] Including ch.qos.logback:logback-classic:jar:1.4.11 in the shaded jar.
+[INFO] Including ch.qos.logback:logback-core:jar:1.4.11 in the shaded jar.
+[INFO] Including org.apache.logging.log4j:log4j-to-slf4j:jar:2.21.1 in the shaded jar.
+[INFO] Including org.apache.logging.log4j:log4j-api:jar:2.21.1 in the shaded jar.
+[INFO] Including org.slf4j:jul-to-slf4j:jar:2.0.9 in the shaded jar.
+[INFO] Including jakarta.annotation:jakarta.annotation-api:jar:2.1.1 in the shaded jar.
+[INFO] Including org.springframework:spring-core:jar:6.1.1 in the shaded jar.
+[INFO] Including org.springframework:spring-jcl:jar:6.1.1 in the shaded jar.
+[INFO] Including org.yaml:snakeyaml:jar:2.2 in the shaded jar.
+[INFO] Including org.springframework.boot:spring-boot-starter-json:jar:3.2.0 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.15.3 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.15.3 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.15.3 in the shaded jar.
+[INFO] Including org.springframework.boot:spring-boot-starter-tomcat:jar:3.2.0 in the shaded jar.
+[INFO] Including org.apache.tomcat.embed:tomcat-embed-core:jar:10.1.16 in the shaded jar.
+[INFO] Including org.apache.tomcat.embed:tomcat-embed-el:jar:10.1.16 in the shaded jar.
+[INFO] Including org.apache.tomcat.embed:tomcat-embed-websocket:jar:10.1.16 in the shaded jar.
+[INFO] Including org.springframework:spring-web:jar:6.1.1 in the shaded jar.
+[INFO] Including org.springframework:spring-beans:jar:6.1.1 in the shaded jar.
+[INFO] Including io.micrometer:micrometer-observation:jar:1.12.0 in the shaded jar.
+[INFO] Including io.micrometer:micrometer-commons:jar:1.12.0 in the shaded jar.
+[INFO] Including org.springframework:spring-webmvc:jar:6.1.1 in the shaded jar.
+[INFO] Including org.springframework:spring-aop:jar:6.1.1 in the shaded jar.
+[INFO] Including org.springframework:spring-context:jar:6.1.1 in the shaded jar.
+[INFO] Including org.springframework:spring-expression:jar:6.1.1 in the shaded jar.
+[INFO] Including org.springdoc:springdoc-openapi-starter-webmvc-ui:jar:2.3.0 in the shaded jar.
+[INFO] Including org.springdoc:springdoc-openapi-starter-webmvc-api:jar:2.3.0 in the shaded jar.
+[INFO] Including org.springdoc:springdoc-openapi-starter-common:jar:2.3.0 in the shaded jar.
+[INFO] Including io.swagger.core.v3:swagger-core-jakarta:jar:2.2.19 in the shaded jar.
+[INFO] Including io.swagger.core.v3:swagger-annotations-jakarta:jar:2.2.19 in the shaded jar.
+[INFO] Including io.swagger.core.v3:swagger-models-jakarta:jar:2.2.19 in the shaded jar.
+[INFO] Including jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.1 in the shaded jar.
+[INFO] Including jakarta.activation:jakarta.activation-api:jar:2.1.2 in the shaded jar.
+[INFO] Including jakarta.validation:jakarta.validation-api:jar:3.0.2 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.15.3 in the shaded jar.
+[INFO] Including org.webjars:swagger-ui:jar:5.10.3 in the shaded jar.
+[INFO] Dependency-reduced POM written at: /workspace/scratch/7e099f3e1a3f/source/dependency-reduced-pom.xml
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] autograder-1.0.0.jar, jackson-core-2.15.3.jar define 200 overlapping classes and resources: 
+[WARNING]   - META-INF.versions.11.com.fasterxml.jackson.core.io.doubleparser.BigSignificand
+[WARNING]   - META-INF.versions.11.com.fasterxml.jackson.core.io.doubleparser.FastDoubleSwar
+[WARNING]   - META-INF.versions.11.com.fasterxml.jackson.core.io.doubleparser.FastIntegerMath
+[WARNING]   - META-INF.versions.11.com.fasterxml.jackson.core.io.doubleparser.FastIntegerMath$UInt128
+[WARNING]   - META-INF.versions.17.com.fasterxml.jackson.core.io.doubleparser.FastDoubleSwar
+[WARNING]   - META-INF.versions.17.com.fasterxml.jackson.core.io.doubleparser.FastIntegerMath
+[WARNING]   - META-INF.versions.17.com.fasterxml.jackson.core.io.doubleparser.FastIntegerMath$UInt128
+[WARNING]   - META-INF.versions.19.com.fasterxml.jackson.core.io.doubleparser.FastDoubleSwar
+[WARNING]   - META-INF.versions.19.com.fasterxml.jackson.core.io.doubleparser.FastIntegerMath
+[WARNING]   - META-INF.versions.19.com.fasterxml.jackson.core.io.doubleparser.FastIntegerMath$UInt128
+[WARNING]   - 190 more...
+[WARNING] autograder-1.0.0.jar, bcpkix-jdk18on-1.76.jar, bcprov-jdk18on-1.76.jar, bcutil-jdk18on-1.76.jar, commons-compress-1.21.jar, commons-io-2.13.0.jar, commons-lang3-3.13.0.jar, docker-java-api-3.3.6.jar, docker-java-core-3.3.6.jar, docker-java-transport-3.3.6.jar, docker-java-transport-zerodep-3.3.6.jar, guava-19.0.jar, jackson-annotations-2.15.3.jar, jackson-core-2.15.3.jar, jackson-databind-2.15.3.jar, jackson-dataformat-yaml-2.15.3.jar, jackson-datatype-jdk8-2.15.3.jar, jackson-datatype-jsr310-2.15.3.jar, jackson-module-parameter-names-2.15.3.jar, jakarta.activation-api-2.1.2.jar, jakarta.annotation-api-2.1.1.jar, jakarta.validation-api-3.0.2.jar, jakarta.xml.bind-api-4.0.1.jar, jna-5.13.0.jar, jul-to-slf4j-2.0.9.jar, log4j-api-2.21.1.jar, log4j-to-slf4j-2.21.1.jar, logback-classic-1.4.11.jar, logback-core-1.4.11.jar, micrometer-commons-1.12.0.jar, micrometer-observation-1.12.0.jar, picocli-4.7.5.jar, slf4j-api-2.0.9.jar, snakeyaml-2.2.jar, spring-aop-6.1.1.jar, spring-beans-6.1.1.jar, spring-boot-3.2.0.jar, spring-boot-autoconfigure-3.2.0.jar, spring-boot-starter-3.2.0.jar, spring-boot-starter-json-3.2.0.jar, spring-boot-starter-logging-3.2.0.jar, spring-boot-starter-tomcat-3.2.0.jar, spring-boot-starter-web-3.2.0.jar, spring-context-6.1.1.jar, spring-core-6.1.1.jar, spring-expression-6.1.1.jar, spring-jcl-6.1.1.jar, spring-web-6.1.1.jar, spring-webmvc-6.1.1.jar, springdoc-openapi-starter-common-2.3.0.jar, springdoc-openapi-starter-webmvc-api-2.3.0.jar, springdoc-openapi-starter-webmvc-ui-2.3.0.jar, swagger-annotations-jakarta-2.2.19.jar, swagger-core-jakarta-2.2.19.jar, swagger-models-jakarta-2.2.19.jar, swagger-ui-5.10.3.jar, tomcat-embed-core-10.1.16.jar, tomcat-embed-el-10.1.16.jar, tomcat-embed-websocket-10.1.16.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] autograder-1.0.0.jar, spring-boot-3.2.0.jar, spring-boot-autoconfigure-3.2.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/additional-spring-configuration-metadata.json
+[WARNING] autograder-1.0.0.jar, swagger-ui-5.10.3.jar define 30 overlapping resources: 
+[WARNING]   - META-INF/maven/org.webjars/swagger-ui/pom.properties
+[WARNING]   - META-INF/maven/org.webjars/swagger-ui/pom.xml
+[WARNING]   - META-INF/resources/webjars/swagger-ui/5.10.3/favicon-16x16.png
+[WARNING]   - META-INF/resources/webjars/swagger-ui/5.10.3/favicon-32x32.png
+[WARNING]   - META-INF/resources/webjars/swagger-ui/5.10.3/index.css
+[WARNING]   - META-INF/resources/webjars/swagger-ui/5.10.3/index.css.gz
+[WARNING]   - META-INF/resources/webjars/swagger-ui/5.10.3/index.html
+[WARNING]   - META-INF/resources/webjars/swagger-ui/5.10.3/index.html.gz
+[WARNING]   - META-INF/resources/webjars/swagger-ui/5.10.3/oauth2-redirect.html
+[WARNING]   - META-INF/resources/webjars/swagger-ui/5.10.3/oauth2-redirect.html.gz
+[WARNING]   - 20 more...
+[WARNING] autograder-1.0.0.jar, spring-beans-6.1.1.jar define 461 overlapping classes and resources: 
+[WARNING]   - META-INF/spring-beans.kotlin_module
+[WARNING]   - org.springframework.beans.AbstractNestablePropertyAccessor
+[WARNING]   - org.springframework.beans.AbstractNestablePropertyAccessor$PropertyHandler
+[WARNING]   - org.springframework.beans.AbstractNestablePropertyAccessor$PropertyTokenHolder
+[WARNING]   - org.springframework.beans.AbstractPropertyAccessor
+[WARNING]   - org.springframework.beans.BeanInfoFactory
+[WARNING]   - org.springframework.beans.BeanInstantiationException
+[WARNING]   - org.springframework.beans.BeanMetadataAttribute
+[WARNING]   - org.springframework.beans.BeanMetadataAttributeAccessor
+[WARNING]   - org.springframework.beans.BeanMetadataElement
+[WARNING]   - 451 more...
+[WARNING] autograder-1.0.0.jar, slf4j-api-2.0.9.jar define 53 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/org.slf4j/slf4j-api/pom.properties
+[WARNING]   - META-INF/maven/org.slf4j/slf4j-api/pom.xml
+[WARNING]   - org.slf4j.ILoggerFactory
+[WARNING]   - org.slf4j.IMarkerFactory
+[WARNING]   - org.slf4j.Logger
+[WARNING]   - org.slf4j.LoggerFactory
+[WARNING]   - org.slf4j.LoggerFactoryFriend
+[WARNING]   - org.slf4j.MDC
+[WARNING]   - org.slf4j.MDC$1
+[WARNING]   - org.slf4j.MDC$MDCCloseable
+[WARNING]   - 43 more...
+[WARNING] autograder-1.0.0.jar, spring-boot-autoconfigure-3.2.0.jar, springdoc-openapi-starter-common-2.3.0.jar, springdoc-openapi-starter-webmvc-api-2.3.0.jar, springdoc-openapi-starter-webmvc-ui-2.3.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports
+[WARNING] autograder-1.0.0.jar, spring-web-6.1.1.jar define 1113 overlapping classes and resources: 
+[WARNING]   - META-INF/native-image/org.springframework/spring-web/native-image.properties
+[WARNING]   - META-INF/spring-web.kotlin_module
+[WARNING]   - org.springframework.http.CacheControl
+[WARNING]   - org.springframework.http.ContentDisposition
+[WARNING]   - org.springframework.http.ContentDisposition$Builder
+[WARNING]   - org.springframework.http.ContentDisposition$BuilderImpl
+[WARNING]   - org.springframework.http.DefaultHttpStatusCode
+[WARNING]   - org.springframework.http.HttpCookie
+[WARNING]   - org.springframework.http.HttpEntity
+[WARNING]   - org.springframework.http.HttpHeaders
+[WARNING]   - 1103 more...
+[WARNING] autograder-1.0.0.jar, micrometer-observation-1.12.0.jar define 58 overlapping classes and resources: 
+[WARNING]   - META-INF/micrometer-observation.properties
+[WARNING]   - META-INF/services/io.micrometer.context.ThreadLocalAccessor
+[WARNING]   - io.micrometer.observation.GlobalObservationConvention
+[WARNING]   - io.micrometer.observation.KeyValuesConvention
+[WARNING]   - io.micrometer.observation.NoopObservation
+[WARNING]   - io.micrometer.observation.NoopObservation$NoopScope
+[WARNING]   - io.micrometer.observation.NoopObservationConfig
+[WARNING]   - io.micrometer.observation.NoopObservationConvention
+[WARNING]   - io.micrometer.observation.NoopObservationRegistry
+[WARNING]   - io.micrometer.observation.NullObservation
+[WARNING]   - 48 more...
+[WARNING] autograder-1.0.0.jar, commons-compress-1.21.jar, commons-io-2.13.0.jar, commons-lang3-3.13.0.jar, docker-java-transport-zerodep-3.3.6.jar, spring-boot-3.2.0.jar, spring-boot-autoconfigure-3.2.0.jar, spring-boot-starter-3.2.0.jar, spring-boot-starter-json-3.2.0.jar, spring-boot-starter-logging-3.2.0.jar, spring-boot-starter-tomcat-3.2.0.jar, spring-boot-starter-web-3.2.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/NOTICE.txt
+[WARNING] autograder-1.0.0.jar, log4j-api-2.21.1.jar, spring-boot-3.2.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/services/org.apache.logging.log4j.util.PropertySource
+[WARNING] autograder-1.0.0.jar, commons-compress-1.21.jar define 526 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/org.apache.commons/commons-compress/pom.properties
+[WARNING]   - META-INF/maven/org.apache.commons/commons-compress/pom.xml
+[WARNING]   - org.apache.commons.compress.MemoryLimitException
+[WARNING]   - org.apache.commons.compress.PasswordRequiredException
+[WARNING]   - org.apache.commons.compress.archivers.ArchiveEntry
+[WARNING]   - org.apache.commons.compress.archivers.ArchiveException
+[WARNING]   - org.apache.commons.compress.archivers.ArchiveInputStream
+[WARNING]   - org.apache.commons.compress.archivers.ArchiveOutputStream
+[WARNING]   - org.apache.commons.compress.archivers.ArchiveStreamFactory
+[WARNING]   - org.apache.commons.compress.archivers.ArchiveStreamProvider
+[WARNING]   - 516 more...
+[WARNING] autograder-1.0.0.jar, swagger-models-jakarta-2.2.19.jar define 68 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/io.swagger.core.v3/swagger-models/pom.properties
+[WARNING]   - META-INF/maven/io.swagger.core.v3/swagger-models/pom.xml
+[WARNING]   - io.swagger.v3.oas.models.Components
+[WARNING]   - io.swagger.v3.oas.models.ExternalDocumentation
+[WARNING]   - io.swagger.v3.oas.models.OpenAPI
+[WARNING]   - io.swagger.v3.oas.models.Operation
+[WARNING]   - io.swagger.v3.oas.models.PathItem
+[WARNING]   - io.swagger.v3.oas.models.PathItem$1
+[WARNING]   - io.swagger.v3.oas.models.PathItem$HttpMethod
+[WARNING]   - io.swagger.v3.oas.models.Paths
+[WARNING]   - 58 more...
+[WARNING] autograder-1.0.0.jar, spring-aop-6.1.1.jar, spring-beans-6.1.1.jar, spring-boot-3.2.0.jar, spring-boot-autoconfigure-3.2.0.jar, spring-context-6.1.1.jar, spring-core-6.1.1.jar, spring-web-6.1.1.jar, springdoc-openapi-starter-common-2.3.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/spring/aot.factories
+[WARNING] autograder-1.0.0.jar, tomcat-embed-websocket-10.1.16.jar define 184 overlapping classes and resources: 
+[WARNING]   - META-INF/native-image/org.apache.tomcat.embed/tomcat-embed-websocket/native-image.properties
+[WARNING]   - META-INF/native-image/org.apache.tomcat.embed/tomcat-embed-websocket/tomcat-reflection.json
+[WARNING]   - META-INF/native-image/org.apache.tomcat.embed/tomcat-embed-websocket/tomcat-resource.json
+[WARNING]   - META-INF/services/jakarta.websocket.ContainerProvider
+[WARNING]   - META-INF/services/jakarta.websocket.server.ServerEndpointConfig$Configurator
+[WARNING]   - jakarta.websocket.ClientEndpoint
+[WARNING]   - jakarta.websocket.ClientEndpointConfig
+[WARNING]   - jakarta.websocket.ClientEndpointConfig$Builder
+[WARNING]   - jakarta.websocket.ClientEndpointConfig$Builder$1
+[WARNING]   - jakarta.websocket.ClientEndpointConfig$Configurator
+[WARNING]   - 174 more...
+[WARNING] autograder-1.0.0.jar, spring-boot-3.2.0.jar define 992 overlapping classes and resources: 
+[WARNING]   - META-INF/org/apache/logging/log4j/core/config/plugins/Log4j2Plugins.dat
+[WARNING]   - META-INF/services/ch.qos.logback.classic.spi.Configurator
+[WARNING]   - META-INF/spring-boot.kotlin_module
+[WARNING]   - log4j2.springboot
+[WARNING]   - org.springframework.boot.ApplicationArguments
+[WARNING]   - org.springframework.boot.ApplicationContextFactory
+[WARNING]   - org.springframework.boot.ApplicationEnvironment
+[WARNING]   - org.springframework.boot.ApplicationRunner
+[WARNING]   - org.springframework.boot.Banner
+[WARNING]   - org.springframework.boot.Banner$Mode
+[WARNING]   - 982 more...
+[WARNING] autograder-1.0.0.jar, jackson-datatype-jdk8-2.15.3.jar define 24 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/com.fasterxml.jackson.datatype/jackson-datatype-jdk8/pom.properties
+[WARNING]   - META-INF/maven/com.fasterxml.jackson.datatype/jackson-datatype-jdk8/pom.xml
+[WARNING]   - com.fasterxml.jackson.datatype.jdk8.BaseScalarOptionalDeserializer
+[WARNING]   - com.fasterxml.jackson.datatype.jdk8.DoubleStreamSerializer
+[WARNING]   - com.fasterxml.jackson.datatype.jdk8.IntStreamSerializer
+[WARNING]   - com.fasterxml.jackson.datatype.jdk8.Jdk8BeanSerializerModifier
+[WARNING]   - com.fasterxml.jackson.datatype.jdk8.Jdk8Deserializers
+[WARNING]   - com.fasterxml.jackson.datatype.jdk8.Jdk8Module
+[WARNING]   - com.fasterxml.jackson.datatype.jdk8.Jdk8OptionalBeanPropertyWriter
+[WARNING]   - com.fasterxml.jackson.datatype.jdk8.Jdk8Serializers
+[WARNING]   - 14 more...
+[WARNING] autograder-1.0.0.jar, spring-jcl-6.1.1.jar define 16 overlapping class and resource: 
+[WARNING]   - META-INF/services/org.apache.commons.logging.LogFactory
+[WARNING]   - org.apache.commons.logging.Log
+[WARNING]   - org.apache.commons.logging.LogAdapter
+[WARNING]   - org.apache.commons.logging.LogAdapter$JavaUtilAdapter
+[WARNING]   - org.apache.commons.logging.LogAdapter$JavaUtilLog
+[WARNING]   - org.apache.commons.logging.LogAdapter$LocationResolvingLogRecord
+[WARNING]   - org.apache.commons.logging.LogAdapter$Log4jAdapter
+[WARNING]   - org.apache.commons.logging.LogAdapter$Log4jLog
+[WARNING]   - org.apache.commons.logging.LogAdapter$Slf4jAdapter
+[WARNING]   - org.apache.commons.logging.LogAdapter$Slf4jLocationAwareLog
+[WARNING]   - 6 more...
+[WARNING] autograder-1.0.0.jar, logback-core-1.4.11.jar define 459 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/ch.qos.logback/logback-core/pom.properties
+[WARNING]   - META-INF/maven/ch.qos.logback/logback-core/pom.xml
+[WARNING]   - ch.qos.logback.core.Appender
+[WARNING]   - ch.qos.logback.core.AppenderBase
+[WARNING]   - ch.qos.logback.core.AsyncAppenderBase
+[WARNING]   - ch.qos.logback.core.AsyncAppenderBase$Worker
+[WARNING]   - ch.qos.logback.core.BasicStatusManager
+[WARNING]   - ch.qos.logback.core.ConsoleAppender
+[WARNING]   - ch.qos.logback.core.Context
+[WARNING]   - ch.qos.logback.core.ContextBase
+[WARNING]   - 449 more...
+[WARNING] autograder-1.0.0.jar, log4j-api-2.21.1.jar define 195 overlapping classes and resources: 
+[WARNING]   - Log4j-charsets.properties
+[WARNING]   - META-INF.versions.9.org.apache.logging.log4j.util.Base64Util
+[WARNING]   - META-INF.versions.9.org.apache.logging.log4j.util.ProcessIdUtil
+[WARNING]   - META-INF.versions.9.org.apache.logging.log4j.util.StackLocator
+[WARNING]   - META-INF.versions.9.org.apache.logging.log4j.util.internal.DefaultObjectInputFilter
+[WARNING]   - META-INF/maven/org.apache.logging.log4j/log4j-api/pom.properties
+[WARNING]   - META-INF/maven/org.apache.logging.log4j/log4j-api/pom.xml
+[WARNING]   - org.apache.logging.log4j.BridgeAware
+[WARNING]   - org.apache.logging.log4j.CloseableThreadContext
+[WARNING]   - org.apache.logging.log4j.CloseableThreadContext$1
+[WARNING]   - 185 more...
+[WARNING] autograder-1.0.0.jar, docker-java-transport-zerodep-3.3.6.jar, jackson-annotations-2.15.3.jar, jackson-core-2.15.3.jar, jackson-databind-2.15.3.jar, jackson-dataformat-yaml-2.15.3.jar, jackson-datatype-jdk8-2.15.3.jar, jackson-datatype-jsr310-2.15.3.jar, jackson-module-parameter-names-2.15.3.jar, jna-5.13.0.jar, log4j-api-2.21.1.jar, log4j-to-slf4j-2.21.1.jar, micrometer-commons-1.12.0.jar, micrometer-observation-1.12.0.jar, springdoc-openapi-starter-common-2.3.0.jar, springdoc-openapi-starter-webmvc-api-2.3.0.jar, springdoc-openapi-starter-webmvc-ui-2.3.0.jar, swagger-annotations-jakarta-2.2.19.jar, swagger-core-jakarta-2.2.19.jar, swagger-models-jakarta-2.2.19.jar, tomcat-embed-core-10.1.16.jar, tomcat-embed-el-10.1.16.jar, tomcat-embed-websocket-10.1.16.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/LICENSE
+[WARNING] autograder-1.0.0.jar, jakarta.activation-api-2.1.2.jar, jakarta.annotation-api-2.1.1.jar, jakarta.xml.bind-api-4.0.1.jar define 2 overlapping resources: 
+[WARNING]   - META-INF/LICENSE.md
+[WARNING]   - META-INF/NOTICE.md
+[WARNING] autograder-1.0.0.jar, commons-lang3-3.13.0.jar define 392 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/org.apache.commons/commons-lang3/pom.properties
+[WARNING]   - META-INF/maven/org.apache.commons/commons-lang3/pom.xml
+[WARNING]   - org.apache.commons.lang3.AnnotationUtils
+[WARNING]   - org.apache.commons.lang3.AnnotationUtils$1
+[WARNING]   - org.apache.commons.lang3.ArchUtils
+[WARNING]   - org.apache.commons.lang3.ArraySorter
+[WARNING]   - org.apache.commons.lang3.ArrayUtils
+[WARNING]   - org.apache.commons.lang3.BitField
+[WARNING]   - org.apache.commons.lang3.BooleanUtils
+[WARNING]   - org.apache.commons.lang3.CharEncoding
+[WARNING]   - 382 more...
+[WARNING] autograder-1.0.0.jar, swagger-core-jakarta-2.2.19.jar define 117 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/io.swagger.core.v3/swagger-core/pom.properties
+[WARNING]   - META-INF/maven/io.swagger.core.v3/swagger-core/pom.xml
+[WARNING]   - io.swagger.v3.core.converter.AnnotatedType
+[WARNING]   - io.swagger.v3.core.converter.ModelConverter
+[WARNING]   - io.swagger.v3.core.converter.ModelConverterContext
+[WARNING]   - io.swagger.v3.core.converter.ModelConverterContextImpl
+[WARNING]   - io.swagger.v3.core.converter.ModelConverters
+[WARNING]   - io.swagger.v3.core.converter.ResolvedSchema
+[WARNING]   - io.swagger.v3.core.filter.AbstractSpecFilter
+[WARNING]   - io.swagger.v3.core.filter.OpenAPI31SpecFilter
+[WARNING]   - 107 more...
+[WARNING] autograder-1.0.0.jar, springdoc-openapi-starter-common-2.3.0.jar define 232 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/org.springdoc/springdoc-openapi-starter-common/pom.properties
+[WARNING]   - META-INF/maven/org.springdoc/springdoc-openapi-starter-common/pom.xml
+[WARNING]   - META-INF/springdoc-openapi-starter-common.kotlin_module
+[WARNING]   - org.springdoc.api.AbstractOpenApiResource
+[WARNING]   - org.springdoc.api.AbstractOpenApiResource$1
+[WARNING]   - org.springdoc.api.AbstractOpenApiResource$2
+[WARNING]   - org.springdoc.api.AbstractOpenApiResource$ConditionType
+[WARNING]   - org.springdoc.api.ErrorMessage
+[WARNING]   - org.springdoc.api.OpenApiResourceNotFoundException
+[WARNING]   - org.springdoc.core.annotations.ParameterObject
+[WARNING]   - 222 more...
+[WARNING] autograder-1.0.0.jar, docker-java-transport-zerodep-3.3.6.jar define 1461 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/com.github.docker-java/docker-java-transport-httpclient5/pom.properties
+[WARNING]   - META-INF/maven/com.github.docker-java/docker-java-transport-httpclient5/pom.xml
+[WARNING]   - META-INF/maven/com.github.docker-java/docker-java-transport-zerodep/pom.properties
+[WARNING]   - META-INF/maven/com.github.docker-java/docker-java-transport-zerodep/pom.xml
+[WARNING]   - META-INF/maven/commons-codec/commons-codec/pom.properties
+[WARNING]   - META-INF/maven/commons-codec/commons-codec/pom.xml
+[WARNING]   - META-INF/maven/org.apache.httpcomponents.client5/httpclient5/pom.properties
+[WARNING]   - META-INF/maven/org.apache.httpcomponents.client5/httpclient5/pom.xml
+[WARNING]   - META-INF/maven/org.apache.httpcomponents.core5/httpcore5-h2/pom.properties
+[WARNING]   - META-INF/maven/org.apache.httpcomponents.core5/httpcore5-h2/pom.xml
+[WARNING]   - 1451 more...
+[WARNING] autograder-1.0.0.jar, spring-core-6.1.1.jar define 1125 overlapping classes and resources: 
+[WARNING]   - META-INF.versions.21.org.springframework.core.task.VirtualThreadDelegate
+[WARNING]   - META-INF/native-image/org.springframework/spring-core/native-image.properties
+[WARNING]   - META-INF/spring-core.kotlin_module
+[WARNING]   - org.springframework.aot.AotDetector
+[WARNING]   - org.springframework.aot.generate.AccessControl
+[WARNING]   - org.springframework.aot.generate.AccessControl$Visibility
+[WARNING]   - org.springframework.aot.generate.AppendableConsumerInputStreamSource
+[WARNING]   - org.springframework.aot.generate.ClassNameGenerator
+[WARNING]   - org.springframework.aot.generate.DefaultGenerationContext
+[WARNING]   - org.springframework.aot.generate.DefaultMethodReference
+[WARNING]   - 1115 more...
+[WARNING] autograder-1.0.0.jar, spring-webmvc-6.1.1.jar define 525 overlapping classes and resources: 
+[WARNING]   - META-INF/spring-form.tld
+[WARNING]   - META-INF/spring-webmvc.kotlin_module
+[WARNING]   - META-INF/spring.tld
+[WARNING]   - org.springframework.web.servlet.AsyncHandlerInterceptor
+[WARNING]   - org.springframework.web.servlet.DispatcherServlet
+[WARNING]   - org.springframework.web.servlet.FlashMap
+[WARNING]   - org.springframework.web.servlet.FlashMapManager
+[WARNING]   - org.springframework.web.servlet.FrameworkServlet
+[WARNING]   - org.springframework.web.servlet.FrameworkServlet$1
+[WARNING]   - org.springframework.web.servlet.FrameworkServlet$ContextRefreshListener
+[WARNING]   - 515 more...
+[WARNING] autograder-1.0.0.jar, spring-boot-autoconfigure-3.2.0.jar define 1367 overlapping class and resource: 
+[WARNING]   - META-INF/spring-autoconfigure-metadata.properties
+[WARNING]   - org.springframework.boot.autoconfigure.AbstractDependsOnBeanFactoryPostProcessor
+[WARNING]   - org.springframework.boot.autoconfigure.AutoConfiguration
+[WARNING]   - org.springframework.boot.autoconfigure.AutoConfigurationExcludeFilter
+[WARNING]   - org.springframework.boot.autoconfigure.AutoConfigurationImportEvent
+[WARNING]   - org.springframework.boot.autoconfigure.AutoConfigurationImportFilter
+[WARNING]   - org.springframework.boot.autoconfigure.AutoConfigurationImportListener
+[WARNING]   - org.springframework.boot.autoconfigure.AutoConfigurationImportSelector
+[WARNING]   - org.springframework.boot.autoconfigure.AutoConfigurationImportSelector$AutoConfigurationEntry
+[WARNING]   - org.springframework.boot.autoconfigure.AutoConfigurationImportSelector$AutoConfigurationGroup
+[WARNING]   - 1357 more...
+[WARNING] autograder-1.0.0.jar, spring-aop-6.1.1.jar define 289 overlapping classes and resources: 
+[WARNING]   - org.aopalliance.aop.Advice
+[WARNING]   - org.aopalliance.aop.AspectException
+[WARNING]   - org.aopalliance.intercept.ConstructorInterceptor
+[WARNING]   - org.aopalliance.intercept.ConstructorInvocation
+[WARNING]   - org.aopalliance.intercept.Interceptor
+[WARNING]   - org.aopalliance.intercept.Invocation
+[WARNING]   - org.aopalliance.intercept.Joinpoint
+[WARNING]   - org.aopalliance.intercept.MethodInterceptor
+[WARNING]   - org.aopalliance.intercept.MethodInvocation
+[WARNING]   - org.springframework.aop.Advisor
+[WARNING]   - 279 more...
+[WARNING] autograder-1.0.0.jar, jakarta.validation-api-3.0.2.jar define 145 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/jakarta.validation/jakarta.validation-api/pom.properties
+[WARNING]   - META-INF/maven/jakarta.validation/jakarta.validation-api/pom.xml
+[WARNING]   - jakarta.validation.BootstrapConfiguration
+[WARNING]   - jakarta.validation.ClockProvider
+[WARNING]   - jakarta.validation.Configuration
+[WARNING]   - jakarta.validation.Constraint
+[WARNING]   - jakarta.validation.ConstraintDeclarationException
+[WARNING]   - jakarta.validation.ConstraintDefinitionException
+[WARNING]   - jakarta.validation.ConstraintTarget
+[WARNING]   - jakarta.validation.ConstraintValidator
+[WARNING]   - 135 more...
+[WARNING] autograder-1.0.0.jar, spring-aop-6.1.1.jar, spring-beans-6.1.1.jar, spring-context-6.1.1.jar, spring-webmvc-6.1.1.jar define 3 overlapping resources: 
+[WARNING]   - META-INF/spring.handlers
+[WARNING]   - META-INF/spring.schemas
+[WARNING]   - META-INF/spring.tooling
+[WARNING] autograder-1.0.0.jar, jna-5.13.0.jar define 153 overlapping classes and resources: 
+[WARNING]   - META-INF/AL2.0
+[WARNING]   - META-INF/LGPL2.1
+[WARNING]   - com.sun.jna.AltCallingConvention
+[WARNING]   - com.sun.jna.Callback
+[WARNING]   - com.sun.jna.Callback$UncaughtExceptionHandler
+[WARNING]   - com.sun.jna.CallbackParameterContext
+[WARNING]   - com.sun.jna.CallbackProxy
+[WARNING]   - com.sun.jna.CallbackReference
+[WARNING]   - com.sun.jna.CallbackReference$AttachOptions
+[WARNING]   - com.sun.jna.CallbackReference$CallbackReferenceDisposer
+[WARNING]   - 143 more...
+[WARNING] autograder-1.0.0.jar, bcpkix-jdk18on-1.76.jar define 899 overlapping classes and resources: 
+[WARNING]   - org.bouncycastle.cert.AttributeCertificateHolder
+[WARNING]   - org.bouncycastle.cert.AttributeCertificateIssuer
+[WARNING]   - org.bouncycastle.cert.CertException
+[WARNING]   - org.bouncycastle.cert.CertIOException
+[WARNING]   - org.bouncycastle.cert.CertRuntimeException
+[WARNING]   - org.bouncycastle.cert.CertUtils
+[WARNING]   - org.bouncycastle.cert.DeltaCertificateTool
+[WARNING]   - org.bouncycastle.cert.X509AttributeCertificateHolder
+[WARNING]   - org.bouncycastle.cert.X509CRLEntryHolder
+[WARNING]   - org.bouncycastle.cert.X509CRLHolder
+[WARNING]   - 889 more...
+[WARNING] autograder-1.0.0.jar, jakarta.annotation-api-2.1.1.jar define 19 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/jakarta.annotation/jakarta.annotation-api/pom.properties
+[WARNING]   - META-INF/maven/jakarta.annotation/jakarta.annotation-api/pom.xml
+[WARNING]   - jakarta.annotation.Generated
+[WARNING]   - jakarta.annotation.ManagedBean
+[WARNING]   - jakarta.annotation.Nonnull
+[WARNING]   - jakarta.annotation.Nullable
+[WARNING]   - jakarta.annotation.PostConstruct
+[WARNING]   - jakarta.annotation.PreDestroy
+[WARNING]   - jakarta.annotation.Priority
+[WARNING]   - jakarta.annotation.Resource
+[WARNING]   - 9 more...
+[WARNING] autograder-1.0.0.jar, jul-to-slf4j-2.0.9.jar define 3 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/org.slf4j/jul-to-slf4j/pom.properties
+[WARNING]   - META-INF/maven/org.slf4j/jul-to-slf4j/pom.xml
+[WARNING]   - org.slf4j.bridge.SLF4JBridgeHandler
+[WARNING] autograder-1.0.0.jar, tomcat-embed-el-10.1.16.jar define 159 overlapping classes and resources: 
+[WARNING]   - META-INF/native-image/org.apache.tomcat.embed/tomcat-embed-el/native-image.properties
+[WARNING]   - META-INF/native-image/org.apache.tomcat.embed/tomcat-embed-el/tomcat-reflection.json
+[WARNING]   - META-INF/native-image/org.apache.tomcat.embed/tomcat-embed-el/tomcat-resource.json
+[WARNING]   - META-INF/services/jakarta.el.ExpressionFactory
+[WARNING]   - jakarta.el.ArrayELResolver
+[WARNING]   - jakarta.el.BeanELResolver
+[WARNING]   - jakarta.el.BeanELResolver$BeanProperties
+[WARNING]   - jakarta.el.BeanELResolver$BeanProperty
+[WARNING]   - jakarta.el.BeanELResolver$ConcurrentCache
+[WARNING]   - jakarta.el.BeanNameELResolver
+[WARNING]   - 149 more...
+[WARNING] autograder-1.0.0.jar, spring-context-6.1.1.jar define 845 overlapping classes and resources: 
+[WARNING]   - META-INF/spring-context.kotlin_module
+[WARNING]   - org.springframework.cache.Cache
+[WARNING]   - org.springframework.cache.Cache$ValueRetrievalException
+[WARNING]   - org.springframework.cache.Cache$ValueWrapper
+[WARNING]   - org.springframework.cache.CacheExtensionsKt
+[WARNING]   - org.springframework.cache.CacheManager
+[WARNING]   - org.springframework.cache.CacheManagerExtensionsKt
+[WARNING]   - org.springframework.cache.annotation.AbstractCachingConfiguration
+[WARNING]   - org.springframework.cache.annotation.AbstractCachingConfiguration$CachingConfigurerSupplier
+[WARNING]   - org.springframework.cache.annotation.AnnotationCacheOperationSource
+[WARNING]   - 835 more...
+[WARNING] autograder-1.0.0.jar, tomcat-embed-core-10.1.16.jar define 1602 overlapping classes and resources: 
+[WARNING]   - META-INF/native-image/org.apache.tomcat.embed/tomcat-embed-core/native-image.properties
+[WARNING]   - META-INF/native-image/org.apache.tomcat.embed/tomcat-embed-core/tomcat-jni.json
+[WARNING]   - META-INF/native-image/org.apache.tomcat.embed/tomcat-embed-core/tomcat-reflection.json
+[WARNING]   - META-INF/native-image/org.apache.tomcat.embed/tomcat-embed-core/tomcat-resource.json
+[WARNING]   - jakarta.security.auth.message.AuthException
+[WARNING]   - jakarta.security.auth.message.AuthStatus
+[WARNING]   - jakarta.security.auth.message.ClientAuth
+[WARNING]   - jakarta.security.auth.message.MessageInfo
+[WARNING]   - jakarta.security.auth.message.MessagePolicy
+[WARNING]   - jakarta.security.auth.message.MessagePolicy$ProtectionPolicy
+[WARNING]   - 1592 more...
+[WARNING] autograder-1.0.0.jar, logback-classic-1.4.11.jar define 190 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/ch.qos.logback/logback-classic/pom.properties
+[WARNING]   - META-INF/maven/ch.qos.logback/logback-classic/pom.xml
+[WARNING]   - META-INF/services/org.slf4j.spi.SLF4JServiceProvider
+[WARNING]   - ch.qos.logback.classic.AsyncAppender
+[WARNING]   - ch.qos.logback.classic.BasicConfigurator
+[WARNING]   - ch.qos.logback.classic.ClassicConstants
+[WARNING]   - ch.qos.logback.classic.Level
+[WARNING]   - ch.qos.logback.classic.Logger
+[WARNING]   - ch.qos.logback.classic.LoggerContext
+[WARNING]   - ch.qos.logback.classic.PatternLayout
+[WARNING]   - 180 more...
+[WARNING] autograder-1.0.0.jar, picocli-4.7.5.jar define 227 overlapping classes: 
+[WARNING]   - picocli.AutoComplete
+[WARNING]   - picocli.AutoComplete$1
+[WARNING]   - picocli.AutoComplete$2
+[WARNING]   - picocli.AutoComplete$App
+[WARNING]   - picocli.AutoComplete$Bashify
+[WARNING]   - picocli.AutoComplete$BooleanArgFilter
+[WARNING]   - picocli.AutoComplete$CommandDescriptor
+[WARNING]   - picocli.AutoComplete$Function
+[WARNING]   - picocli.AutoComplete$GenerateCompletion
+[WARNING]   - picocli.AutoComplete$NullFunction
+[WARNING]   - 217 more...
+[WARNING] autograder-1.0.0.jar, jackson-datatype-jsr310-2.15.3.jar define 60 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310/pom.properties
+[WARNING]   - META-INF/maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310/pom.xml
+[WARNING]   - com.fasterxml.jackson.datatype.jsr310.DecimalUtils
+[WARNING]   - com.fasterxml.jackson.datatype.jsr310.JSR310Module
+[WARNING]   - com.fasterxml.jackson.datatype.jsr310.JSR310Module$1
+[WARNING]   - com.fasterxml.jackson.datatype.jsr310.JavaTimeModule
+[WARNING]   - com.fasterxml.jackson.datatype.jsr310.JavaTimeModule$1
+[WARNING]   - com.fasterxml.jackson.datatype.jsr310.PackageVersion
+[WARNING]   - com.fasterxml.jackson.datatype.jsr310.deser.DurationDeserializer
+[WARNING]   - com.fasterxml.jackson.datatype.jsr310.deser.InstantDeserializer
+[WARNING]   - 50 more...
+[WARNING] autograder-1.0.0.jar, docker-java-core-3.3.6.jar define 286 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/com.github.docker-java/docker-java-core/pom.properties
+[WARNING]   - META-INF/maven/com.github.docker-java/docker-java-core/pom.xml
+[WARNING]   - com.github.dockerjava.core.AbstractDockerCmdExecFactory
+[WARNING]   - com.github.dockerjava.core.DefaultDockerClientConfig
+[WARNING]   - com.github.dockerjava.core.DefaultDockerClientConfig$Builder
+[WARNING]   - com.github.dockerjava.core.DefaultDockerCmdExecFactory
+[WARNING]   - com.github.dockerjava.core.DefaultDockerCmdExecFactory$DefaultWebTarget
+[WARNING]   - com.github.dockerjava.core.DefaultInvocationBuilder
+[WARNING]   - com.github.dockerjava.core.DefaultInvocationBuilder$1
+[WARNING]   - com.github.dockerjava.core.DefaultInvocationBuilder$2
+[WARNING]   - 276 more...
+[WARNING] autograder-1.0.0.jar, swagger-annotations-jakarta-2.2.19.jar define 60 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/io.swagger.core.v3/swagger-annotations/pom.properties
+[WARNING]   - META-INF/maven/io.swagger.core.v3/swagger-annotations/pom.xml
+[WARNING]   - io.swagger.v3.oas.annotations.ExternalDocumentation
+[WARNING]   - io.swagger.v3.oas.annotations.Hidden
+[WARNING]   - io.swagger.v3.oas.annotations.OpenAPI31
+[WARNING]   - io.swagger.v3.oas.annotations.OpenAPIDefinition
+[WARNING]   - io.swagger.v3.oas.annotations.Operation
+[WARNING]   - io.swagger.v3.oas.annotations.Parameter
+[WARNING]   - io.swagger.v3.oas.annotations.Parameters
+[WARNING]   - io.swagger.v3.oas.annotations.StringToClassMapItem
+[WARNING]   - 50 more...
+[WARNING] autograder-1.0.0.jar, springdoc-openapi-starter-common-2.3.0.jar, springdoc-openapi-starter-webmvc-api-2.3.0.jar, springdoc-openapi-starter-webmvc-ui-2.3.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/COPYRIGHT
+[WARNING] autograder-1.0.0.jar, commons-compress-1.21.jar, commons-io-2.13.0.jar, commons-lang3-3.13.0.jar, docker-java-transport-zerodep-3.3.6.jar, jul-to-slf4j-2.0.9.jar, slf4j-api-2.0.9.jar, spring-boot-3.2.0.jar, spring-boot-autoconfigure-3.2.0.jar, spring-boot-starter-3.2.0.jar, spring-boot-starter-json-3.2.0.jar, spring-boot-starter-logging-3.2.0.jar, spring-boot-starter-tomcat-3.2.0.jar, spring-boot-starter-web-3.2.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/LICENSE.txt
+[WARNING] autograder-1.0.0.jar, commons-io-2.13.0.jar define 331 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/commons-io/commons-io/pom.properties
+[WARNING]   - META-INF/maven/commons-io/commons-io/pom.xml
+[WARNING]   - org.apache.commons.io.ByteOrderMark
+[WARNING]   - org.apache.commons.io.ByteOrderParser
+[WARNING]   - org.apache.commons.io.Charsets
+[WARNING]   - org.apache.commons.io.CloseableURLConnection
+[WARNING]   - org.apache.commons.io.CopyUtils
+[WARNING]   - org.apache.commons.io.DirectoryWalker
+[WARNING]   - org.apache.commons.io.DirectoryWalker$CancelException
+[WARNING]   - org.apache.commons.io.EndianUtils
+[WARNING]   - 321 more...
+[WARNING] autograder-1.0.0.jar, jackson-core-2.15.3.jar, jackson-dataformat-yaml-2.15.3.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/services/com.fasterxml.jackson.core.JsonFactory
+[WARNING] autograder-1.0.0.jar, spring-web-6.1.1.jar, tomcat-embed-el-10.1.16.jar, tomcat-embed-websocket-10.1.16.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/web-fragment.xml
+[WARNING] autograder-1.0.0.jar, jackson-dataformat-yaml-2.15.3.jar define 22 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml/pom.properties
+[WARNING]   - META-INF/maven/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml/pom.xml
+[WARNING]   - com.fasterxml.jackson.dataformat.yaml.JacksonYAMLParseException
+[WARNING]   - com.fasterxml.jackson.dataformat.yaml.PackageVersion
+[WARNING]   - com.fasterxml.jackson.dataformat.yaml.UTF8Reader
+[WARNING]   - com.fasterxml.jackson.dataformat.yaml.UTF8Writer
+[WARNING]   - com.fasterxml.jackson.dataformat.yaml.YAMLFactory
+[WARNING]   - com.fasterxml.jackson.dataformat.yaml.YAMLFactoryBuilder
+[WARNING]   - com.fasterxml.jackson.dataformat.yaml.YAMLGenerator
+[WARNING]   - com.fasterxml.jackson.dataformat.yaml.YAMLGenerator$Feature
+[WARNING]   - 12 more...
+[WARNING] autograder-1.0.0.jar, jackson-module-parameter-names-2.15.3.jar define 6 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/com.fasterxml.jackson.module/jackson-module-parameter-names/pom.properties
+[WARNING]   - META-INF/maven/com.fasterxml.jackson.module/jackson-module-parameter-names/pom.xml
+[WARNING]   - com.fasterxml.jackson.module.paramnames.PackageVersion
+[WARNING]   - com.fasterxml.jackson.module.paramnames.ParameterExtractor
+[WARNING]   - com.fasterxml.jackson.module.paramnames.ParameterNamesAnnotationIntrospector
+[WARNING]   - com.fasterxml.jackson.module.paramnames.ParameterNamesModule
+[WARNING] autograder-1.0.0.jar, guava-19.0.jar define 1719 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/com.google.guava/guava/pom.properties
+[WARNING]   - META-INF/maven/com.google.guava/guava/pom.xml
+[WARNING]   - com.google.common.annotations.Beta
+[WARNING]   - com.google.common.annotations.GwtCompatible
+[WARNING]   - com.google.common.annotations.GwtIncompatible
+[WARNING]   - com.google.common.annotations.VisibleForTesting
+[WARNING]   - com.google.common.base.Absent
+[WARNING]   - com.google.common.base.AbstractIterator
+[WARNING]   - com.google.common.base.AbstractIterator$1
+[WARNING]   - com.google.common.base.AbstractIterator$State
+[WARNING]   - 1709 more...
+[WARNING] autograder-1.0.0.jar, jackson-databind-2.15.3.jar, jackson-dataformat-yaml-2.15.3.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/services/com.fasterxml.jackson.core.ObjectCodec
+[WARNING] autograder-1.0.0.jar, springdoc-openapi-starter-webmvc-api-2.3.0.jar define 19 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/org.springdoc/springdoc-openapi-starter-webmvc-api/pom.properties
+[WARNING]   - META-INF/maven/org.springdoc/springdoc-openapi-starter-webmvc-api/pom.xml
+[WARNING]   - org.springdoc.webmvc.api.MultipleOpenApiActuatorResource
+[WARNING]   - org.springdoc.webmvc.api.MultipleOpenApiResource
+[WARNING]   - org.springdoc.webmvc.api.MultipleOpenApiWebMvcResource
+[WARNING]   - org.springdoc.webmvc.api.OpenApiActuatorResource
+[WARNING]   - org.springdoc.webmvc.api.OpenApiResource
+[WARNING]   - org.springdoc.webmvc.api.OpenApiWebMvcResource
+[WARNING]   - org.springdoc.webmvc.core.configuration.MultipleOpenApiSupportConfiguration
+[WARNING]   - org.springdoc.webmvc.core.configuration.MultipleOpenApiSupportConfiguration$SpringDocWebMvcActuatorDifferentConfiguration
+[WARNING]   - 9 more...
+[WARNING] autograder-1.0.0.jar, snakeyaml-2.2.jar define 233 overlapping classes and resources: 
+[WARNING]   - META-INF.versions.9.org.yaml.snakeyaml.internal.Logger
+[WARNING]   - META-INF.versions.9.org.yaml.snakeyaml.internal.Logger$Level
+[WARNING]   - META-INF/maven/org.yaml/snakeyaml/pom.properties
+[WARNING]   - META-INF/maven/org.yaml/snakeyaml/pom.xml
+[WARNING]   - org.yaml.snakeyaml.DumperOptions
+[WARNING]   - org.yaml.snakeyaml.DumperOptions$FlowStyle
+[WARNING]   - org.yaml.snakeyaml.DumperOptions$LineBreak
+[WARNING]   - org.yaml.snakeyaml.DumperOptions$NonPrintableStyle
+[WARNING]   - org.yaml.snakeyaml.DumperOptions$ScalarStyle
+[WARNING]   - org.yaml.snakeyaml.DumperOptions$Version
+[WARNING]   - 223 more...
+[WARNING] autograder-1.0.0.jar, jakarta.xml.bind-api-4.0.1.jar define 122 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/jakarta.xml.bind/jakarta.xml.bind-api/pom.properties
+[WARNING]   - META-INF/maven/jakarta.xml.bind/jakarta.xml.bind-api/pom.xml
+[WARNING]   - jakarta.xml.bind.Binder
+[WARNING]   - jakarta.xml.bind.ContextFinder
+[WARNING]   - jakarta.xml.bind.ContextFinder$1
+[WARNING]   - jakarta.xml.bind.ContextFinder$2
+[WARNING]   - jakarta.xml.bind.ContextFinder$3
+[WARNING]   - jakarta.xml.bind.ContextFinder$4
+[WARNING]   - jakarta.xml.bind.ContextFinder$5
+[WARNING]   - jakarta.xml.bind.DataBindingException
+[WARNING]   - 112 more...
+[WARNING] autograder-1.0.0.jar, spring-aop-6.1.1.jar, spring-boot-3.2.0.jar, spring-boot-autoconfigure-3.2.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/spring.factories
+[WARNING] autograder-1.0.0.jar, jackson-databind-2.15.3.jar define 778 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/com.fasterxml.jackson.core/jackson-databind/pom.properties
+[WARNING]   - META-INF/maven/com.fasterxml.jackson.core/jackson-databind/pom.xml
+[WARNING]   - com.fasterxml.jackson.databind.AbstractTypeResolver
+[WARNING]   - com.fasterxml.jackson.databind.AnnotationIntrospector
+[WARNING]   - com.fasterxml.jackson.databind.AnnotationIntrospector$ReferenceProperty
+[WARNING]   - com.fasterxml.jackson.databind.AnnotationIntrospector$ReferenceProperty$Type
+[WARNING]   - com.fasterxml.jackson.databind.AnnotationIntrospector$XmlExtensions
+[WARNING]   - com.fasterxml.jackson.databind.BeanDescription
+[WARNING]   - com.fasterxml.jackson.databind.BeanProperty
+[WARNING]   - com.fasterxml.jackson.databind.BeanProperty$Bogus
+[WARNING]   - 768 more...
+[WARNING] autograder-1.0.0.jar, jackson-annotations-2.15.3.jar define 74 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/com.fasterxml.jackson.core/jackson-annotations/pom.properties
+[WARNING]   - META-INF/maven/com.fasterxml.jackson.core/jackson-annotations/pom.xml
+[WARNING]   - com.fasterxml.jackson.annotation.JacksonAnnotation
+[WARNING]   - com.fasterxml.jackson.annotation.JacksonAnnotationValue
+[WARNING]   - com.fasterxml.jackson.annotation.JacksonAnnotationsInside
+[WARNING]   - com.fasterxml.jackson.annotation.JacksonInject
+[WARNING]   - com.fasterxml.jackson.annotation.JacksonInject$Value
+[WARNING]   - com.fasterxml.jackson.annotation.JsonAlias
+[WARNING]   - com.fasterxml.jackson.annotation.JsonAnyGetter
+[WARNING]   - com.fasterxml.jackson.annotation.JsonAnySetter
+[WARNING]   - 64 more...
+[WARNING] autograder-1.0.0.jar, jakarta.activation-api-2.1.2.jar define 48 overlapping classes and resources: 
+[WARNING]   - META-INF/mailcap.default
+[WARNING]   - META-INF/maven/jakarta.activation/jakarta.activation-api/pom.properties
+[WARNING]   - META-INF/maven/jakarta.activation/jakarta.activation-api/pom.xml
+[WARNING]   - META-INF/mimetypes.default
+[WARNING]   - jakarta.activation.ActivationDataFlavor
+[WARNING]   - jakarta.activation.CommandInfo
+[WARNING]   - jakarta.activation.CommandInfo$Beans
+[WARNING]   - jakarta.activation.CommandInfo$Beans$1
+[WARNING]   - jakarta.activation.CommandMap
+[WARNING]   - jakarta.activation.CommandObject
+[WARNING]   - 38 more...
+[WARNING] autograder-1.0.0.jar, spring-aop-6.1.1.jar, spring-beans-6.1.1.jar, spring-context-6.1.1.jar, spring-core-6.1.1.jar, spring-expression-6.1.1.jar, spring-jcl-6.1.1.jar, spring-web-6.1.1.jar, spring-webmvc-6.1.1.jar define 2 overlapping resources: 
+[WARNING]   - META-INF/license.txt
+[WARNING]   - META-INF/notice.txt
+[WARNING] autograder-1.0.0.jar, bcutil-jdk18on-1.76.jar define 585 overlapping classes: 
+[WARNING]   - org.bouncycastle.asn1.bsi.BSIObjectIdentifiers
+[WARNING]   - org.bouncycastle.asn1.cmc.BodyPartID
+[WARNING]   - org.bouncycastle.asn1.cmc.BodyPartList
+[WARNING]   - org.bouncycastle.asn1.cmc.BodyPartPath
+[WARNING]   - org.bouncycastle.asn1.cmc.BodyPartReference
+[WARNING]   - org.bouncycastle.asn1.cmc.CMCFailInfo
+[WARNING]   - org.bouncycastle.asn1.cmc.CMCObjectIdentifiers
+[WARNING]   - org.bouncycastle.asn1.cmc.CMCPublicationInfo
+[WARNING]   - org.bouncycastle.asn1.cmc.CMCStatus
+[WARNING]   - org.bouncycastle.asn1.cmc.CMCStatusInfo
+[WARNING]   - 575 more...
+[WARNING] autograder-1.0.0.jar, docker-java-transport-zerodep-3.3.6.jar, jackson-annotations-2.15.3.jar, jackson-core-2.15.3.jar, jackson-databind-2.15.3.jar, jackson-dataformat-yaml-2.15.3.jar, jackson-datatype-jdk8-2.15.3.jar, jackson-datatype-jsr310-2.15.3.jar, jackson-module-parameter-names-2.15.3.jar, log4j-api-2.21.1.jar, log4j-to-slf4j-2.21.1.jar, micrometer-commons-1.12.0.jar, micrometer-observation-1.12.0.jar, swagger-annotations-jakarta-2.2.19.jar, swagger-core-jakarta-2.2.19.jar, swagger-models-jakarta-2.2.19.jar, tomcat-embed-core-10.1.16.jar, tomcat-embed-el-10.1.16.jar, tomcat-embed-websocket-10.1.16.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/NOTICE
+[WARNING] autograder-1.0.0.jar, spring-expression-6.1.1.jar define 149 overlapping classes: 
+[WARNING]   - org.springframework.expression.AccessException
+[WARNING]   - org.springframework.expression.BeanResolver
+[WARNING]   - org.springframework.expression.ConstructorExecutor
+[WARNING]   - org.springframework.expression.ConstructorResolver
+[WARNING]   - org.springframework.expression.EvaluationContext
+[WARNING]   - org.springframework.expression.EvaluationException
+[WARNING]   - org.springframework.expression.Expression
+[WARNING]   - org.springframework.expression.ExpressionException
+[WARNING]   - org.springframework.expression.ExpressionInvocationTargetException
+[WARNING]   - org.springframework.expression.ExpressionParser
+[WARNING]   - 139 more...
+[WARNING] autograder-1.0.0.jar, springdoc-openapi-starter-webmvc-ui-2.3.0.jar define 13 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/org.springdoc/springdoc-openapi-starter-webmvc-ui/pom.properties
+[WARNING]   - META-INF/maven/org.springdoc/springdoc-openapi-starter-webmvc-ui/pom.xml
+[WARNING]   - org.springdoc.webmvc.ui.SwaggerConfig
+[WARNING]   - org.springdoc.webmvc.ui.SwaggerConfig$SwaggerActuatorWelcomeConfiguration
+[WARNING]   - org.springdoc.webmvc.ui.SwaggerConfigResource
+[WARNING]   - org.springdoc.webmvc.ui.SwaggerIndexPageTransformer
+[WARNING]   - org.springdoc.webmvc.ui.SwaggerIndexTransformer
+[WARNING]   - org.springdoc.webmvc.ui.SwaggerResourceResolver
+[WARNING]   - org.springdoc.webmvc.ui.SwaggerUiHome
+[WARNING]   - org.springdoc.webmvc.ui.SwaggerWebMvcConfigurer
+[WARNING]   - 3 more...
+[WARNING] autograder-1.0.0.jar, bcpkix-jdk18on-1.76.jar, bcprov-jdk18on-1.76.jar, bcutil-jdk18on-1.76.jar, jackson-core-2.15.3.jar, jackson-databind-2.15.3.jar, jackson-dataformat-yaml-2.15.3.jar, jackson-datatype-jdk8-2.15.3.jar, jackson-datatype-jsr310-2.15.3.jar, jackson-module-parameter-names-2.15.3.jar, jul-to-slf4j-2.0.9.jar, picocli-4.7.5.jar, slf4j-api-2.0.9.jar, snakeyaml-2.2.jar define 1 overlapping classes: 
+[WARNING]   - META-INF.versions.9.module-info
+[WARNING] autograder-1.0.0.jar, micrometer-commons-1.12.0.jar define 37 overlapping class and resource: 
+[WARNING]   - META-INF/micrometer-commons.properties
+[WARNING]   - io.micrometer.common.ImmutableKeyValue
+[WARNING]   - io.micrometer.common.KeyValue
+[WARNING]   - io.micrometer.common.KeyValues
+[WARNING]   - io.micrometer.common.KeyValues$1
+[WARNING]   - io.micrometer.common.KeyValues$ArrayIterator
+[WARNING]   - io.micrometer.common.ValidatedKeyValue
+[WARNING]   - io.micrometer.common.annotation.AnnotatedParameter
+[WARNING]   - io.micrometer.common.annotation.AnnotationHandler
+[WARNING]   - io.micrometer.common.annotation.AnnotationUtils
+[WARNING]   - 27 more...
+[WARNING] autograder-1.0.0.jar, docker-java-transport-3.3.6.jar define 36 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/com.github.docker-java/docker-java-transport/pom.properties
+[WARNING]   - META-INF/maven/com.github.docker-java/docker-java-transport/pom.xml
+[WARNING]   - com.github.dockerjava.transport.AbstractSocket
+[WARNING]   - com.github.dockerjava.transport.AbstractSocket$UnsupportedSocketOperationException
+[WARNING]   - com.github.dockerjava.transport.BsdDomainSocket
+[WARNING]   - com.github.dockerjava.transport.BsdDomainSocket$1
+[WARNING]   - com.github.dockerjava.transport.BsdDomainSocket$SockaddrUn
+[WARNING]   - com.github.dockerjava.transport.DockerHttpClient
+[WARNING]   - com.github.dockerjava.transport.DockerHttpClient$Request
+[WARNING]   - com.github.dockerjava.transport.DockerHttpClient$Request$Builder
+[WARNING]   - 26 more...
+[WARNING] autograder-1.0.0.jar, spring-core-6.1.1.jar, spring-web-6.1.1.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/services/reactor.blockhound.integration.BlockHoundIntegration
+[WARNING] autograder-1.0.0.jar, spring-boot-3.2.0.jar, spring-boot-autoconfigure-3.2.0.jar, springdoc-openapi-starter-common-2.3.0.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/spring-configuration-metadata.json
+[WARNING] autograder-1.0.0.jar, docker-java-transport-zerodep-3.3.6.jar, log4j-api-2.21.1.jar, log4j-to-slf4j-2.21.1.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/DEPENDENCIES
+[WARNING] autograder-1.0.0.jar, logback-classic-1.4.11.jar, spring-web-6.1.1.jar, tomcat-embed-websocket-10.1.16.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/services/jakarta.servlet.ServletContainerInitializer
+[WARNING] autograder-1.0.0.jar, docker-java-api-3.3.6.jar define 389 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/com.github.docker-java/docker-java-api/pom.properties
+[WARNING]   - META-INF/maven/com.github.docker-java/docker-java-api/pom.xml
+[WARNING]   - com.github.dockerjava.api.DockerClient
+[WARNING]   - com.github.dockerjava.api.DockerClientDelegate
+[WARNING]   - com.github.dockerjava.api.async.ResultCallback
+[WARNING]   - com.github.dockerjava.api.async.ResultCallback$Adapter
+[WARNING]   - com.github.dockerjava.api.async.ResultCallbackTemplate
+[WARNING]   - com.github.dockerjava.api.command.AsyncDockerCmd
+[WARNING]   - com.github.dockerjava.api.command.AttachContainerCmd
+[WARNING]   - com.github.dockerjava.api.command.AttachContainerCmd$Exec
+[WARNING]   - 379 more...
+[WARNING] autograder-1.0.0.jar, bcprov-jdk18on-1.76.jar define 5243 overlapping classes and resources: 
+[WARNING]   - META-INF.versions.11.org.bouncycastle.jcajce.provider.asymmetric.edec.BC11XDHPrivateKey
+[WARNING]   - META-INF.versions.11.org.bouncycastle.jcajce.provider.asymmetric.edec.BC11XDHPublicKey
+[WARNING]   - META-INF.versions.11.org.bouncycastle.jcajce.provider.asymmetric.edec.KeyAgreementSpi
+[WARNING]   - META-INF.versions.11.org.bouncycastle.jcajce.provider.asymmetric.edec.KeyAgreementSpi$X25519
+[WARNING]   - META-INF.versions.11.org.bouncycastle.jcajce.provider.asymmetric.edec.KeyAgreementSpi$X25519UwithSHA256CKDF
+[WARNING]   - META-INF.versions.11.org.bouncycastle.jcajce.provider.asymmetric.edec.KeyAgreementSpi$X25519UwithSHA256KDF
+[WARNING]   - META-INF.versions.11.org.bouncycastle.jcajce.provider.asymmetric.edec.KeyAgreementSpi$X25519withSHA256CKDF
+[WARNING]   - META-INF.versions.11.org.bouncycastle.jcajce.provider.asymmetric.edec.KeyAgreementSpi$X25519withSHA256KDF
+[WARNING]   - META-INF.versions.11.org.bouncycastle.jcajce.provider.asymmetric.edec.KeyAgreementSpi$X25519withSHA384CKDF
+[WARNING]   - META-INF.versions.11.org.bouncycastle.jcajce.provider.asymmetric.edec.KeyAgreementSpi$X25519withSHA512CKDF
+[WARNING]   - 5233 more...
+[WARNING] autograder-1.0.0.jar, jackson-datatype-jdk8-2.15.3.jar, jackson-datatype-jsr310-2.15.3.jar, jackson-module-parameter-names-2.15.3.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/services/com.fasterxml.jackson.databind.Module
+[WARNING] autograder-1.0.0.jar, log4j-to-slf4j-2.21.1.jar define 12 overlapping classes and resources: 
+[WARNING]   - META-INF/maven/org.apache.logging.log4j/log4j-to-slf4j/pom.properties
+[WARNING]   - META-INF/maven/org.apache.logging.log4j/log4j-to-slf4j/pom.xml
+[WARNING]   - META-INF/services/org.apache.logging.log4j.spi.Provider
+[WARNING]   - org.apache.logging.slf4j.Activator
+[WARNING]   - org.apache.logging.slf4j.MDCContextMap
+[WARNING]   - org.apache.logging.slf4j.SLF4JLogBuilder
+[WARNING]   - org.apache.logging.slf4j.SLF4JLogger
+[WARNING]   - org.apache.logging.slf4j.SLF4JLogger$1
+[WARNING]   - org.apache.logging.slf4j.SLF4JLoggerContext
+[WARNING]   - org.apache.logging.slf4j.SLF4JLoggerContextFactory
+[WARNING]   - 2 more...
+[WARNING] maven-shade-plugin has detected that some files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the file is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Attaching shaded artifact.
+[INFO] 
+[INFO] --- spring-boot:3.2.0:repackage (repackage) @ autograder ---
+[INFO] Replacing main artifact /workspace/scratch/7e099f3e1a3f/source/target/autograder-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /workspace/scratch/7e099f3e1a3f/source/target/autograder-1.0.0.jar.original
+[INFO] 
+[INFO] --- spring-boot:3.2.0:repackage (default) @ autograder ---
+[INFO] Replacing main artifact /workspace/scratch/7e099f3e1a3f/source/target/autograder-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /workspace/scratch/7e099f3e1a3f/source/target/autograder-1.0.0.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  34.639 s
+[INFO] Finished at: 2026-11-08T10:08:44Z
+[INFO] ------------------------------------------------------------------------

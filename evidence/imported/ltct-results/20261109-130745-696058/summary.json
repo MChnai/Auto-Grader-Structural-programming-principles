@@ -1,0 +1,1248 @@
+{
+  "mode": "grade",
+  "results": [
+    {
+      "problem": "T01_ARITH",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_POWER",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_TIME",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_TRIANGLE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T02_CIRCLE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T02_CYLINDER",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T02_DISTANCE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T02_TRAPEZOID",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T03_BASE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T03_CALCULATOR",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T03_LINEAR",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T03_PERFECT",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T04_MENU_BASE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T04_MENU_DIGITS",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T04_MENU_DIVISORS",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T04_MENU_PRIME",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_FIND",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_LAST_PRIME",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_MODE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_ODD_COUNT",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_SORT_POSITIVE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_UNIQUE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T06_ADD",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T06_MULTIPLY",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T06_SPIRAL",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T06_TRANSPOSE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_FIND_SUBSTRING",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_NORMALIZE_NAME",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_PALINDROME",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_REMOVE_DIGITS",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_REVERSE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_WORD_COUNT",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T08_CLASSIFY",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T08_FRACTION_REDUCE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T08_FRACTION_SUM",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T08_STUDENT_SORT",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T09_CIRCULAR_SUM",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T09_DYNAMIC_MEAN",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T09_DYNAMIC_SQUARES",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T09_MAX_ADJACENT",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_ARITH",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T01_ARITH",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T01_ARITH",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T01_TRIANGLE",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T01_TRIANGLE",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T01_TRIANGLE",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T01_TIME",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T01_TIME",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T01_TIME",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T01_POWER",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T01_POWER",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T01_POWER",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T02_CIRCLE",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T02_CIRCLE",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T02_CIRCLE",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T02_TRAPEZOID",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T02_TRAPEZOID",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T02_TRAPEZOID",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T02_CYLINDER",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T02_CYLINDER",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T02_CYLINDER",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T02_DISTANCE",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T02_DISTANCE",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T02_DISTANCE",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T03_LINEAR",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T03_LINEAR",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T03_LINEAR",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T03_CALCULATOR",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T03_CALCULATOR",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T03_CALCULATOR",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T03_BASE",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T03_BASE",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T03_BASE",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T03_PERFECT",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T03_PERFECT",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T03_PERFECT",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T04_MENU_DIGITS",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T04_MENU_DIGITS",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T04_MENU_DIGITS",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T04_MENU_BASE",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T04_MENU_BASE",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T04_MENU_BASE",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T04_MENU_PRIME",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T04_MENU_PRIME",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T04_MENU_PRIME",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T04_MENU_DIVISORS",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T04_MENU_DIVISORS",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T04_MENU_DIVISORS",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T05_FIND",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T05_FIND",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T05_FIND",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T05_LAST_PRIME",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T05_LAST_PRIME",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T05_LAST_PRIME",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T05_MODE",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T05_MODE",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T05_MODE",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T05_ODD_COUNT",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T05_ODD_COUNT",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T05_ODD_COUNT",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T05_SORT_POSITIVE",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T05_SORT_POSITIVE",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T05_SORT_POSITIVE",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T05_UNIQUE",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T05_UNIQUE",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T05_UNIQUE",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T06_TRANSPOSE",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T06_TRANSPOSE",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T06_TRANSPOSE",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T06_ADD",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T06_ADD",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T06_ADD",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T06_MULTIPLY",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T06_MULTIPLY",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T06_MULTIPLY",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T06_SPIRAL",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T06_SPIRAL",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T06_SPIRAL",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T07_REVERSE",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T07_REVERSE",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T07_REVERSE",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T07_PALINDROME",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T07_PALINDROME",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T07_PALINDROME",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T07_NORMALIZE_NAME",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T07_NORMALIZE_NAME",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T07_NORMALIZE_NAME",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T07_WORD_COUNT",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T07_WORD_COUNT",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T07_WORD_COUNT",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T07_REMOVE_DIGITS",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T07_REMOVE_DIGITS",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T07_REMOVE_DIGITS",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T07_FIND_SUBSTRING",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T07_FIND_SUBSTRING",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T07_FIND_SUBSTRING",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T08_FRACTION_REDUCE",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T08_FRACTION_REDUCE",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T08_FRACTION_REDUCE",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T08_FRACTION_SUM",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T08_FRACTION_SUM",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T08_FRACTION_SUM",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T08_STUDENT_SORT",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T08_STUDENT_SORT",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T08_STUDENT_SORT",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T08_CLASSIFY",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T08_CLASSIFY",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T08_CLASSIFY",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T09_DYNAMIC_MEAN",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T09_DYNAMIC_MEAN",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T09_DYNAMIC_MEAN",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T09_DYNAMIC_SQUARES",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T09_DYNAMIC_SQUARES",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T09_DYNAMIC_SQUARES",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T09_MAX_ADJACENT",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T09_MAX_ADJACENT",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T09_MAX_ADJACENT",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T09_CIRCULAR_SUM",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T09_CIRCULAR_SUM",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    },
+    {
+      "problem": "T09_CIRCULAR_SUM",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "exit": 3,
+      "reason": "doctor did not PASS"
+    }
+  ],
+  "passed": 40,
+  "failed": 0,
+  "blocked": 120
+}

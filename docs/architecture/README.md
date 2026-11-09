@@ -1,25 +1,23 @@
-# Baseline architecture (AutoGrader V2)
+# Kiến trúc bản triển khai
 
-Tài liệu phản ánh cây source được nhập từ archive, **không** suy diễn rằng toàn bộ code chạy an toàn hoặc đã được kiểm chứng.
+`domain` chứa records, validation và ports; không import Picocli, Jackson, Docker hay application. `application` chứa AssessmentService, RubricEngine, comparator, shrinker và selectors. `adapters` triển khai serialization, archive, persistence, Docker, generator, similarity, feedback và composition facade. `cli` chỉ nhận tham số, gọi facade/service và xuất kết quả.
 
-| Package | Thành phần hiện có | Phạm vi |
-|---|---|---|
-| `archive` | `ZipExtractor` | Giải nén bài nộp và định vị C++ source |
-| `executor` | `CompilerEngine`, `ExecutorEngine`, `DockerExecutor`, `LocalExecutor`, `NativeProcessExecutor` | Biên dịch, thực thi và xử lý tiến trình |
-| `checker` | `OutputChecker` | So sánh expected/actual output |
-| `analyzer` | `CppCodeAnalyzer`, `CodeStyleAnalyzer`, `WinnowingEngine`, ... | Phân tích source và fingerprint |
-| `service` | `SubmissionGrader`, `PlagiarismCheckerService` | Điều phối chấm bài và similarity |
-| `model` | `GradingReport`, `TestCaseResult`, ... | DTO/model kết quả |
-| `cli` | `AutoGraderCommand` | Picocli entrypoint |
-| `controller` | `GraderController`, `PlagiarismController` | Spring REST code trong V2 (chưa tách khỏi CLI build) |
-| `ui` | `MainFrame`, `liApp` | Legacy stubs, chưa được loại bỏ |
+```mermaid
+flowchart TD
+  CLI[Picocli] --> F[LocalAssessmentFacade]
+  F --> P[ProblemLoader và SafeArchive]
+  F --> A[AssessmentService]
+  A --> B[BuildService]
+  A --> R[SandboxRunner]
+  A --> S[GradingPolicy và FeedbackProvider]
+  B --> D[DockerSandbox]
+  R --> D
+  F --> E[FileEvidenceRepository]
+  E --> X[Explain Verify Export]
+```
 
-## Known risks / technical debt
+AssessmentService không biết Docker command line hay Jackson. DataContracts triển khai EvidenceCodec. DockerSandbox sống riêng cho từng bài, build volume có tên ngẫu nhiên; run mount volume read-only. Chỉ ProcessIo được phép tạo process trong mã hoạt động; adapter chỉ gọi Docker CLI. ProcessIoTest dùng Java fixture tin cậy để kiểm tra I/O.
 
-1. `SubmissionGrader` gọi native process cho test case, có thể bỏ qua Docker executor; cần sửa trong P02.
-2. Biên dịch C++ hiện không được bảo đảm cô lập khỏi host.
-3. Rubric của grader chứa trọng số cố định, cần tách trong P09.
-4. Analyzer dựa trên heuristic/regex và Winnowing, cần benchmark trước khi đưa kết luận.
-5. Cấu trúc CLI, REST và GUI stub hiện cùng tồn tại trong một Maven project.
+Luồng compile hiện được định nghĩa ở DockerSandbox.build, chạy g++/gcc bên trong image. Clang analysis chạy `/usr/local/bin/autograder-clang` trong cùng chính sách. Hai khả năng này chưa vượt gate integration do thiếu Docker runtime trong phiên làm việc.
 
-P00.1 không sửa các vấn đề trên để giữ tính đối sánh với baseline. Ghi kết quả kiểm tra, test và thay đổi tiếp theo theo tài liệu ở `docs/baseline/`.
+Patterns sử dụng: Adapter cho Docker/data/CLI, Strategy cho GradingPolicy/TestGenerator/FeedbackProvider, Dependency Injection qua constructor của AssessmentService, Facade cho LocalAssessmentFacade. Không gán tên pattern cho lớp rỗng. Core và CLI mới được build; các adapter UI/REST cũ nằm ở legacy.

@@ -1,0 +1,42 @@
+{
+  "assessmentStatus" : "NOT_GRADED",
+  "build" : {
+    "artifact" : null,
+    "executionStatus" : "INFRA_FAILURE",
+    "id" : "build-c5b6334a-a154-4617-8665-07cfd616291d",
+    "imageDigest" : null,
+    "profile" : "release",
+    "reason" : "SANDBOX_ERROR: IOException",
+    "sourceHash" : "320fc4940886301fafe17d43625dacd003237d8a8a615312465510fe74c49e57",
+    "stderr" : "",
+    "wallMs" : 0
+  },
+  "createdAt" : "2026-11-08T10:19:53.890633937Z",
+  "executionStatus" : "INFRA_FAILURE",
+  "feedback" : [ ],
+  "imageDigest" : null,
+  "limitations" : [ "Wall clock includes Docker attach/start overhead; no arbitrary subtraction", "CPU and peak RSS are unavailable and remain null", "Only release profile is enabled; no memory-safety score is inferred", "Hash integrity does not provide authenticity against a writer replacing the entire manifest" ],
+  "mode" : "GRADE",
+  "problemHash" : "b908bc910e48b9562c89be5b5df68b2bccf465eed19039f24c4818a570b594da",
+  "problemId" : "LEGACY_FIXED",
+  "problemVersion" : "1",
+  "runId" : "run-36630ac1-c88f-4b80-b6d1-7249ef11dcd2",
+  "schemaVersion" : 1,
+  "score" : {
+    "components" : [ {
+      "name" : "correctness",
+      "observedRatio" : null,
+      "points" : null,
+      "status" : "NOT_GRADED",
+      "weight" : 1.0
+    } ],
+    "decision" : "NOT_GRADED",
+    "maxScore" : 10.0,
+    "rubricId" : "correctness-only",
+    "rubricVersion" : "1",
+    "total" : null
+  },
+  "submissionHash" : "8b6bf7b696215935d15248907b628bc179633b1ffb00b0ba03c6e311a7e94b5d",
+  "suiteHash" : "a767912cb0baafeceecd907e54cf24a3a32470fd94cb3aabad5424227a678327",
+  "tests" : [ ]
+}

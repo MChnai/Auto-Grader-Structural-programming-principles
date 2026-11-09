@@ -1,0 +1,189 @@
+schemaVersion: 1
+id: T07_FIND_SUBSTRING
+version: 1.0.0
+language: C++
+standard: c++17
+constraints:
+  minN: 0
+  maxN: 100000
+  minValue: -1000000000
+  maxValue: 1000000000
+limits:
+  timeMs: 5000
+  buildTimeMs: 30000
+  memoryMb: 256
+  pids: 32
+  outputBytes: 1000000
+  cpus: 1.0
+suite:
+  version: 1.0.0
+  approvalHash: b292966a4adec1e855772b08704e24caa1cfcb38055700ec20d0c28de38df658
+  approvedBy: AUTO_GENERATED_DEMO_VERIFIED_LOCAL_NOT_TEACHER_APPROVAL
+  tests:
+  - id: t01
+    input: '
+
+
+      '
+    expected: '0
+
+      '
+    origin: FIXED
+    visibility: PUBLIC
+  - id: t02
+    input: 'abc
+
+
+      '
+    expected: '0
+
+      '
+    origin: FIXED
+    visibility: PUBLIC
+  - id: t03
+    input: '
+
+      x
+
+      '
+    expected: '-1
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t04
+    input: 'abc
+
+      a
+
+      '
+    expected: '0
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t05
+    input: 'abc
+
+      c
+
+      '
+    expected: '2
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t06
+    input: 'abc
+
+      d
+
+      '
+    expected: '-1
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t07
+    input: 'ababa
+
+      aba
+
+      '
+    expected: '0
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t08
+    input: 'a b c
+
+      b
+
+      '
+    expected: '2
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t09
+    input: 'Hello
+
+      hello
+
+      '
+    expected: '-1
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t10
+    input: 'aaaa
+
+      aa
+
+      '
+    expected: '0
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t11
+    input: '12345
+
+      345
+
+      '
+    expected: '2
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t12
+    input: " x \n \n"
+    expected: '0
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t13
+    input: 'ab
+
+      abc
+
+      '
+    expected: '-1
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t14
+    input: 'abcabc
+
+      bc
+
+      '
+    expected: '1
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t15
+    input: "tab\tx\n\t\n"
+    expected: '3
+
+      '
+    origin: FIXED
+    visibility: SECRET
+rubric:
+  id: correctness-only
+  version: 1.0.0
+  maxScore: 10.0
+  weights:
+    correctness: 1.0
+  missingPolicy: EXCLUDE
+  roundingScale: 2
+oracle: APPROVED_OUTPUT
+comparison: TRAILING
+absoluteEpsilon: 0.0
+relativeEpsilon: 0.0

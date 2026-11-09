@@ -1,4 +1,4 @@
-# Maven / build outputs (do not commit generated binaries)
+# Build outputs and downloaded dependencies
 **/target/
 dependency-reduced-pom.xml
 *.class
@@ -12,7 +12,13 @@ dependency-reduced-pom.xml
 *.so
 *.dylib
 
-# IDE / OS-specific state
+# Local runtime: image IDs, run evidence, and new reports
+/workspace/
+/experiments/results/
+/experiments/runs/
+/dist/*.jar
+
+# IDE and OS state
 .idea/
 .vscode/
 .settings/
@@ -24,23 +30,24 @@ dependency-reduced-pom.xml
 *.vcxproj.user
 .DS_Store
 Thumbs.db
+__pycache__/
+*.pyc
 
-# Local logs, scratch files and secrets
+# Local secrets and temporary files
+.env
+.env.*
+!.env.example
 *.log
 *.tmp
 *.bak
 *.swp
 *.swo
-.env
-.env.*
-!.env.example
 
-# Results produced by later research runs (source fixtures stay tracked)
-workspace/
-experiments/results/
-experiments/runs/
+# Release packaging generated after a commit
+/git/
+/AutoGrader-X_V2*.zip
+/SHA256SUMS.txt
 
-# Local Maven/audit runs (P00.3)
-p00-2-results*/
-p00-3-results*/
-p00-3-*.log
+# Historical evidence and audit logs are deliberate versioned fixtures.
+!artifacts/**/*.log
+!evidence/**/*.log

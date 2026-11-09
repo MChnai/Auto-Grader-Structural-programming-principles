@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "taskId": "AX-P12-01",
+  "commit": "5f329d715680a0820e3fd9c038d71f337df697e3",
+  "files": {
+    "commands.log": "42830b3b3b439c5ac06416f4c1860c965c0cdc61f5ea686a7165d6afabb1a323",
+    "implementation.md": "e07314fafe57e290e2be9a5d0c8df783120cf038b63dc28943dc462104c3c0a5",
+    "observed-results.json": "c7c25e18a951fd265d8171edab9e4cb5d2e9fb4eb7d35e771d8538fa59c51fe4",
+    "request.md": "953e47504d99ad7efa7676cd803f4c7532a0bc6dda0977a1932cafe563c900bb",
+    "conclusion.md": "3b6214e65380982d08cf1611571c7b9a382636efc36286478cf50ad5aa8fa99a"
+  },
+  "evidenceIndex": [
+    "artifacts/verification/cli/commands.json",
+    "README.md",
+    "sbom.json",
+    "docs/release-security-review.md"
+  ],
+  "researchDataObserved": false
+}

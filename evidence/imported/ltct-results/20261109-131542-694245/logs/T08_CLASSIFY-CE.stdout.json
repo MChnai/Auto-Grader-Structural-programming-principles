@@ -1,0 +1,42 @@
+{
+  "assessmentStatus" : "COMPILE_ERROR",
+  "build" : {
+    "artifact" : null,
+    "executionStatus" : "BUILD_FAILED",
+    "id" : "build-bf6dc704-9dcb-4c85-af84-795309f82f07",
+    "imageDigest" : "sha256:53eac8006892261bf6b41847a171c0abdd7bc1ef18d76bf327fbbe1f6a7e87ec",
+    "profile" : "release",
+    "reason" : "DOCKER_STATE_OBSERVED",
+    "sourceHash" : "e517cb4645b703927e6a845c03875ff5fbf4cdb27f45811c821523ae5f3c435c",
+    "stderr" : "/src/main.cpp: In function 'int main()':\n/src/main.cpp:2:33: error: expected ';' before 'return'\n    2 | int main(){std::cout << \"broken\" return 0;}\n      |                                 ^~~~~~~\n      |                                 ;\n",
+    "wallMs" : 1446
+  },
+  "createdAt" : "2026-11-09T06:34:00.292613600Z",
+  "executionStatus" : "BUILD_FAILED",
+  "feedback" : [ ],
+  "imageDigest" : "sha256:53eac8006892261bf6b41847a171c0abdd7bc1ef18d76bf327fbbe1f6a7e87ec",
+  "limitations" : [ "Wall clock includes Docker attach/start overhead; no arbitrary subtraction", "CPU and peak RSS are unavailable and remain null", "Only release profile is enabled; no memory-safety score is inferred", "Hash integrity does not provide authenticity against a writer replacing the entire manifest" ],
+  "mode" : "GRADE",
+  "problemHash" : "6c1825e85e00178cae40576549ff5d7d5cbe169a024dd4e988be5c2e6cb280dc",
+  "problemId" : "T08_CLASSIFY",
+  "problemVersion" : "1.0.0",
+  "runId" : "run-266efb8a-baf8-4c15-b74a-3d2a51f34174",
+  "schemaVersion" : 1,
+  "score" : {
+    "components" : [ {
+      "name" : "correctness",
+      "observedRatio" : 0.0,
+      "points" : 0.0,
+      "status" : "OBSERVED",
+      "weight" : 1.0
+    } ],
+    "decision" : "GRADED",
+    "maxScore" : 10.0,
+    "rubricId" : "correctness-only",
+    "rubricVersion" : "1.0.0",
+    "total" : 0.0
+  },
+  "submissionHash" : "e46d9ec75bcbfcb4f170b9c24868e68505950a2e4b6650a286f30f0a1ff018ad",
+  "suiteHash" : "9832bb2ffc08617f7f711aa899f3301c803ee31e29015683afe48f272ac33e60",
+  "tests" : [ ]
+}

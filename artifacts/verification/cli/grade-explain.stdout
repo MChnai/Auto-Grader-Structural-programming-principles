@@ -1,0 +1,14 @@
+{
+  "components" : [ {
+    "name" : "correctness",
+    "observedRatio" : null,
+    "points" : null,
+    "status" : "NOT_GRADED",
+    "weight" : 1.0
+  } ],
+  "decision" : "NOT_GRADED",
+  "maxScore" : 10.0,
+  "rubricId" : "correctness-only",
+  "rubricVersion" : "1.0.0",
+  "total" : null
+}

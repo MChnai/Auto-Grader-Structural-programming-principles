@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "taskId": "AX-P10-03",
+  "commit": "5f329d715680a0820e3fd9c038d71f337df697e3",
+  "files": {
+    "commands.log": "42830b3b3b439c5ac06416f4c1860c965c0cdc61f5ea686a7165d6afabb1a323",
+    "implementation.md": "201218da5a5ad6d55fc55f5ec063f5c864f90ab51d987a852476010188e6d0e8",
+    "observed-results.json": "79a0fa709946cedcb7b585174e76215290564d9244e2853ae62d547088c08f90",
+    "request.md": "9b617f364a597fca0e7a139988e696841c4bd2ff09c0ad7a8bfa3e3851b5bd1f",
+    "conclusion.md": "9e004146a19ee5d8beae1e413b3250aff27176e4f14c98f3914cbd5c8b9b7bc3"
+  },
+  "evidenceIndex": [
+    "artifacts/verification/cli/commands.json",
+    "src/main/java/vn/edu/dlu/autograderx/adapters/app/LocalBatchFacade.java",
+    "docs/cli-reference.md"
+  ],
+  "researchDataObserved": false
+}

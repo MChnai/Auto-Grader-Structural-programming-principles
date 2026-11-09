@@ -1,0 +1,18 @@
+{
+  "structuralSchemas": [
+    {
+      "file": "problems/COUNT_DISTINCT.json",
+      "schema": "problem-v1.schema.json",
+      "status": "PASS"
+    },
+    {
+      "file": "artifacts/verification/observed-daemon-off/report.json",
+      "schema": "evidence-v1.schema.json",
+      "status": "PASS"
+    }
+  ],
+  "csvStructure": "PASS",
+  "sarifRequiredFields": "PASS",
+  "externalSarifFullSchema": "NOT_RUN",
+  "sarifSchemaAttempt": "HTTPError"
+}

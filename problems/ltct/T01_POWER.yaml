@@ -1,0 +1,169 @@
+schemaVersion: 1
+id: T01_POWER
+version: 1.0.0
+language: C++
+standard: c++17
+constraints:
+  minN: 0
+  maxN: 100000
+  minValue: -1000000000
+  maxValue: 1000000000
+limits:
+  timeMs: 5000
+  buildTimeMs: 30000
+  memoryMb: 256
+  pids: 32
+  outputBytes: 1000000
+  cpus: 1.0
+suite:
+  version: 1.0.0
+  approvalHash: e09adc2c737198a6f83f79eb401443521ad7092c7392efd41fae0559c2ecdbd8
+  approvedBy: AUTO_GENERATED_DEMO_VERIFIED_LOCAL_NOT_TEACHER_APPROVAL
+  tests:
+  - id: t01
+    input: '0 1 1
+
+      '
+    expected: '1
+
+      '
+    origin: FIXED
+    visibility: PUBLIC
+  - id: t02
+    input: '1 2 0
+
+      '
+    expected: '2
+
+      '
+    origin: FIXED
+    visibility: PUBLIC
+  - id: t03
+    input: '-2 3 2
+
+      '
+    expected: '13
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t04
+    input: '-2 3 3
+
+      '
+    expected: '19
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t05
+    input: '2 2 10
+
+      '
+    expected: '2048
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t06
+    input: '1 1 20
+
+      '
+    expected: '2
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t07
+    input: '-1 -1 7
+
+      '
+    expected: '-2
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t08
+    input: '0 0 2
+
+      '
+    expected: '0
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t09
+    input: '3 4 2
+
+      '
+    expected: '25
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t10
+    input: '2 3 4
+
+      '
+    expected: '97
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t11
+    input: '5 6 3
+
+      '
+    expected: '341
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t12
+    input: '-3 -4 2
+
+      '
+    expected: '25
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t13
+    input: '10 10 6
+
+      '
+    expected: '2000000
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t14
+    input: '2 -2 5
+
+      '
+    expected: '0
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t15
+    input: '0 3 3
+
+      '
+    expected: '27
+
+      '
+    origin: FIXED
+    visibility: SECRET
+rubric:
+  id: correctness-only
+  version: 1.0.0
+  maxScore: 10.0
+  weights:
+    correctness: 1.0
+  missingPolicy: EXCLUDE
+  roundingScale: 2
+oracle: APPROVED_OUTPUT
+comparison: FLOAT
+absoluteEpsilon: 1.0e-06
+relativeEpsilon: 1.0e-08

@@ -1,0 +1,305 @@
+schemaVersion: 1
+id: T04_MENU_BASE
+version: 1.0.0
+language: C++
+standard: c++17
+constraints:
+  minN: 0
+  maxN: 100000
+  minValue: -1000000000
+  maxValue: 1000000000
+limits:
+  timeMs: 5000
+  buildTimeMs: 30000
+  memoryMb: 256
+  pids: 32
+  outputBytes: 1000000
+  cpus: 1.0
+suite:
+  version: 1.0.0
+  approvalHash: aa6c7185d9de8d866ba5483e8076b7c5f6102a786938e39689cb55ae0bb7e3d2
+  approvedBy: AUTO_GENERATED_DEMO_VERIFIED_LOCAL_NOT_TEACHER_APPROVAL
+  tests:
+  - id: t01
+    input: '1
+
+      1 2 3 4 5 3 0
+
+      '
+    expected: '1
+
+      1
+
+      1
+
+      1
+
+      1
+
+      '
+    origin: FIXED
+    visibility: PUBLIC
+  - id: t02
+    input: '2
+
+      1 2 3 4 5 3 0
+
+      '
+    expected: '10
+
+      2
+
+      2
+
+      2
+
+      2
+
+      '
+    origin: FIXED
+    visibility: PUBLIC
+  - id: t03
+    input: '3
+
+      1 2 3 4 5 3 0
+
+      '
+    expected: '11
+
+      3
+
+      3
+
+      3
+
+      10
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t04
+    input: '6
+
+      1 2 3 4 5 3 0
+
+      '
+    expected: '110
+
+      6
+
+      6
+
+      6
+
+      20
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t05
+    input: '9
+
+      1 2 3 4 5 3 0
+
+      '
+    expected: '1001
+
+      11
+
+      9
+
+      12
+
+      100
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t06
+    input: '10
+
+      1 2 3 4 5 3 0
+
+      '
+    expected: '1010
+
+      12
+
+      A
+
+      13
+
+      101
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t07
+    input: '12
+
+      1 2 3 4 5 3 0
+
+      '
+    expected: '1100
+
+      14
+
+      C
+
+      15
+
+      110
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t08
+    input: '28
+
+      1 2 3 4 5 3 0
+
+      '
+    expected: '11100
+
+      34
+
+      1C
+
+      40
+
+      1001
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t09
+    input: '99
+
+      1 2 3 4 5 3 0
+
+      '
+    expected: '1100011
+
+      143
+
+      63
+
+      201
+
+      10200
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t10
+    input: '120
+
+      1 2 3 4 5 3 0
+
+      '
+    expected: '1111000
+
+      170
+
+      78
+
+      231
+
+      11110
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t11
+    input: '1000
+
+      1 2 3 4 5 3 0
+
+      '
+    expected: '1111101000
+
+      1750
+
+      3E8
+
+      2626
+
+      1101001
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t12
+    input: '12345
+
+      1 2 3 4 5 3 0
+
+      '
+    expected: '11000000111001
+
+      30071
+
+      3039
+
+      50664
+
+      121221020
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t13
+    input: '999999
+
+      1 2 3 4 5 3 0
+
+      '
+    expected: '11110100001000111111
+
+      3641077
+
+      F423F
+
+      11333310
+
+      1212210202000
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t14
+    input: '1
+
+      0
+
+      '
+    expected: ''
+    origin: FIXED
+    visibility: SECRET
+  - id: t15
+    input: '255
+
+      3 3 1 0
+
+      '
+    expected: 'FF
+
+      FF
+
+      11111111
+
+      '
+    origin: FIXED
+    visibility: SECRET
+rubric:
+  id: correctness-only
+  version: 1.0.0
+  maxScore: 10.0
+  weights:
+    correctness: 1.0
+  missingPolicy: EXCLUDE
+  roundingScale: 2
+oracle: APPROVED_OUTPUT
+comparison: TRAILING
+absoluteEpsilon: 0.0
+relativeEpsilon: 0.0

@@ -1,0 +1,26 @@
+{
+  "mode": "grade",
+  "results": [
+    {
+      "problem": "T01_TIME",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_TIME",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131514-383327\\runs\\T01_TIME-AC"
+    }
+  ],
+  "passed": 2,
+  "failed": 0,
+  "blocked": 0
+}

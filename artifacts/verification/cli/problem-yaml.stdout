@@ -1,0 +1,8 @@
+{
+  "approval" : "APPROVED",
+  "problemHash" : "1dc60b0d90707b8bbc007fc31a2ebbff62e434ece4a4a3a0fb18696bfebcea98",
+  "problemId" : "COUNT_DISTINCT",
+  "schemaVersion" : 1,
+  "status" : "PASS",
+  "suiteHash" : "118886666fcf75d5b5e9e6b556e88f645832a850479d7e1565890a2fd325cdf8"
+}

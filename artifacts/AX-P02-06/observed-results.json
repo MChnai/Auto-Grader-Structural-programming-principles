@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "taskId": "AX-P02-06",
+  "phaseId": "P02",
+  "commit": "5f329d715680a0820e3fd9c038d71f337df697e3",
+  "sourceSha256": "81107ba5820f3a6393ee6c360df8298653b526a805f8cad838235570f8f8cd0c",
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "architecture": "x86_64",
+    "javaBuild": "OpenJDK 21 GA build 35 (full JDK downloaded for build)",
+    "systemJava": "Debian OpenJDK 21.0.13 runtime without ct.sym",
+    "maven": "3.9.9",
+    "dockerCli": "COMMAND_NOT_FOUND",
+    "dockerDaemon": "UNAVAILABLE",
+    "compilerImage": null,
+    "clangInSandbox": "NOT_RUN",
+    "cgroupRootWritable": false,
+    "timezoneForReport": "Asia/Saigon"
+  },
+  "commands": [],
+  "requirements": [
+    {
+      "id": "AX-P02-06-gate",
+      "expected": "Finding chính xác trong phạm vi hỗ trợ; không cho 10% memory safety chỉ vì không cảnh báo.",
+      "observed": "Chỉ release profile hoạt động; ASan/UBSan/LSan/coverage chưa triển khai hoặc đo.",
+      "status": "NOT_RUN",
+      "evidenceUris": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/archive/SafeArchive.java"
+      ]
+    }
+  ],
+  "metrics": [],
+  "failures": [],
+  "limitations": [
+    "Không có independent acceptance hoặc RQ outcome từ unit tests",
+    "Docker C++ runtime chưa chạy"
+  ],
+  "reviewer": "automated self-review",
+  "decision": "NOT_RUN"
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "taskId": "AX-P03-06",
+  "commit": "5f329d715680a0820e3fd9c038d71f337df697e3",
+  "files": {
+    "commands.log": "42830b3b3b439c5ac06416f4c1860c965c0cdc61f5ea686a7165d6afabb1a323",
+    "implementation.md": "ff8bcda5ec15ea1e9eb13edc6bb2f84f730162cc98ad574a8022f6e75c1b5626",
+    "observed-results.json": "1de8b560bcfb5eda3942e9fed06e017aeeb5da2e20f4913019c434e44585322a",
+    "request.md": "6a276a57a105fefb3861378518ff291e4c4f161d5ee5ab4a8c9eed6e83d4abd9",
+    "conclusion.md": "35bcff96a50f3cb49363e311ed35585720d45305457efdd2937bf96f7996dfb4"
+  },
+  "evidenceIndex": [
+    "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.DatasetRegistryTest.xml",
+    "artifacts/verification/cli/commands.json",
+    "src/main/java/vn/edu/dlu/autograderx/adapters/data/ProblemLoader.java",
+    "src/main/java/vn/edu/dlu/autograderx/adapters/data/FileEvidenceRepository.java"
+  ],
+  "researchDataObserved": false
+}

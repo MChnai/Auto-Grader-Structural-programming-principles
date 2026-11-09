@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "T08_STUDENT_SORT",
+  "version": "1.0.0",
+  "language": "C++",
+  "standard": "c++17",
+  "constraints": {
+    "minN": 0,
+    "maxN": 100000,
+    "minValue": -1000000000,
+    "maxValue": 1000000000
+  },
+  "limits": {
+    "timeMs": 5000,
+    "buildTimeMs": 30000,
+    "memoryMb": 256,
+    "pids": 32,
+    "outputBytes": 1000000,
+    "cpus": 1.0
+  },
+  "suite": {
+    "version": "1.0.0",
+    "approvalHash": "da2cc2ce798e0716c07b8644ebd0f1cec8343da425ffa3a17a131808e2a43566",
+    "approvedBy": "AUTO_GENERATED_DEMO_VERIFIED_LOCAL_NOT_TEACHER_APPROVAL",
+    "tests": [
+      {
+        "id": "t01",
+        "input": "1\n1000000 0\n",
+        "expected": "1000000\n",
+        "origin": "FIXED",
+        "visibility": "PUBLIC"
+      },
+      {
+        "id": "t02",
+        "input": "2\n1000000 7\n1000001 9\n",
+        "expected": "1000001 1000000\n",
+        "origin": "FIXED",
+        "visibility": "PUBLIC"
+      },
+      {
+        "id": "t03",
+        "input": "3\n1000000 10\n1000001 6.5\n1000002 5\n",
+        "expected": "1000000 1000001 1000002\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t04",
+        "input": "5\n1000000 5\n1000001 9\n1000002 3\n1000003 9\n1000004 8\n",
+        "expected": "1000001 1000003 1000004 1000000 1000002\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t05",
+        "input": "10\n1000000 0\n1000001 0\n1000002 7\n1000003 5\n1000004 0\n1000005 7\n1000006 10\n1000007 10\n1000008 9\n1000009 6.5\n",
+        "expected": "1000006 1000007 1000008 1000002 1000005 1000009 1000003 1000000 1000001 1000004\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t06",
+        "input": "1\n1000000 8\n",
+        "expected": "1000000\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t07",
+        "input": "2\n1000000 0\n1000001 3\n",
+        "expected": "1000001 1000000\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t08",
+        "input": "3\n1000000 3\n1000001 6.5\n1000002 8\n",
+        "expected": "1000002 1000001 1000000\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t09",
+        "input": "5\n1000000 3\n1000001 0\n1000002 3\n1000003 10\n1000004 8\n",
+        "expected": "1000003 1000004 1000000 1000002 1000001\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t10",
+        "input": "10\n1000000 5\n1000001 5\n1000002 6.5\n1000003 7\n1000004 0\n1000005 5\n1000006 10\n1000007 7\n1000008 5\n1000009 7\n",
+        "expected": "1000006 1000003 1000007 1000009 1000002 1000000 1000001 1000005 1000008 1000004\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t11",
+        "input": "1\n1000000 9\n",
+        "expected": "1000000\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t12",
+        "input": "2\n1000000 9\n1000001 6.5\n",
+        "expected": "1000000 1000001\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t13",
+        "input": "3\n1000000 0\n1000001 10\n1000002 10\n",
+        "expected": "1000001 1000002 1000000\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t14",
+        "input": "5\n1000000 3\n1000001 7\n1000002 9\n1000003 3\n1000004 9\n",
+        "expected": "1000002 1000004 1000001 1000000 1000003\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t15",
+        "input": "10\n1000000 9\n1000001 8\n1000002 0\n1000003 6.5\n1000004 0\n1000005 9\n1000006 6.5\n1000007 0\n1000008 6.5\n1000009 7\n",
+        "expected": "1000000 1000005 1000001 1000009 1000003 1000006 1000008 1000002 1000004 1000007\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      }
+    ]
+  },
+  "rubric": {
+    "id": "correctness-only",
+    "version": "1.0.0",
+    "maxScore": 10.0,
+    "weights": {
+      "correctness": 1.0
+    },
+    "missingPolicy": "EXCLUDE",
+    "roundingScale": 2
+  },
+  "oracle": "APPROVED_OUTPUT",
+  "comparison": "TRAILING",
+  "absoluteEpsilon": 0.0,
+  "relativeEpsilon": 0.0
+}

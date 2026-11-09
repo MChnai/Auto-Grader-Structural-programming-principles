@@ -1,0 +1,2 @@
+5f329d7 (HEAD -> feature/AX-secure-core) [AX-P01-P10] Implement secure CLI core and evidence-backed contracts
+e7966ac (tag: baseline/supplied-20261108, research/protocol-v1, main, develop) [AX-P00] Import supplied source snapshot

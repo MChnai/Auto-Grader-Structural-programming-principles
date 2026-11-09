@@ -1,0 +1,169 @@
+schemaVersion: 1
+id: T03_BASE
+version: 1.0.0
+language: C++
+standard: c++17
+constraints:
+  minN: 0
+  maxN: 100000
+  minValue: -1000000000
+  maxValue: 1000000000
+limits:
+  timeMs: 5000
+  buildTimeMs: 30000
+  memoryMb: 256
+  pids: 32
+  outputBytes: 1000000
+  cpus: 1.0
+suite:
+  version: 1.0.0
+  approvalHash: 2851cb280526c5a56e9d1c5a8a743e2ceab95d1de49397c7dce44ef71c249031
+  approvedBy: AUTO_GENERATED_DEMO_VERIFIED_LOCAL_NOT_TEACHER_APPROVAL
+  tests:
+  - id: t01
+    input: '1 2
+
+      '
+    expected: '1
+
+      '
+    origin: FIXED
+    visibility: PUBLIC
+  - id: t02
+    input: '2 2
+
+      '
+    expected: '10
+
+      '
+    origin: FIXED
+    visibility: PUBLIC
+  - id: t03
+    input: '10 2
+
+      '
+    expected: '1010
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t04
+    input: '12609 8
+
+      '
+    expected: '30501
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t05
+    input: '255 16
+
+      '
+    expected: 'FF
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t06
+    input: '16 16
+
+      '
+    expected: '10
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t07
+    input: '7 7
+
+      '
+    expected: '10
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t08
+    input: '100 10
+
+      '
+    expected: '100
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t09
+    input: '1000 3
+
+      '
+    expected: '1101001
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t10
+    input: '999999 16
+
+      '
+    expected: 'F423F
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t11
+    input: '1000000 2
+
+      '
+    expected: '11110100001001000000
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t12
+    input: '17 4
+
+      '
+    expected: '101
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t13
+    input: '81 9
+
+      '
+    expected: '100
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t14
+    input: '31 16
+
+      '
+    expected: '1F
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t15
+    input: '999 7
+
+      '
+    expected: '2625
+
+      '
+    origin: FIXED
+    visibility: SECRET
+rubric:
+  id: correctness-only
+  version: 1.0.0
+  maxScore: 10.0
+  weights:
+    correctness: 1.0
+  missingPolicy: EXCLUDE
+  roundingScale: 2
+oracle: APPROVED_OUTPUT
+comparison: TRAILING
+absoluteEpsilon: 0.0
+relativeEpsilon: 0.0

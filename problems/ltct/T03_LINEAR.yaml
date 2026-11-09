@@ -1,0 +1,169 @@
+schemaVersion: 1
+id: T03_LINEAR
+version: 1.0.0
+language: C++
+standard: c++17
+constraints:
+  minN: 0
+  maxN: 100000
+  minValue: -1000000000
+  maxValue: 1000000000
+limits:
+  timeMs: 5000
+  buildTimeMs: 30000
+  memoryMb: 256
+  pids: 32
+  outputBytes: 1000000
+  cpus: 1.0
+suite:
+  version: 1.0.0
+  approvalHash: 088fd0e946a4c321188d6d9a0e3163987a4378eda76c2f2e07c62d522c9743e8
+  approvedBy: AUTO_GENERATED_DEMO_VERIFIED_LOCAL_NOT_TEACHER_APPROVAL
+  tests:
+  - id: t01
+    input: '0 0
+
+      '
+    expected: 'INFINITE
+
+      '
+    origin: FIXED
+    visibility: PUBLIC
+  - id: t02
+    input: '0 1
+
+      '
+    expected: 'NONE
+
+      '
+    origin: FIXED
+    visibility: PUBLIC
+  - id: t03
+    input: '0 -1
+
+      '
+    expected: 'NONE
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t04
+    input: '1 0
+
+      '
+    expected: 'ONE 0.000000000
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t05
+    input: '1 1
+
+      '
+    expected: 'ONE -1.000000000
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t06
+    input: '2 4
+
+      '
+    expected: 'ONE -2.000000000
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t07
+    input: '-2 4
+
+      '
+    expected: 'ONE 2.000000000
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t08
+    input: '4 -2
+
+      '
+    expected: 'ONE 0.500000000
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t09
+    input: '3 1
+
+      '
+    expected: 'ONE -0.333333333
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t10
+    input: '100 1
+
+      '
+    expected: 'ONE -0.010000000
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t11
+    input: '-1 -1
+
+      '
+    expected: 'ONE -1.000000000
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t12
+    input: '5 20
+
+      '
+    expected: 'ONE -4.000000000
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t13
+    input: '10 -30
+
+      '
+    expected: 'ONE 3.000000000
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t14
+    input: '7 0
+
+      '
+    expected: 'ONE 0.000000000
+
+      '
+    origin: FIXED
+    visibility: SECRET
+  - id: t15
+    input: '6 9
+
+      '
+    expected: 'ONE -1.500000000
+
+      '
+    origin: FIXED
+    visibility: SECRET
+rubric:
+  id: correctness-only
+  version: 1.0.0
+  maxScore: 10.0
+  weights:
+    correctness: 1.0
+  missingPolicy: EXCLUDE
+  roundingScale: 2
+oracle: APPROVED_OUTPUT
+comparison: TRAILING
+absoluteEpsilon: 0.0
+relativeEpsilon: 0.0

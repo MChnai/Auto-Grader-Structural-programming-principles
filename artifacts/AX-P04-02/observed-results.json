@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "taskId": "AX-P04-02",
+  "phaseId": "P04",
+  "commit": "5f329d715680a0820e3fd9c038d71f337df697e3",
+  "sourceSha256": "81107ba5820f3a6393ee6c360df8298653b526a805f8cad838235570f8f8cd0c",
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "architecture": "x86_64",
+    "javaBuild": "OpenJDK 21 GA build 35 (full JDK downloaded for build)",
+    "systemJava": "Debian OpenJDK 21.0.13 runtime without ct.sym",
+    "maven": "3.9.9",
+    "dockerCli": "COMMAND_NOT_FOUND",
+    "dockerDaemon": "UNAVAILABLE",
+    "compilerImage": null,
+    "clangInSandbox": "NOT_RUN",
+    "cgroupRootWritable": false,
+    "timezoneForReport": "Asia/Saigon"
+  },
+  "commands": [
+    {
+      "index": "artifacts/verification/cli/commands.json",
+      "kind": "shared CLI observations; no claim all belong to this task"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "AX-P04-02-gate",
+      "expected": "Các đặc trưng khớp gold labels theo tolerance đã công bố.",
+      "observed": "Source trích function/loop/branch/pointer/nesting/complexity; chưa đối chiếu golden labels bằng Clang.",
+      "status": "BLOCKED",
+      "evidenceUris": [
+        "tools/clang-analyzer/main.cpp",
+        "docker/Dockerfile"
+      ]
+    }
+  ],
+  "metrics": [],
+  "failures": [],
+  "limitations": [
+    "Không có independent acceptance hoặc RQ outcome từ unit tests",
+    "Docker C++ runtime chưa chạy"
+  ],
+  "reviewer": "automated self-review",
+  "decision": "BLOCKED"
+}

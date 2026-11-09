@@ -1,0 +1,48 @@
+{
+  "projectVersion": "2.0.0",
+  "mode": "grade",
+  "selectedSubmissions": 3,
+  "results": [
+    {
+      "problem": "T01_TIME",
+      "caseId": "VALIDATE-json",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_TIME",
+      "caseId": "TIME_PARTIAL_02",
+      "variant": "PARTIAL",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "expectedScore": 2.0,
+      "exit": 3,
+      "reason": "SANDBOX_ERROR: IOException"
+    },
+    {
+      "problem": "T01_TIME",
+      "caseId": "TIME_PARTIAL_04",
+      "variant": "PARTIAL",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "expectedScore": 4.0,
+      "exit": 3,
+      "reason": "SANDBOX_ERROR: IOException"
+    },
+    {
+      "problem": "T01_TIME",
+      "caseId": "TIME_PARTIAL_08",
+      "variant": "PARTIAL",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "expectedScore": 8.0,
+      "exit": 3,
+      "reason": "SANDBOX_ERROR: IOException"
+    }
+  ],
+  "passed": 1,
+  "failed": 0,
+  "blocked": 3
+}

@@ -1,0 +1,13 @@
+{
+  "$schema" : "https://json.schemastore.org/sarif-2.1.0.json",
+  "runs" : [ {
+    "results" : [ ],
+    "tool" : {
+      "driver" : {
+        "name" : "AutoGrader-X",
+        "version" : "0.3.0"
+      }
+    }
+  } ],
+  "version" : "2.1.0"
+}

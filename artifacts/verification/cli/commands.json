@@ -1,0 +1,475 @@
+[
+  {
+    "id": "help",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "--help"
+    ],
+    "expectedExit": 0,
+    "observedExit": 0,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/help.stdout",
+    "stderr": "artifacts/verification/cli/help.stderr"
+  },
+  {
+    "id": "version",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "--version"
+    ],
+    "expectedExit": 0,
+    "observedExit": 0,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/version.stdout",
+    "stderr": "artifacts/verification/cli/version.stderr"
+  },
+  {
+    "id": "doctor",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "doctor"
+    ],
+    "expectedExit": 3,
+    "observedExit": 3,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/doctor.stdout",
+    "stderr": "artifacts/verification/cli/doctor.stderr"
+  },
+  {
+    "id": "capabilities",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "config"
+    ],
+    "expectedExit": 0,
+    "observedExit": 0,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/capabilities.stdout",
+    "stderr": "artifacts/verification/cli/capabilities.stderr"
+  },
+  {
+    "id": "problem-json",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "problem",
+      "validate",
+      "problems/COUNT_DISTINCT.json"
+    ],
+    "expectedExit": 0,
+    "observedExit": 0,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/problem-json.stdout",
+    "stderr": "artifacts/verification/cli/problem-json.stderr"
+  },
+  {
+    "id": "problem-yaml",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "problem",
+      "validate",
+      "problems/COUNT_DISTINCT.yaml"
+    ],
+    "expectedExit": 0,
+    "observedExit": 0,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/problem-yaml.stdout",
+    "stderr": "artifacts/verification/cli/problem-yaml.stderr"
+  },
+  {
+    "id": "problem-invalid",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "problem",
+      "validate",
+      "artifacts/verification/invalid-problem.json"
+    ],
+    "expectedExit": 2,
+    "observedExit": 2,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/problem-invalid.stdout",
+    "stderr": "artifacts/verification/cli/problem-invalid.stderr"
+  },
+  {
+    "id": "missing-args",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "grade",
+      "run"
+    ],
+    "expectedExit": 2,
+    "observedExit": 2,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/missing-args.stdout",
+    "stderr": "artifacts/verification/cli/missing-args.stderr"
+  },
+  {
+    "id": "grade-blocked",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "grade",
+      "run",
+      "--submission",
+      "samples/ac.zip",
+      "--problem",
+      "problems/COUNT_DISTINCT.json",
+      "--output",
+      "workspace/runs/observed-daemon-off"
+    ],
+    "expectedExit": 3,
+    "observedExit": 3,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/grade-blocked.stdout",
+    "stderr": "artifacts/verification/cli/grade-blocked.stderr"
+  },
+  {
+    "id": "evidence-verify",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "evidence",
+      "verify",
+      "--run",
+      "workspace/runs/observed-daemon-off"
+    ],
+    "expectedExit": 0,
+    "observedExit": 0,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/evidence-verify.stdout",
+    "stderr": "artifacts/verification/cli/evidence-verify.stderr"
+  },
+  {
+    "id": "grade-explain",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "grade",
+      "explain",
+      "--run",
+      "workspace/runs/observed-daemon-off"
+    ],
+    "expectedExit": 0,
+    "observedExit": 0,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/grade-explain.stdout",
+    "stderr": "artifacts/verification/cli/grade-explain.stderr"
+  },
+  {
+    "id": "feedback-rules",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "feedback",
+      "generate",
+      "--run",
+      "workspace/runs/observed-daemon-off",
+      "--provider",
+      "rules"
+    ],
+    "expectedExit": 0,
+    "observedExit": 0,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/feedback-rules.stdout",
+    "stderr": "artifacts/verification/cli/feedback-rules.stderr"
+  },
+  {
+    "id": "export-markdown",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "report",
+      "export",
+      "--run",
+      "workspace/runs/observed-daemon-off",
+      "--format",
+      "markdown"
+    ],
+    "expectedExit": 0,
+    "observedExit": 0,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/export-markdown.stdout",
+    "stderr": "artifacts/verification/cli/export-markdown.stderr"
+  },
+  {
+    "id": "export-csv",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "report",
+      "export",
+      "--run",
+      "workspace/runs/observed-daemon-off",
+      "--format",
+      "csv"
+    ],
+    "expectedExit": 0,
+    "observedExit": 0,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/export-csv.stdout",
+    "stderr": "artifacts/verification/cli/export-csv.stderr"
+  },
+  {
+    "id": "export-sarif",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "report",
+      "export",
+      "--run",
+      "workspace/runs/observed-daemon-off",
+      "--format",
+      "sarif"
+    ],
+    "expectedExit": 0,
+    "observedExit": 0,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/export-sarif.stdout",
+    "stderr": "artifacts/verification/cli/export-sarif.stderr"
+  },
+  {
+    "id": "generate-1000",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "test",
+      "generate",
+      "--problem",
+      "problems/COUNT_DISTINCT.json",
+      "--seed",
+      "20261108",
+      "--count",
+      "1000",
+      "--output",
+      "workspace/generated.json"
+    ],
+    "expectedExit": 0,
+    "observedExit": 0,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/generate-1000.stdout",
+    "stderr": "artifacts/verification/cli/generate-1000.stderr"
+  },
+  {
+    "id": "similarity-alias",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "check-plagiarism",
+      "samples/ac.zip",
+      "samples/wa.zip"
+    ],
+    "expectedExit": 0,
+    "observedExit": 0,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/similarity-alias.stdout",
+    "stderr": "artifacts/verification/cli/similarity-alias.stderr"
+  },
+  {
+    "id": "unsupported-mutation",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "mutation",
+      "generate"
+    ],
+    "expectedExit": 4,
+    "observedExit": 4,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/unsupported-mutation.stdout",
+    "stderr": "artifacts/verification/cli/unsupported-mutation.stderr"
+  },
+  {
+    "id": "unsupported-provider",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "feedback",
+      "generate",
+      "--run",
+      "workspace/runs/observed-daemon-off",
+      "--provider",
+      "ai"
+    ],
+    "expectedExit": 4,
+    "observedExit": 4,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/unsupported-provider.stdout",
+    "stderr": "artifacts/verification/cli/unsupported-provider.stderr"
+  },
+  {
+    "id": "analyze-blocked",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "analyze",
+      "--submission",
+      "samples/ac.zip",
+      "--problem",
+      "problems/COUNT_DISTINCT.json"
+    ],
+    "expectedExit": 3,
+    "observedExit": 3,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/analyze-blocked.stdout",
+    "stderr": "artifacts/verification/cli/analyze-blocked.stderr"
+  },
+  {
+    "id": "reliability-blocked",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "reliability",
+      "run",
+      "--submission",
+      "samples/ac.zip",
+      "--problem",
+      "problems/COUNT_DISTINCT.json",
+      "--repeats",
+      "3",
+      "--output",
+      "workspace/reliability-observed"
+    ],
+    "expectedExit": 3,
+    "observedExit": 3,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/reliability-blocked.stdout",
+    "stderr": "artifacts/verification/cli/reliability-blocked.stderr"
+  },
+  {
+    "id": "batch-blocked",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "grade",
+      "batch",
+      "samples/ac.zip",
+      "samples/wa.zip",
+      "--problem",
+      "problems/COUNT_DISTINCT.json",
+      "--output",
+      "workspace/batch-observed",
+      "--workers",
+      "2"
+    ],
+    "expectedExit": 3,
+    "observedExit": 3,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/batch-blocked.stdout",
+    "stderr": "artifacts/verification/cli/batch-blocked.stderr"
+  },
+  {
+    "id": "batch-resume-blocked",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "grade",
+      "batch",
+      "samples/ac.zip",
+      "samples/wa.zip",
+      "--problem",
+      "problems/COUNT_DISTINCT.json",
+      "--output",
+      "workspace/batch-observed",
+      "--workers",
+      "2",
+      "--resume"
+    ],
+    "expectedExit": 3,
+    "observedExit": 3,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/batch-resume-blocked.stdout",
+    "stderr": "artifacts/verification/cli/batch-resume-blocked.stderr"
+  },
+  {
+    "id": "legacy-grade-blocked",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "grade",
+      "samples/ac.zip",
+      "-t",
+      "workspace/legacy-tests",
+      "--use-docker=false",
+      "--output",
+      "workspace/runs/legacy-daemon-off"
+    ],
+    "expectedExit": 3,
+    "observedExit": 3,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/legacy-grade-blocked.stdout",
+    "stderr": "artifacts/verification/cli/legacy-grade-blocked.stderr"
+  },
+  {
+    "id": "batch-refactored",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "grade",
+      "batch",
+      "samples/ac.zip",
+      "samples/wa.zip",
+      "--problem",
+      "problems/COUNT_DISTINCT.json",
+      "--output",
+      "workspace/batch-refactored",
+      "--workers",
+      "2"
+    ],
+    "expectedExit": 3,
+    "observedExit": 3,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/batch-refactored.stdout",
+    "stderr": "artifacts/verification/cli/batch-refactored.stderr"
+  },
+  {
+    "id": "export-jsonl",
+    "command": [
+      "java",
+      "-jar",
+      "target/autograder-x-cli.jar",
+      "report",
+      "export",
+      "--run",
+      "workspace/runs/observed-daemon-off",
+      "--format",
+      "jsonl"
+    ],
+    "expectedExit": 0,
+    "observedExit": 0,
+    "status": "PASS",
+    "stdout": "artifacts/verification/cli/export-jsonl.stdout",
+    "stderr": "artifacts/verification/cli/export-jsonl.stderr"
+  }
+]

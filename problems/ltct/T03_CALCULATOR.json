@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "T03_CALCULATOR",
+  "version": "1.0.0",
+  "language": "C++",
+  "standard": "c++17",
+  "constraints": {
+    "minN": 0,
+    "maxN": 100000,
+    "minValue": -1000000000,
+    "maxValue": 1000000000
+  },
+  "limits": {
+    "timeMs": 5000,
+    "buildTimeMs": 30000,
+    "memoryMb": 256,
+    "pids": 32,
+    "outputBytes": 1000000,
+    "cpus": 1.0
+  },
+  "suite": {
+    "version": "1.0.0",
+    "approvalHash": "e336f94b56c2dcc65d794db182af50789da92969c6c92084a22655b4a8224b8c",
+    "approvedBy": "AUTO_GENERATED_DEMO_VERIFIED_LOCAL_NOT_TEACHER_APPROVAL",
+    "tests": [
+      {
+        "id": "t01",
+        "input": "2 3 +\n",
+        "expected": "5.0\n",
+        "origin": "FIXED",
+        "visibility": "PUBLIC"
+      },
+      {
+        "id": "t02",
+        "input": "2 3 -\n",
+        "expected": "-1.0\n",
+        "origin": "FIXED",
+        "visibility": "PUBLIC"
+      },
+      {
+        "id": "t03",
+        "input": "2 3 *\n",
+        "expected": "6.0\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t04",
+        "input": "2 3 /\n",
+        "expected": "0.6666666666666666\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t05",
+        "input": "-5 2 /\n",
+        "expected": "-2.5\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t06",
+        "input": "1 -2 -\n",
+        "expected": "3.0\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t07",
+        "input": "-3 -4 *\n",
+        "expected": "12.0\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t08",
+        "input": "100 10 /\n",
+        "expected": "10.0\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t09",
+        "input": "0.5 2 +\n",
+        "expected": "2.5\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t10",
+        "input": "4 5 ?\n",
+        "expected": "0\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t11",
+        "input": "6 7 +\n",
+        "expected": "13.0\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t12",
+        "input": "10 4 /\n",
+        "expected": "2.5\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t13",
+        "input": "-8 3 +\n",
+        "expected": "-5.0\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t14",
+        "input": "9 2 *\n",
+        "expected": "18.0\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      },
+      {
+        "id": "t15",
+        "input": "2 9 -\n",
+        "expected": "-7.0\n",
+        "origin": "FIXED",
+        "visibility": "SECRET"
+      }
+    ]
+  },
+  "rubric": {
+    "id": "correctness-only",
+    "version": "1.0.0",
+    "maxScore": 10.0,
+    "weights": {
+      "correctness": 1.0
+    },
+    "missingPolicy": "EXCLUDE",
+    "roundingScale": 2
+  },
+  "oracle": "APPROVED_OUTPUT",
+  "comparison": "FLOAT",
+  "absoluteEpsilon": 1e-06,
+  "relativeEpsilon": 1e-08
+}

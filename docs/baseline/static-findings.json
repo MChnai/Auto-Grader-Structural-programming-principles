@@ -1,0 +1,56 @@
+[
+  {
+    "id": "SG-01",
+    "file": "legacy/src/main/java/vn/edu/dlu/autograder/service/SubmissionGrader.java",
+    "line": 230,
+    "description": "Native bypass in legacy grading",
+    "status": "STATIC_CONFIRMED",
+    "runtimeImpact": "NOT_MEASURED_IN_LEGACY",
+    "remediation": "Excluded from active Maven build"
+  },
+  {
+    "id": "SG-02",
+    "file": "legacy/src/main/java/vn/edu/dlu/autograder/executor/CompilerEngine.java",
+    "line": 66,
+    "description": "Host compilation in legacy",
+    "status": "STATIC_CONFIRMED",
+    "runtimeImpact": "NOT_MEASURED_IN_LEGACY",
+    "remediation": "Excluded from active Maven build"
+  },
+  {
+    "id": "SG-03",
+    "file": "legacy/src/main/java/vn/edu/dlu/autograder/service/SubmissionGrader.java",
+    "line": 128,
+    "description": "Uncalibrated subtraction",
+    "status": "STATIC_CONFIRMED",
+    "runtimeImpact": "NOT_MEASURED_IN_LEGACY",
+    "remediation": "Excluded from active Maven build"
+  },
+  {
+    "id": "SG-04",
+    "file": "legacy/src/main/java/vn/edu/dlu/autograder/service/SubmissionGrader.java",
+    "line": 141,
+    "description": "Hard-coded scoring weights",
+    "status": "STATIC_CONFIRMED",
+    "runtimeImpact": "NOT_MEASURED_IN_LEGACY",
+    "remediation": "Excluded from active Maven build"
+  },
+  {
+    "id": "SG-05",
+    "file": "legacy/src/main/java/vn/edu/dlu/autograder/executor/NativeProcessExecutor.java",
+    "line": 29,
+    "description": "Wait before draining output",
+    "status": "STATIC_CONFIRMED",
+    "runtimeImpact": "NOT_MEASURED_IN_LEGACY",
+    "remediation": "Excluded from active Maven build"
+  },
+  {
+    "id": "SG-06",
+    "file": "legacy/src/main/java/vn/edu/dlu/autograder/service/PlagiarismCheckerService.java",
+    "line": 78,
+    "description": "Raw source debug output",
+    "status": "STATIC_CONFIRMED",
+    "runtimeImpact": "NOT_MEASURED_IN_LEGACY",
+    "remediation": "Excluded from active Maven build"
+  }
+]

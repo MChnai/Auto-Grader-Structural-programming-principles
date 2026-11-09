@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "taskId": "AX-P00-01",
+  "commit": "5f329d715680a0820e3fd9c038d71f337df697e3",
+  "files": {
+    "commands.log": "ac0f4601d42681261a546f1391b646b4031c342896f2361b16874ec4827fc3a3",
+    "baseline-source.sha256": "180e2d75895e8b9a256b2791d88f312cabfb0f958a0705c7c3db53cf6bceb6d0",
+    "clean-repo.patch": "1aa165a86aef4fe1904a87834811b76edc68ae1f7e4bdbf5f38e9cbf0fe1b8f7",
+    "implementation.md": "d581f6313f23a49a25f4741a769e9be1ffde5c59dcfd502e4a0f880baf76c29c",
+    "observed-results.json": "8aacef314589137a834177fe53e972abe54ab18d0ed96cd706301f6f1a594130",
+    "request.md": "07fc3588091968c7f302621d4bb1a9bdc9b419729737b9d1468dec62743e57b8",
+    "conclusion.md": "422883e2d5c1e683664d341d17f350bc956ae6cfd6a316314040d0df5c2d70e2",
+    "repo-tree.txt": "3b087991a0a957dc3f1abe6314e5582b62cf0064a83e9c3d8a289ce7ad253e0b",
+    "git-log.txt": "fbfa4949c75fd205ddf4ae474e195768ec1b47e195d0002980a52361378c9b8f"
+  },
+  "evidenceIndex": [
+    "docs/baseline/baseline-audit.md",
+    "docs/baseline/static-findings.json"
+  ],
+  "researchDataObserved": false
+}

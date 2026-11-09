@@ -1,0 +1,42 @@
+{
+  "assessmentStatus" : "COMPILE_ERROR",
+  "build" : {
+    "artifact" : null,
+    "executionStatus" : "BUILD_FAILED",
+    "id" : "build-0b87b645-b06f-4e5a-a0b4-1fe4744214dc",
+    "imageDigest" : "sha256:53eac8006892261bf6b41847a171c0abdd7bc1ef18d76bf327fbbe1f6a7e87ec",
+    "profile" : "release",
+    "reason" : "DOCKER_STATE_OBSERVED",
+    "sourceHash" : "13530fb0799de569af8d59dc81986b05cd67f83e2b698550dbaf16c4b002df82",
+    "stderr" : "/src/main.cpp: In function 'int main()':\n/src/main.cpp:2:33: error: expected ';' before 'return'\n    2 | int main(){std::cout << \"broken\" return 0;}\n      |                                 ^~~~~~~\n      |                                 ;\n",
+    "wallMs" : 1511
+  },
+  "createdAt" : "2026-11-09T06:24:37.591200800Z",
+  "executionStatus" : "BUILD_FAILED",
+  "feedback" : [ ],
+  "imageDigest" : "sha256:53eac8006892261bf6b41847a171c0abdd7bc1ef18d76bf327fbbe1f6a7e87ec",
+  "limitations" : [ "Wall clock includes Docker attach/start overhead; no arbitrary subtraction", "CPU and peak RSS are unavailable and remain null", "Only release profile is enabled; no memory-safety score is inferred", "Hash integrity does not provide authenticity against a writer replacing the entire manifest" ],
+  "mode" : "GRADE",
+  "problemHash" : "7dbafb9af9257bc5cfc2ea49a74aabb9c48e2197b09ba4b4e61ddee951a6c985",
+  "problemId" : "T05_FIND",
+  "problemVersion" : "1.0.0",
+  "runId" : "run-36bf2623-e9e4-45f1-985d-1b3a5ce1091f",
+  "schemaVersion" : 1,
+  "score" : {
+    "components" : [ {
+      "name" : "correctness",
+      "observedRatio" : 0.0,
+      "points" : 0.0,
+      "status" : "OBSERVED",
+      "weight" : 1.0
+    } ],
+    "decision" : "GRADED",
+    "maxScore" : 10.0,
+    "rubricId" : "correctness-only",
+    "rubricVersion" : "1.0.0",
+    "total" : 0.0
+  },
+  "submissionHash" : "c3c9c52cb42827b57aa55d202f2b614d671acc5834365391d04ecbee5f79ed98",
+  "suiteHash" : "d77e3dfbbfbf8bd30a152273e2372997659f0a54e888a286ca2186d11381fdbe",
+  "tests" : [ ]
+}

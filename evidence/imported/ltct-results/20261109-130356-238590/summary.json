@@ -1,0 +1,26 @@
+{
+  "mode": "grade",
+  "results": [
+    {
+      "problem": "T01_TIME",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_TIME",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "actual": "NOT_GRADED",
+      "score": null,
+      "exit": 3,
+      "reason": "Infrastructure/pipeline did not grade submission",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-130356-238590\\runs\\T01_TIME-AC"
+    }
+  ],
+  "passed": 1,
+  "failed": 0,
+  "blocked": 1
+}

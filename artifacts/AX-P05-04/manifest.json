@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "taskId": "AX-P05-04",
+  "commit": "5f329d715680a0820e3fd9c038d71f337df697e3",
+  "files": {
+    "commands.log": "42830b3b3b439c5ac06416f4c1860c965c0cdc61f5ea686a7165d6afabb1a323",
+    "implementation.md": "76f9ef98cbc46543767bfaca85858b515f63c13d48611a34535b9c2e10076580",
+    "observed-results.json": "29b8c855ce24c5532287120921078627e17820e2bc4f47d238f4bcf82442809e",
+    "request.md": "d37f3899f460dce25408a32604268d2e1d970521c2eb842ae022d25329d8f1ea",
+    "conclusion.md": "69d4e620e35f4c8e2ec210c174534711f8add0e0a7cdc377aae7c500a87ed39a"
+  },
+  "evidenceIndex": [
+    "artifacts/verification/cli/commands.json",
+    "src/main/java/vn/edu/dlu/autograderx/adapters/testing/CountDistinctGenerator.java",
+    "src/main/java/vn/edu/dlu/autograderx/application/ArrayShrinker.java"
+  ],
+  "researchDataObserved": false
+}

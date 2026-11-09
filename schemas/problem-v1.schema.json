@@ -1,0 +1,267 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9_]{0,63}$"
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language": {
+      "type": "string",
+      "enum": [
+        "C",
+        "C++"
+      ]
+    },
+    "standard": {
+      "type": "string",
+      "enum": [
+        "c11",
+        "c17",
+        "c++17",
+        "c++20"
+      ]
+    },
+    "constraints": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "minN": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "maxN": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100000
+        },
+        "minValue": {
+          "type": "integer",
+          "minimum": -1000000000
+        },
+        "maxValue": {
+          "type": "integer",
+          "maximum": 1000000000
+        }
+      },
+      "required": [
+        "minN",
+        "maxN",
+        "minValue",
+        "maxValue"
+      ]
+    },
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "timeMs": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 60000
+        },
+        "buildTimeMs": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 120000
+        },
+        "memoryMb": {
+          "type": "integer",
+          "minimum": 32,
+          "maximum": 4096
+        },
+        "pids": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 256
+        },
+        "outputBytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 16000000
+        },
+        "cpus": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 8
+        }
+      },
+      "required": [
+        "timeMs",
+        "buildTimeMs",
+        "memoryMb",
+        "pids",
+        "outputBytes",
+        "cpus"
+      ]
+    },
+    "suite": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "approvalHash": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "approvedBy": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tests": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 10000,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9_-]{1,64}$"
+              },
+              "input": {
+                "type": "string",
+                "maxLength": 2000000
+              },
+              "expected": {
+                "type": "string",
+                "maxLength": 2000000
+              },
+              "origin": {
+                "type": "string",
+                "enum": [
+                  "FIXED",
+                  "GENERATED"
+                ]
+              },
+              "visibility": {
+                "type": "string",
+                "enum": [
+                  "PUBLIC",
+                  "SECRET"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "input",
+              "expected",
+              "origin",
+              "visibility"
+            ]
+          }
+        }
+      },
+      "required": [
+        "version",
+        "approvalHash",
+        "approvedBy",
+        "tests"
+      ]
+    },
+    "rubric": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "maxScore": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "weights": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "missingPolicy": {
+          "type": "string",
+          "enum": [
+            "EXCLUDE",
+            "BLOCK"
+          ]
+        },
+        "roundingScale": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        }
+      },
+      "required": [
+        "id",
+        "version",
+        "maxScore",
+        "weights",
+        "missingPolicy",
+        "roundingScale"
+      ]
+    },
+    "oracle": {
+      "type": "string",
+      "enum": [
+        "COUNT_DISTINCT_DUAL",
+        "APPROVED_OUTPUT"
+      ]
+    },
+    "comparison": {
+      "type": "string",
+      "enum": [
+        "EXACT",
+        "TRAILING",
+        "FLOAT"
+      ]
+    },
+    "absoluteEpsilon": {
+      "type": "number",
+      "minimum": 0
+    },
+    "relativeEpsilon": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "id",
+    "version",
+    "language",
+    "standard",
+    "constraints",
+    "limits",
+    "suite",
+    "rubric",
+    "oracle",
+    "comparison",
+    "absoluteEpsilon",
+    "relativeEpsilon"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:autograder-x:problem:1",
+  "description": "Structural schema. Java additionally validates cross-field bounds, rubric sum, oracle agreement and approval hash."
+}

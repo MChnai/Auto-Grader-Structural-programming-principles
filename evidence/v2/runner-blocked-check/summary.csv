@@ -1,0 +1,5 @@
+﻿problem,caseId,variant,status,expected,actual,expectedScore,score,acceptedTests,totalTests,exit,reason,run
+T01_TIME,VALIDATE-json,VALIDATE,PASS,,,,,,,0,,
+T01_TIME,TIME_PARTIAL_02,PARTIAL,BLOCKED,WRONG_ANSWER,,2.0,,,,3,SANDBOX_ERROR: IOException,
+T01_TIME,TIME_PARTIAL_04,PARTIAL,BLOCKED,WRONG_ANSWER,,4.0,,,,3,SANDBOX_ERROR: IOException,
+T01_TIME,TIME_PARTIAL_08,PARTIAL,BLOCKED,WRONG_ANSWER,,8.0,,,,3,SANDBOX_ERROR: IOException,

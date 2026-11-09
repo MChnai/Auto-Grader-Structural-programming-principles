@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "document": "report/AutoGrader-X_BaoCao_CapNhat.docx",
+  "pages": 26,
+  "rendered": true,
+  "reviewedPages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "visualDecision": "PASS",
+  "checks": [
+    "All pages inspected; reviewed unchanged pages confirmed byte-identical after final reference cleanup",
+    "No title borders or theme blue rules",
+    "No clipped text, broken rows or missing glyphs",
+    "Repeating table headers and page numbers present"
+  ],
+  "docxSha256": "8f20813bb166e27f3822aaf4c554cb65c5eae4a16ba3da136306448e9be56f4a"
+}

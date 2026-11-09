@@ -1,0 +1,99 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< vn.edu.dlu:autograder-x >-----------------------
+[INFO] Building AutoGrader X CLI 0.3.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ autograder-x ---
+[INFO] Deleting /workspace/scratch/7e099f3e1a3f/source/target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ autograder-x ---
+[INFO] skip non existing resourceDirectory /workspace/scratch/7e099f3e1a3f/source/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ autograder-x ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 46 source files with javac [debug release 21] to target/classes
+[INFO] /workspace/scratch/7e099f3e1a3f/source/src/main/java/vn/edu/dlu/autograderx/adapters/data/Json.java: /workspace/scratch/7e099f3e1a3f/source/src/main/java/vn/edu/dlu/autograderx/adapters/data/Json.java uses or overrides a deprecated API.
+[INFO] /workspace/scratch/7e099f3e1a3f/source/src/main/java/vn/edu/dlu/autograderx/adapters/data/Json.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ autograder-x ---
+[INFO] skip non existing resourceDirectory /workspace/scratch/7e099f3e1a3f/source/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ autograder-x ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 14 source files with javac [debug release 21] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ autograder-x ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running vn.edu.dlu.autograderx.DatasetRegistryTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.295 s -- in vn.edu.dlu.autograderx.DatasetRegistryTest
+[INFO] Running vn.edu.dlu.autograderx.ContractTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.064 s -- in vn.edu.dlu.autograderx.ContractTest
+[INFO] Running vn.edu.dlu.autograderx.ProblemAndGeneratorTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.507 s -- in vn.edu.dlu.autograderx.ProblemAndGeneratorTest
+[INFO] Running vn.edu.dlu.autograderx.CliTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.513 s -- in vn.edu.dlu.autograderx.CliTest
+[INFO] Running vn.edu.dlu.autograderx.OrchestrationTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.027 s -- in vn.edu.dlu.autograderx.OrchestrationTest
+[INFO] Running vn.edu.dlu.autograderx.AiAdapterTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in vn.edu.dlu.autograderx.AiAdapterTest
+[INFO] Running vn.edu.dlu.autograderx.ArchiveSecurityTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.025 s -- in vn.edu.dlu.autograderx.ArchiveSecurityTest
+[INFO] Running vn.edu.dlu.autograderx.EvidenceTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.064 s -- in vn.edu.dlu.autograderx.EvidenceTest
+[INFO] Running vn.edu.dlu.autograderx.ProcessIoTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.087 s -- in vn.edu.dlu.autograderx.ProcessIoTest
+[INFO] Running vn.edu.dlu.autograderx.SelectionSimilarityTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in vn.edu.dlu.autograderx.SelectionSimilarityTest
+[INFO] Running vn.edu.dlu.autograderx.ArchiveExtendedTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 s -- in vn.edu.dlu.autograderx.ArchiveExtendedTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 75, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ autograder-x ---
+[INFO] Building jar: /workspace/scratch/7e099f3e1a3f/source/target/autograder-x-cli.jar
+[INFO] 
+[INFO] --- shade:3.5.1:shade (default) @ autograder-x ---
+[INFO] Including info.picocli:picocli:jar:4.7.5 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.core:jackson-databind:jar:2.18.2 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.core:jackson-annotations:jar:2.18.2 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.core:jackson-core:jar:2.18.2 in the shaded jar.
+[INFO] Including org.yaml:snakeyaml:jar:2.3 in the shaded jar.
+[INFO] Including org.apache.commons:commons-compress:jar:1.27.1 in the shaded jar.
+[INFO] Including commons-codec:commons-codec:jar:1.17.1 in the shaded jar.
+[INFO] Including commons-io:commons-io:jar:2.16.1 in the shaded jar.
+[INFO] Including org.apache.commons:commons-lang3:jar:3.16.0 in the shaded jar.
+[WARNING] Discovered module-info.class. Shading will break its strong encapsulation.
+[WARNING] autograder-x-cli.jar, commons-codec-1.17.1.jar, commons-compress-1.27.1.jar, commons-io-2.16.1.jar, commons-lang3-3.16.0.jar, jackson-annotations-2.18.2.jar, jackson-core-2.18.2.jar, jackson-databind-2.18.2.jar, picocli-4.7.5.jar, snakeyaml-2.3.jar define 1 overlapping resource: 
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] commons-codec-1.17.1.jar, commons-compress-1.27.1.jar, commons-io-2.16.1.jar, commons-lang3-3.16.0.jar, jackson-core-2.18.2.jar, jackson-databind-2.18.2.jar, picocli-4.7.5.jar, snakeyaml-2.3.jar define 1 overlapping classes: 
+[WARNING]   - META-INF.versions.9.module-info
+[WARNING] jackson-annotations-2.18.2.jar, jackson-core-2.18.2.jar, jackson-databind-2.18.2.jar define 2 overlapping resources: 
+[WARNING]   - META-INF/LICENSE
+[WARNING]   - META-INF/NOTICE
+[WARNING] commons-codec-1.17.1.jar, commons-compress-1.27.1.jar, commons-io-2.16.1.jar, commons-lang3-3.16.0.jar define 2 overlapping resources: 
+[WARNING]   - META-INF/LICENSE.txt
+[WARNING]   - META-INF/NOTICE.txt
+[WARNING] maven-shade-plugin has detected that some files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the file is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Replacing original artifact with shaded artifact.
+[INFO] Replacing /workspace/scratch/7e099f3e1a3f/source/target/autograder-x-cli.jar with /workspace/scratch/7e099f3e1a3f/source/target/autograder-x-0.3.0-shaded.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  7.728 s
+[INFO] Finished at: 2026-11-08T10:30:23Z
+[INFO] ------------------------------------------------------------------------

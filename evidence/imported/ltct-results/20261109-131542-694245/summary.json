@@ -1,0 +1,1608 @@
+{
+  "mode": "grade",
+  "results": [
+    {
+      "problem": "T01_ARITH",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_POWER",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_TIME",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_TRIANGLE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T02_CIRCLE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T02_CYLINDER",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T02_DISTANCE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T02_TRAPEZOID",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T03_BASE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T03_CALCULATOR",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T03_LINEAR",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T03_PERFECT",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T04_MENU_BASE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T04_MENU_DIGITS",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T04_MENU_DIVISORS",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T04_MENU_PRIME",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_FIND",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_LAST_PRIME",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_MODE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_ODD_COUNT",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_SORT_POSITIVE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T05_UNIQUE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T06_ADD",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T06_MULTIPLY",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T06_SPIRAL",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T06_TRANSPOSE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_FIND_SUBSTRING",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_NORMALIZE_NAME",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_PALINDROME",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_REMOVE_DIGITS",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_REVERSE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T07_WORD_COUNT",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T08_CLASSIFY",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T08_FRACTION_REDUCE",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T08_FRACTION_SUM",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T08_STUDENT_SORT",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T09_CIRCULAR_SUM",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T09_DYNAMIC_MEAN",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T09_DYNAMIC_SQUARES",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T09_MAX_ADJACENT",
+      "variant": "VALIDATE",
+      "status": "PASS",
+      "exit": 0,
+      "reason": ""
+    },
+    {
+      "problem": "T01_ARITH",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T01_ARITH-AC"
+    },
+    {
+      "problem": "T01_ARITH",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T01_ARITH-WA"
+    },
+    {
+      "problem": "T01_ARITH",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T01_ARITH-CE"
+    },
+    {
+      "problem": "T01_TRIANGLE",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T01_TRIANGLE-AC"
+    },
+    {
+      "problem": "T01_TRIANGLE",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T01_TRIANGLE-WA"
+    },
+    {
+      "problem": "T01_TRIANGLE",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T01_TRIANGLE-CE"
+    },
+    {
+      "problem": "T01_TIME",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T01_TIME-AC"
+    },
+    {
+      "problem": "T01_TIME",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T01_TIME-WA"
+    },
+    {
+      "problem": "T01_TIME",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T01_TIME-CE"
+    },
+    {
+      "problem": "T01_POWER",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T01_POWER-AC"
+    },
+    {
+      "problem": "T01_POWER",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T01_POWER-WA"
+    },
+    {
+      "problem": "T01_POWER",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T01_POWER-CE"
+    },
+    {
+      "problem": "T02_CIRCLE",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T02_CIRCLE-AC"
+    },
+    {
+      "problem": "T02_CIRCLE",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T02_CIRCLE-WA"
+    },
+    {
+      "problem": "T02_CIRCLE",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T02_CIRCLE-CE"
+    },
+    {
+      "problem": "T02_TRAPEZOID",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T02_TRAPEZOID-AC"
+    },
+    {
+      "problem": "T02_TRAPEZOID",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T02_TRAPEZOID-WA"
+    },
+    {
+      "problem": "T02_TRAPEZOID",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T02_TRAPEZOID-CE"
+    },
+    {
+      "problem": "T02_CYLINDER",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T02_CYLINDER-AC"
+    },
+    {
+      "problem": "T02_CYLINDER",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T02_CYLINDER-WA"
+    },
+    {
+      "problem": "T02_CYLINDER",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T02_CYLINDER-CE"
+    },
+    {
+      "problem": "T02_DISTANCE",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T02_DISTANCE-AC"
+    },
+    {
+      "problem": "T02_DISTANCE",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T02_DISTANCE-WA"
+    },
+    {
+      "problem": "T02_DISTANCE",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T02_DISTANCE-CE"
+    },
+    {
+      "problem": "T03_LINEAR",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T03_LINEAR-AC"
+    },
+    {
+      "problem": "T03_LINEAR",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T03_LINEAR-WA"
+    },
+    {
+      "problem": "T03_LINEAR",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T03_LINEAR-CE"
+    },
+    {
+      "problem": "T03_CALCULATOR",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T03_CALCULATOR-AC"
+    },
+    {
+      "problem": "T03_CALCULATOR",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T03_CALCULATOR-WA"
+    },
+    {
+      "problem": "T03_CALCULATOR",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T03_CALCULATOR-CE"
+    },
+    {
+      "problem": "T03_BASE",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T03_BASE-AC"
+    },
+    {
+      "problem": "T03_BASE",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T03_BASE-WA"
+    },
+    {
+      "problem": "T03_BASE",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T03_BASE-CE"
+    },
+    {
+      "problem": "T03_PERFECT",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T03_PERFECT-AC"
+    },
+    {
+      "problem": "T03_PERFECT",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T03_PERFECT-WA"
+    },
+    {
+      "problem": "T03_PERFECT",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T03_PERFECT-CE"
+    },
+    {
+      "problem": "T04_MENU_DIGITS",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T04_MENU_DIGITS-AC"
+    },
+    {
+      "problem": "T04_MENU_DIGITS",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T04_MENU_DIGITS-WA"
+    },
+    {
+      "problem": "T04_MENU_DIGITS",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T04_MENU_DIGITS-CE"
+    },
+    {
+      "problem": "T04_MENU_BASE",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T04_MENU_BASE-AC"
+    },
+    {
+      "problem": "T04_MENU_BASE",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T04_MENU_BASE-WA"
+    },
+    {
+      "problem": "T04_MENU_BASE",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T04_MENU_BASE-CE"
+    },
+    {
+      "problem": "T04_MENU_PRIME",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T04_MENU_PRIME-AC"
+    },
+    {
+      "problem": "T04_MENU_PRIME",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T04_MENU_PRIME-WA"
+    },
+    {
+      "problem": "T04_MENU_PRIME",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T04_MENU_PRIME-CE"
+    },
+    {
+      "problem": "T04_MENU_DIVISORS",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T04_MENU_DIVISORS-AC"
+    },
+    {
+      "problem": "T04_MENU_DIVISORS",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T04_MENU_DIVISORS-WA"
+    },
+    {
+      "problem": "T04_MENU_DIVISORS",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T04_MENU_DIVISORS-CE"
+    },
+    {
+      "problem": "T05_FIND",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T05_FIND-AC"
+    },
+    {
+      "problem": "T05_FIND",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T05_FIND-WA"
+    },
+    {
+      "problem": "T05_FIND",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T05_FIND-CE"
+    },
+    {
+      "problem": "T05_LAST_PRIME",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T05_LAST_PRIME-AC"
+    },
+    {
+      "problem": "T05_LAST_PRIME",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T05_LAST_PRIME-WA"
+    },
+    {
+      "problem": "T05_LAST_PRIME",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T05_LAST_PRIME-CE"
+    },
+    {
+      "problem": "T05_MODE",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T05_MODE-AC"
+    },
+    {
+      "problem": "T05_MODE",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T05_MODE-WA"
+    },
+    {
+      "problem": "T05_MODE",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T05_MODE-CE"
+    },
+    {
+      "problem": "T05_ODD_COUNT",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T05_ODD_COUNT-AC"
+    },
+    {
+      "problem": "T05_ODD_COUNT",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T05_ODD_COUNT-WA"
+    },
+    {
+      "problem": "T05_ODD_COUNT",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T05_ODD_COUNT-CE"
+    },
+    {
+      "problem": "T05_SORT_POSITIVE",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T05_SORT_POSITIVE-AC"
+    },
+    {
+      "problem": "T05_SORT_POSITIVE",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T05_SORT_POSITIVE-WA"
+    },
+    {
+      "problem": "T05_SORT_POSITIVE",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T05_SORT_POSITIVE-CE"
+    },
+    {
+      "problem": "T05_UNIQUE",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T05_UNIQUE-AC"
+    },
+    {
+      "problem": "T05_UNIQUE",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T05_UNIQUE-WA"
+    },
+    {
+      "problem": "T05_UNIQUE",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T05_UNIQUE-CE"
+    },
+    {
+      "problem": "T06_TRANSPOSE",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T06_TRANSPOSE-AC"
+    },
+    {
+      "problem": "T06_TRANSPOSE",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T06_TRANSPOSE-WA"
+    },
+    {
+      "problem": "T06_TRANSPOSE",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T06_TRANSPOSE-CE"
+    },
+    {
+      "problem": "T06_ADD",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T06_ADD-AC"
+    },
+    {
+      "problem": "T06_ADD",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T06_ADD-WA"
+    },
+    {
+      "problem": "T06_ADD",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T06_ADD-CE"
+    },
+    {
+      "problem": "T06_MULTIPLY",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T06_MULTIPLY-AC"
+    },
+    {
+      "problem": "T06_MULTIPLY",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T06_MULTIPLY-WA"
+    },
+    {
+      "problem": "T06_MULTIPLY",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T06_MULTIPLY-CE"
+    },
+    {
+      "problem": "T06_SPIRAL",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T06_SPIRAL-AC"
+    },
+    {
+      "problem": "T06_SPIRAL",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T06_SPIRAL-WA"
+    },
+    {
+      "problem": "T06_SPIRAL",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T06_SPIRAL-CE"
+    },
+    {
+      "problem": "T07_REVERSE",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T07_REVERSE-AC"
+    },
+    {
+      "problem": "T07_REVERSE",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T07_REVERSE-WA"
+    },
+    {
+      "problem": "T07_REVERSE",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T07_REVERSE-CE"
+    },
+    {
+      "problem": "T07_PALINDROME",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T07_PALINDROME-AC"
+    },
+    {
+      "problem": "T07_PALINDROME",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T07_PALINDROME-WA"
+    },
+    {
+      "problem": "T07_PALINDROME",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T07_PALINDROME-CE"
+    },
+    {
+      "problem": "T07_NORMALIZE_NAME",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T07_NORMALIZE_NAME-AC"
+    },
+    {
+      "problem": "T07_NORMALIZE_NAME",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T07_NORMALIZE_NAME-WA"
+    },
+    {
+      "problem": "T07_NORMALIZE_NAME",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T07_NORMALIZE_NAME-CE"
+    },
+    {
+      "problem": "T07_WORD_COUNT",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T07_WORD_COUNT-AC"
+    },
+    {
+      "problem": "T07_WORD_COUNT",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T07_WORD_COUNT-WA"
+    },
+    {
+      "problem": "T07_WORD_COUNT",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T07_WORD_COUNT-CE"
+    },
+    {
+      "problem": "T07_REMOVE_DIGITS",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T07_REMOVE_DIGITS-AC"
+    },
+    {
+      "problem": "T07_REMOVE_DIGITS",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T07_REMOVE_DIGITS-WA"
+    },
+    {
+      "problem": "T07_REMOVE_DIGITS",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T07_REMOVE_DIGITS-CE"
+    },
+    {
+      "problem": "T07_FIND_SUBSTRING",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T07_FIND_SUBSTRING-AC"
+    },
+    {
+      "problem": "T07_FIND_SUBSTRING",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T07_FIND_SUBSTRING-WA"
+    },
+    {
+      "problem": "T07_FIND_SUBSTRING",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T07_FIND_SUBSTRING-CE"
+    },
+    {
+      "problem": "T08_FRACTION_REDUCE",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T08_FRACTION_REDUCE-AC"
+    },
+    {
+      "problem": "T08_FRACTION_REDUCE",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T08_FRACTION_REDUCE-WA"
+    },
+    {
+      "problem": "T08_FRACTION_REDUCE",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T08_FRACTION_REDUCE-CE"
+    },
+    {
+      "problem": "T08_FRACTION_SUM",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T08_FRACTION_SUM-AC"
+    },
+    {
+      "problem": "T08_FRACTION_SUM",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T08_FRACTION_SUM-WA"
+    },
+    {
+      "problem": "T08_FRACTION_SUM",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T08_FRACTION_SUM-CE"
+    },
+    {
+      "problem": "T08_STUDENT_SORT",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T08_STUDENT_SORT-AC"
+    },
+    {
+      "problem": "T08_STUDENT_SORT",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T08_STUDENT_SORT-WA"
+    },
+    {
+      "problem": "T08_STUDENT_SORT",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T08_STUDENT_SORT-CE"
+    },
+    {
+      "problem": "T08_CLASSIFY",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T08_CLASSIFY-AC"
+    },
+    {
+      "problem": "T08_CLASSIFY",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T08_CLASSIFY-WA"
+    },
+    {
+      "problem": "T08_CLASSIFY",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T08_CLASSIFY-CE"
+    },
+    {
+      "problem": "T09_DYNAMIC_MEAN",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T09_DYNAMIC_MEAN-AC"
+    },
+    {
+      "problem": "T09_DYNAMIC_MEAN",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T09_DYNAMIC_MEAN-WA"
+    },
+    {
+      "problem": "T09_DYNAMIC_MEAN",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T09_DYNAMIC_MEAN-CE"
+    },
+    {
+      "problem": "T09_DYNAMIC_SQUARES",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T09_DYNAMIC_SQUARES-AC"
+    },
+    {
+      "problem": "T09_DYNAMIC_SQUARES",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T09_DYNAMIC_SQUARES-WA"
+    },
+    {
+      "problem": "T09_DYNAMIC_SQUARES",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T09_DYNAMIC_SQUARES-CE"
+    },
+    {
+      "problem": "T09_MAX_ADJACENT",
+      "variant": "AC",
+      "status": "PASS",
+      "expected": "ACCEPTED",
+      "actual": "ACCEPTED",
+      "score": 10.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T09_MAX_ADJACENT-AC"
+    },
+    {
+      "problem": "T09_MAX_ADJACENT",
+      "variant": "WA",
+      "status": "PASS",
+      "expected": "WRONG_ANSWER",
+      "actual": "WRONG_ANSWER",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T09_MAX_ADJACENT-WA"
+    },
+    {
+      "problem": "T09_MAX_ADJACENT",
+      "variant": "CE",
+      "status": "PASS",
+      "expected": "COMPILE_ERROR",
+      "actual": "COMPILE_ERROR",
+      "score": 0.0,
+      "exit": 0,
+      "reason": "",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T09_MAX_ADJACENT-CE"
+    },
+    {
+      "problem": "T09_CIRCULAR_SUM",
+      "variant": "AC",
+      "status": "BLOCKED",
+      "expected": "ACCEPTED",
+      "actual": "NOT_GRADED",
+      "score": null,
+      "exit": 3,
+      "reason": "Infrastructure/pipeline did not grade submission",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T09_CIRCULAR_SUM-AC"
+    },
+    {
+      "problem": "T09_CIRCULAR_SUM",
+      "variant": "WA",
+      "status": "BLOCKED",
+      "expected": "WRONG_ANSWER",
+      "actual": "NOT_GRADED",
+      "score": null,
+      "exit": 3,
+      "reason": "Infrastructure/pipeline did not grade submission",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T09_CIRCULAR_SUM-WA"
+    },
+    {
+      "problem": "T09_CIRCULAR_SUM",
+      "variant": "CE",
+      "status": "BLOCKED",
+      "expected": "COMPILE_ERROR",
+      "actual": "NOT_GRADED",
+      "score": null,
+      "exit": 3,
+      "reason": "Infrastructure/pipeline did not grade submission",
+      "run": "G:\\STUDY\\HKI_3Year\\DACN\\AutoGrader-X_Source_CapNhat\\AutoGrader-X\\workspace\\course-packs\\AutoGrader-X_LTCT\\results\\20261109-131542-694245\\runs\\T09_CIRCULAR_SUM-CE"
+    }
+  ],
+  "passed": 157,
+  "failed": 0,
+  "blocked": 3
+}

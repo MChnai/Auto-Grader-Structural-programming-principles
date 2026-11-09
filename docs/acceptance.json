@@ -1,0 +1,1340 @@
+{
+  "schemaVersion": 1,
+  "sourceArchive": "Auto-Grader-Structural-programming-principles-main.zip",
+  "sourceSha256": "81107ba5820f3a6393ee6c360df8298653b526a805f8cad838235570f8f8cd0c",
+  "baselineCommit": "e7966acc85030d715eaa88e548b874c6645e52b5",
+  "implementationCommit": "5f329d715680a0820e3fd9c038d71f337df697e3",
+  "timestamp": "2026-11-08T10:32:31.144100+00:00",
+  "overallStatus": "PARTIAL",
+  "fullStagePass": 0,
+  "taskSummary": {
+    "PASS": 14,
+    "PARTIAL": 31,
+    "BLOCKED": 12,
+    "NOT_RUN": 10
+  },
+  "tasks": [
+    {
+      "taskId": "AX-P00-01",
+      "phaseId": "P00",
+      "title": "Làm sạch repository",
+      "status": "PASS",
+      "expected": "Không còn artifact trong Git; tag tham chiếu đúng commit; tất cả thay đổi có diff.",
+      "observed": "Repository local có baseline tag, nhánh feature/develop/research và diff; original ZIP giữ nguyên.",
+      "evidenceSummary": "Git hygiene, baseline tag, archive SHA",
+      "evidenceUris": [
+        "docs/baseline/baseline-audit.md",
+        "docs/baseline/static-findings.json"
+      ],
+      "sourceFiles": [
+        "docs/baseline/baseline-audit.md",
+        "docs/baseline/static-findings.json"
+      ]
+    },
+    {
+      "taskId": "AX-P00-02",
+      "phaseId": "P00",
+      "title": "Kiểm kê lớp hiện có",
+      "status": "PASS",
+      "expected": "Mỗi nhận định thực trạng có tham chiếu source; không đánh đồng static audit với runtime proof.",
+      "observed": "Đã kiểm kê đúng source được đính kèm; mapping static ghi file và dòng.",
+      "evidenceSummary": "baseline-audit.md; static-findings.json",
+      "evidenceUris": [
+        "docs/baseline/baseline-audit.md",
+        "docs/baseline/static-findings.json"
+      ],
+      "sourceFiles": [
+        "docs/baseline/baseline-audit.md",
+        "docs/baseline/static-findings.json"
+      ]
+    },
+    {
+      "taskId": "AX-P00-03",
+      "phaseId": "P00",
+      "title": "Regression fixtures",
+      "status": "PARTIAL",
+      "expected": "Có fixture tối thiểu cho mọi verdict; kết quả bất thường có artifact và trạng thái minh bạch.",
+      "observed": "Có 9 nhóm fixture C/C++ và manifest expected; chưa chạy chúng trong sandbox.",
+      "evidenceSummary": "samples/manifest.json; archive tests",
+      "evidenceUris": [
+        "docs/baseline/baseline-audit.md",
+        "docs/baseline/static-findings.json"
+      ],
+      "sourceFiles": [
+        "docs/baseline/baseline-audit.md",
+        "docs/baseline/static-findings.json"
+      ]
+    },
+    {
+      "taskId": "AX-P00-04",
+      "phaseId": "P00",
+      "title": "Báo cáo baseline và build",
+      "status": "PARTIAL",
+      "expected": "Có bằng chứng thực cho build/test hoặc blocker có thể tái hiện; không bịa số test pass.",
+      "observed": "V2 package và 16 test tin cậy đạt; full suite V2 chưa chạy vì có compile/run host. Lõi mới build đạt.",
+      "evidenceSummary": "baseline-safe-tests-retry.log; final-core-build.log",
+      "evidenceUris": [
+        "docs/baseline/baseline-audit.md",
+        "docs/baseline/static-findings.json"
+      ],
+      "sourceFiles": [
+        "docs/baseline/baseline-audit.md",
+        "docs/baseline/static-findings.json"
+      ]
+    },
+    {
+      "taskId": "AX-P01-01",
+      "phaseId": "P01",
+      "title": "Phân tách subcommands",
+      "status": "PARTIAL",
+      "expected": "Lệnh cũ không mất chức năng; CLI không chứa business logic; exit code ổn định.",
+      "observed": "Subcommands và alias được tách; help và cú pháp cũ đã thử. Grade thực tế còn bị chặn Docker.",
+      "evidenceSummary": "CliTest; cli/commands.json",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.CliTest.xml",
+        "artifacts/verification/cli/commands.json",
+        "src/main/java/vn/edu/dlu/autograderx/cli/AutoGraderCommand.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/AssessmentService.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/cli/AutoGraderCommand.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/AssessmentService.java"
+      ]
+    },
+    {
+      "taskId": "AX-P01-02",
+      "phaseId": "P01",
+      "title": "Domain và interfaces",
+      "status": "PASS",
+      "expected": "Domain không phụ thuộc framework/CLI; models bất biến hoặc validated.",
+      "observed": "Records/ports có validation; roundtrip và dependency check domain đạt.",
+      "evidenceSummary": "ContractTest; ProblemAndGeneratorTest",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.ProblemAndGeneratorTest.xml",
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.ContractTest.xml",
+        "src/main/java/vn/edu/dlu/autograderx/cli/AutoGraderCommand.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/AssessmentService.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/cli/AutoGraderCommand.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/AssessmentService.java"
+      ]
+    },
+    {
+      "taskId": "AX-P01-03",
+      "phaseId": "P01",
+      "title": "Service orchestration",
+      "status": "PASS",
+      "expected": "Một đường orchestration duy nhất, không có đường bypass runner.",
+      "observed": "AssessmentService chỉ dùng builder/runner injected; 4 testcase đều được dispatch; native call vắng trong active source.",
+      "evidenceSummary": "OrchestrationTest.everyTestUsesInjectedSandboxRunner",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.OrchestrationTest.xml",
+        "src/main/java/vn/edu/dlu/autograderx/cli/AutoGraderCommand.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/AssessmentService.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/cli/AutoGraderCommand.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/AssessmentService.java"
+      ]
+    },
+    {
+      "taskId": "AX-P01-04",
+      "phaseId": "P01",
+      "title": "Tổ chức Maven và đóng gói",
+      "status": "PASS",
+      "expected": "JAR chạy --help/version; không lẫn GUI/webserver; unit tests độc lập.",
+      "observed": "Maven clean verify và JAR help/version đạt; JAR không chứa Spring/UI/REST legacy.",
+      "evidenceSummary": "final-core-build.log; jar-inventory.json",
+      "evidenceUris": [
+        "src/main/java/vn/edu/dlu/autograderx/cli/AutoGraderCommand.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/AssessmentService.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/cli/AutoGraderCommand.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/AssessmentService.java"
+      ]
+    },
+    {
+      "taskId": "AX-P01-05",
+      "phaseId": "P01",
+      "title": "Chuẩn hóa lỗi và log",
+      "status": "PARTIAL",
+      "expected": "Không để lỗi hạ tầng bị coi là WA; JSON parse được và không in debug ra stdout.",
+      "observed": "JSON stdout và lỗi usage/infra/unsupported/integrity có mapping; chưa thử mọi nhánh cancellation qua CLI.",
+      "evidenceSummary": "CliTest; cli logs; exit-codes.md",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.CliTest.xml",
+        "artifacts/verification/cli/commands.json",
+        "src/main/java/vn/edu/dlu/autograderx/cli/AutoGraderCommand.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/AssessmentService.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/cli/AutoGraderCommand.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/AssessmentService.java"
+      ]
+    },
+    {
+      "taskId": "AX-P02-01",
+      "phaseId": "P02",
+      "title": "Loại native bypass",
+      "status": "PASS",
+      "expected": "100% đường chấm qua adapter cách ly; fail-closed.",
+      "observed": "Mọi đường chấm active qua BuildService/SandboxRunner; daemon off trả NOT_GRADED, total null.",
+      "evidenceSummary": "OrchestrationTest; grade-blocked CLI",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.OrchestrationTest.xml",
+        "artifacts/verification/cli/commands.json",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/archive/SafeArchive.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/archive/SafeArchive.java"
+      ]
+    },
+    {
+      "taskId": "AX-P02-02",
+      "phaseId": "P02",
+      "title": "Process I/O an toàn",
+      "status": "PARTIAL",
+      "expected": "Không deadlock; OLE riêng; không rò tiến trình.",
+      "observed": "EOF, stream đồng thời, bounded bytes và kill deadline đạt trên Java fixture tin cậy; container I/O chưa chạy.",
+      "evidenceSummary": "ProcessIoTest",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.ProcessIoTest.xml",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/archive/SafeArchive.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/archive/SafeArchive.java"
+      ]
+    },
+    {
+      "taskId": "AX-P02-03",
+      "phaseId": "P02",
+      "title": "Biên dịch trong sandbox",
+      "status": "BLOCKED",
+      "expected": "Không host g++ cho untrusted source; compile result có digest và stderr.",
+      "observed": "Adapter compile đa translation unit nằm trong Docker; chưa có compiler image/daemon để chạy.",
+      "evidenceSummary": "DockerSandbox.build; DockerIntegrationTest skipped",
+      "evidenceUris": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/archive/SafeArchive.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/archive/SafeArchive.java"
+      ]
+    },
+    {
+      "taskId": "AX-P02-04",
+      "phaseId": "P02",
+      "title": "Docker security profile",
+      "status": "BLOCKED",
+      "expected": "Tất cả policy áp dụng đúng hoặc tính năng báo UNSUPPORTED/BLOCKED; không tuyên bố cách ly tuyệt đối.",
+      "observed": "Có security flags và inspect guard; chưa inspect container thật hoặc đo network/RAM/pids.",
+      "evidenceSummary": "DockerSandbox; doctor.stdout",
+      "evidenceUris": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/archive/SafeArchive.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/archive/SafeArchive.java"
+      ]
+    },
+    {
+      "taskId": "AX-P02-05",
+      "phaseId": "P02",
+      "title": "An toàn archive đầu vào",
+      "status": "PASS",
+      "expected": "Mọi archive bất thường bị từ chối đúng mã lỗi, không tác động đường dẫn ngoài.",
+      "observed": "11 ca archive về quota, traversal, symlink, duplicate, depth, path collision và corrupt ZIP đạt.",
+      "evidenceSummary": "ArchiveSecurityTest; ArchiveExtendedTest",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.ArchiveSecurityTest.xml",
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.ArchiveExtendedTest.xml",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/archive/SafeArchive.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/archive/SafeArchive.java"
+      ]
+    },
+    {
+      "taskId": "AX-P02-06",
+      "phaseId": "P02",
+      "title": "Sanitizer profiles",
+      "status": "NOT_RUN",
+      "expected": "Finding chính xác trong phạm vi hỗ trợ; không cho 10% memory safety chỉ vì không cảnh báo.",
+      "observed": "Chỉ release profile hoạt động; ASan/UBSan/LSan/coverage chưa triển khai hoặc đo.",
+      "evidenceSummary": "feature-matrix.md",
+      "evidenceUris": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/archive/SafeArchive.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/archive/SafeArchive.java"
+      ]
+    },
+    {
+      "taskId": "AX-P02-07",
+      "phaseId": "P02",
+      "title": "Tái lập và cleanup",
+      "status": "PARTIAL",
+      "expected": "Correctness verdict nhất quán với dữ liệu xác định; sai khác timing được báo riêng; không orphan container.",
+      "observed": "Có image/input/source hashes, per-submission volume và cleanup code; chưa chứng minh orphan cleanup bằng Docker thực.",
+      "evidenceSummary": "ProcessIoTest; security-model.md",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.ProcessIoTest.xml",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/archive/SafeArchive.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/sandbox/DockerSandbox.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/archive/SafeArchive.java"
+      ]
+    },
+    {
+      "taskId": "AX-P03-01",
+      "phaseId": "P03",
+      "title": "ProblemSpecification schema",
+      "status": "PARTIAL",
+      "expected": "Config sai bị chặn trước build; thông báo định vị field.",
+      "observed": "JSON/YAML strict và COUNT_DISTINCT valid/invalid đạt; schema hiện giới hạn integer-array và fixed suite.",
+      "evidenceSummary": "ProblemAndGeneratorTest; schemas/problem-v1.schema.json",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.ProblemAndGeneratorTest.xml",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/ProblemLoader.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/FileEvidenceRepository.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/ProblemLoader.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/FileEvidenceRepository.java"
+      ]
+    },
+    {
+      "taskId": "AX-P03-02",
+      "phaseId": "P03",
+      "title": "ExecutionEvidence schema",
+      "status": "PARTIAL",
+      "expected": "Bằng chứng đủ tái dựng quyết định, không suy luận MLE từ exit code tùy tiện.",
+      "observed": "Hai trục status, hashes và schema có; CPU/RSS null và chưa có compiler-version measurement thực.",
+      "evidenceSummary": "EvidenceTest; schemas/evidence-v1.schema.json",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.EvidenceTest.xml",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/ProblemLoader.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/FileEvidenceRepository.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/ProblemLoader.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/FileEvidenceRepository.java"
+      ]
+    },
+    {
+      "taskId": "AX-P03-03",
+      "phaseId": "P03",
+      "title": "Oracle Verification",
+      "status": "PARTIAL",
+      "expected": "Không dùng test expected chưa được xác minh vào grading chính.",
+      "observed": "HashSet và sort-count oracle Java đồng thuận; chưa có oracle C++ sandbox, timeout/divergence corpus.",
+      "evidenceSummary": "CountDistinct; ProblemAndGeneratorTest",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.ProblemAndGeneratorTest.xml",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/ProblemLoader.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/FileEvidenceRepository.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/ProblemLoader.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/FileEvidenceRepository.java"
+      ]
+    },
+    {
+      "taskId": "AX-P03-04",
+      "phaseId": "P03",
+      "title": "Evidence Store bất biến",
+      "status": "PARTIAL",
+      "expected": "Không ghi đè im lặng; chỉ ra file hash sai hoặc thiếu.",
+      "observed": "Ghi run mới, lock, hash chain và tamper/concurrent tests đạt; crash/power-loss durability chưa thử.",
+      "evidenceSummary": "EvidenceTest; FileEvidenceRepository",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.EvidenceTest.xml",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/ProblemLoader.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/FileEvidenceRepository.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/ProblemLoader.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/FileEvidenceRepository.java"
+      ]
+    },
+    {
+      "taskId": "AX-P03-05",
+      "phaseId": "P03",
+      "title": "Dataset registry và split",
+      "status": "PASS",
+      "expected": "Mỗi dữ liệu có nguồn, license, checksum; split leakage check đạt.",
+      "observed": "Dataset validation/import và split theo component problem-lineage đạt trên fixture có license/provenance/hash.",
+      "evidenceSummary": "DatasetRegistryTest",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.DatasetRegistryTest.xml",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/ProblemLoader.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/FileEvidenceRepository.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/ProblemLoader.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/FileEvidenceRepository.java"
+      ]
+    },
+    {
+      "taskId": "AX-P03-06",
+      "phaseId": "P03",
+      "title": "CLI quản trị problem/dataset/evidence",
+      "status": "PARTIAL",
+      "expected": "Các lệnh hoạt động offline, output JSON hợp lệ.",
+      "observed": "Problem/evidence CLI đã chạy; dataset service đã kiểm thử, chưa chạy hết tổ hợp CLI dataset offline.",
+      "evidenceSummary": "DataCommands; DatasetRegistryTest; cli logs",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.DatasetRegistryTest.xml",
+        "artifacts/verification/cli/commands.json",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/ProblemLoader.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/FileEvidenceRepository.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/ProblemLoader.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/data/FileEvidenceRepository.java"
+      ]
+    },
+    {
+      "taskId": "AX-P04-01",
+      "phaseId": "P04",
+      "title": "Clang LibTooling adapter",
+      "status": "BLOCKED",
+      "expected": "Không crash với source lỗi; unsupported/partial có trạng thái và diagnostics.",
+      "observed": "Có LibTooling tool C++ và CMake/Dockerfile; chưa build hoặc chạy vì thiếu runtime/toolchain image.",
+      "evidenceSummary": "tools/clang-analyzer; analyze-blocked CLI",
+      "evidenceUris": [
+        "artifacts/verification/cli/commands.json",
+        "tools/clang-analyzer/main.cpp",
+        "docker/Dockerfile"
+      ],
+      "sourceFiles": [
+        "tools/clang-analyzer/main.cpp",
+        "docker/Dockerfile"
+      ]
+    },
+    {
+      "taskId": "AX-P04-02",
+      "phaseId": "P04",
+      "title": "AST feature extractor",
+      "status": "BLOCKED",
+      "expected": "Các đặc trưng khớp gold labels theo tolerance đã công bố.",
+      "observed": "Source trích function/loop/branch/pointer/nesting/complexity; chưa đối chiếu golden labels bằng Clang.",
+      "evidenceSummary": "tools/clang-analyzer/main.cpp",
+      "evidenceUris": [
+        "tools/clang-analyzer/main.cpp",
+        "docker/Dockerfile"
+      ],
+      "sourceFiles": [
+        "tools/clang-analyzer/main.cpp",
+        "docker/Dockerfile"
+      ]
+    },
+    {
+      "taskId": "AX-P04-03",
+      "phaseId": "P04",
+      "title": "CFG & call graph",
+      "status": "BLOCKED",
+      "expected": "Đúng node/edge kỳ vọng; case partial không bị báo confirmed.",
+      "observed": "Source xây CFG block/edge và direct calls; chưa có graph runtime/golden proof.",
+      "evidenceSummary": "tools/clang-analyzer/main.cpp",
+      "evidenceUris": [
+        "tools/clang-analyzer/main.cpp",
+        "docker/Dockerfile"
+      ],
+      "sourceFiles": [
+        "tools/clang-analyzer/main.cpp",
+        "docker/Dockerfile"
+      ]
+    },
+    {
+      "taskId": "AX-P04-04",
+      "phaseId": "P04",
+      "title": "Diagnostic rules và taxonomy",
+      "status": "PARTIAL",
+      "expected": "CONFIRMED/POTENTIAL/STYLE rõ, có vị trí source; không tự biến style thành CE.",
+      "observed": "Tool thu compiler diagnostics có source location, chưa có bộ diagnostic rules đầy đủ và precision fixtures.",
+      "evidenceSummary": "DiagnosticCollector; feature-matrix.md",
+      "evidenceUris": [
+        "tools/clang-analyzer/main.cpp",
+        "docker/Dockerfile"
+      ],
+      "sourceFiles": [
+        "tools/clang-analyzer/main.cpp",
+        "docker/Dockerfile"
+      ]
+    },
+    {
+      "taskId": "AX-P04-05",
+      "phaseId": "P04",
+      "title": "Benchmark Regex vs AST",
+      "status": "NOT_RUN",
+      "expected": "Có kết quả đo được và giới hạn; không chỉ demo vài file.",
+      "observed": "Chưa có held-out projects gán nhãn để so Regex và AST.",
+      "evidenceSummary": "experiments/RQ3/experiment.yaml",
+      "evidenceUris": [
+        "tools/clang-analyzer/main.cpp",
+        "docker/Dockerfile"
+      ],
+      "sourceFiles": [
+        "tools/clang-analyzer/main.cpp",
+        "docker/Dockerfile"
+      ]
+    },
+    {
+      "taskId": "AX-P05-01",
+      "phaseId": "P05",
+      "title": "Constraint-aware generators",
+      "status": "PARTIAL",
+      "expected": "Không input invalid; generation có reason/seed và phân bố.",
+      "observed": "1000 integer-array cases hợp lệ và lặp seed cùng hash; float/string/matrix/tree/graph chưa hỗ trợ.",
+      "evidenceSummary": "ProblemAndGeneratorTest.oneThousandGeneratedCasesValidAndRepeatable",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.ProblemAndGeneratorTest.xml",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/testing/CountDistinctGenerator.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/ArrayShrinker.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/testing/CountDistinctGenerator.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/ArrayShrinker.java"
+      ]
+    },
+    {
+      "taskId": "AX-P05-02",
+      "phaseId": "P05",
+      "title": "Property-based testing",
+      "status": "PARTIAL",
+      "expected": "Mỗi property có proof/rationale hoặc review; không gắn nhãn proof of correctness.",
+      "observed": "Có properties/dual oracle cho COUNT_DISTINCT; chưa chạy incorrect C++ submissions trong sandbox.",
+      "evidenceSummary": "CountDistinct; ProblemAndGeneratorTest",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.ProblemAndGeneratorTest.xml",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/testing/CountDistinctGenerator.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/ArrayShrinker.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/testing/CountDistinctGenerator.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/ArrayShrinker.java"
+      ]
+    },
+    {
+      "taskId": "AX-P05-03",
+      "phaseId": "P05",
+      "title": "Metamorphic engine",
+      "status": "PARTIAL",
+      "expected": "Relation verification chạy cả nguồn và follow-up; ghi evidence relation IDs.",
+      "observed": "Hoán vị và thêm duplicate giữ cardinality qua unit test; chưa chạy cả hai chương trình thực với relation evidence.",
+      "evidenceSummary": "metamorphicRelationsPreserveDistinctCount",
+      "evidenceUris": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/testing/CountDistinctGenerator.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/ArrayShrinker.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/testing/CountDistinctGenerator.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/ArrayShrinker.java"
+      ]
+    },
+    {
+      "taskId": "AX-P05-04",
+      "phaseId": "P05",
+      "title": "Oracle validation gate",
+      "status": "PARTIAL",
+      "expected": "Test chưa verify tuyệt đối không được đưa vào official test suite.",
+      "observed": "Generated tests research-only, suite hash approval được kiểm tra; external reference sandbox gate chưa có.",
+      "evidenceSummary": "unapprovedSuiteRejected; generate-1000 CLI",
+      "evidenceUris": [
+        "artifacts/verification/cli/commands.json",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/testing/CountDistinctGenerator.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/ArrayShrinker.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/testing/CountDistinctGenerator.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/ArrayShrinker.java"
+      ]
+    },
+    {
+      "taskId": "AX-P05-05",
+      "phaseId": "P05",
+      "title": "Shrinker và failure replay",
+      "status": "PARTIAL",
+      "expected": "Đầu ra nhỏ hơn theo metric được định nghĩa; lỗi vẫn tái hiện và có original/minimized hashes.",
+      "observed": "Array shrinker giữ failure predicate/constraints/attempt budget; secure CLI replay, integer/string shrink chưa hoàn tất.",
+      "evidenceSummary": "shrinkRetainsFailureAndConstraint; flakyFailureCannotBeMinimized",
+      "evidenceUris": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/testing/CountDistinctGenerator.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/ArrayShrinker.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/testing/CountDistinctGenerator.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/ArrayShrinker.java"
+      ]
+    },
+    {
+      "taskId": "AX-P06-01",
+      "phaseId": "P06",
+      "title": "Mutation operators",
+      "status": "NOT_RUN",
+      "expected": "Mutant được phân loại COMPILED/INVALID/POSSIBLY_EQUIVALENT; không tính invalid vào denominator.",
+      "observed": "Chưa có mutation operators và phân loại mutant sau compile; lệnh trả UNSUPPORTED.",
+      "evidenceSummary": "unsupported-mutation CLI",
+      "evidenceUris": [
+        "artifacts/verification/cli/commands.json",
+        "src/main/java/vn/edu/dlu/autograderx/application/TestSelector.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/AdaptiveSelector.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/application/TestSelector.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/AdaptiveSelector.java"
+      ]
+    },
+    {
+      "taskId": "AX-P06-02",
+      "phaseId": "P06",
+      "title": "Kill matrix và mutation score",
+      "status": "NOT_RUN",
+      "expected": "Không biến infrastructure error thành mutant killed; score định nghĩa rõ denominator.",
+      "observed": "Chưa có kill matrix dựa trên execution evidence; không tính mutation score giả.",
+      "evidenceSummary": "mutation matrix help; feature-matrix.md",
+      "evidenceUris": [
+        "src/main/java/vn/edu/dlu/autograderx/application/TestSelector.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/AdaptiveSelector.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/application/TestSelector.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/AdaptiveSelector.java"
+      ]
+    },
+    {
+      "taskId": "AX-P06-03",
+      "phaseId": "P06",
+      "title": "Baseline selectors",
+      "status": "PASS",
+      "expected": "Không vượt budget được định nghĩa; mỗi test selected có reason.",
+      "observed": "5 baseline selectors có budget và tie-break/seed; ca nhỏ kiểm tra coverage và chi phí đạt.",
+      "evidenceSummary": "SelectionSimilarityTest",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.SelectionSimilarityTest.xml",
+        "src/main/java/vn/edu/dlu/autograderx/application/TestSelector.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/AdaptiveSelector.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/application/TestSelector.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/AdaptiveSelector.java"
+      ]
+    },
+    {
+      "taskId": "AX-P06-04",
+      "phaseId": "P06",
+      "title": "Adaptive selector nâng cao",
+      "status": "PARTIAL",
+      "expected": "Đánh giá trên data chưa dùng tune; uncertainty được ghi và policy tái lập.",
+      "observed": "Online family posterior/update có unit test; chưa đánh giá stationary/nonstationary hoặc held-out faults.",
+      "evidenceSummary": "AdaptiveSelector; adaptiveUpdatesOnlyDispatchedArm",
+      "evidenceUris": [
+        "src/main/java/vn/edu/dlu/autograderx/application/TestSelector.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/AdaptiveSelector.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/application/TestSelector.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/AdaptiveSelector.java"
+      ]
+    },
+    {
+      "taskId": "AX-P06-05",
+      "phaseId": "P06",
+      "title": "Ablation và significance",
+      "status": "NOT_RUN",
+      "expected": "Có bảng thực nghiệm định lượng; kết luận chỉ trong phạm vi dữ liệu đo.",
+      "observed": "Ablations và significance chưa có raw runs, CI hoặc effect size.",
+      "evidenceSummary": "experiments/RQ1; experiments/RQ2",
+      "evidenceUris": [
+        "src/main/java/vn/edu/dlu/autograderx/application/TestSelector.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/AdaptiveSelector.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/application/TestSelector.java",
+        "src/main/java/vn/edu/dlu/autograderx/application/AdaptiveSelector.java"
+      ]
+    },
+    {
+      "taskId": "AX-P07-01",
+      "phaseId": "P07",
+      "title": "Token similarity & Winnowing baseline",
+      "status": "PARTIAL",
+      "expected": "Có highlighted spans và reproducible fingerprint hashes.",
+      "observed": "Token Winnowing SHA-256 có spans, raw string/comment/rename/short-code tests; lexer hữu hạn, chưa benchmark corpus.",
+      "evidenceSummary": "TokenSimilarity; SelectionSimilarityTest",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.SelectionSimilarityTest.xml",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/similarity/TokenSimilarity.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/similarity/TokenSimilarity.java"
+      ]
+    },
+    {
+      "taskId": "AX-P07-02",
+      "phaseId": "P07",
+      "title": "AST similarity",
+      "status": "NOT_RUN",
+      "expected": "Score 0..1, provenance model version; unsupported không bị coi 0.",
+      "observed": "Chưa có canonical AST distance; score giữ null.",
+      "evidenceSummary": "TokenSimilarity.compareFiles",
+      "evidenceUris": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/similarity/TokenSimilarity.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/similarity/TokenSimilarity.java"
+      ]
+    },
+    {
+      "taskId": "AX-P07-03",
+      "phaseId": "P07",
+      "title": "CFG similarity",
+      "status": "NOT_RUN",
+      "expected": "Bằng chứng structural features, supported status rõ.",
+      "observed": "Chưa có graph signature distance; score giữ null.",
+      "evidenceSummary": "TokenSimilarity.compareFiles",
+      "evidenceUris": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/similarity/TokenSimilarity.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/similarity/TokenSimilarity.java"
+      ]
+    },
+    {
+      "taskId": "AX-P07-04",
+      "phaseId": "P07",
+      "title": "Behavioral probes",
+      "status": "BLOCKED",
+      "expected": "Có caveat functional equivalence; missing probe does not imply different.",
+      "observed": "Behavioral probes cần hai chương trình chạy sandbox; chưa có runtime.",
+      "evidenceSummary": "feature-matrix.md",
+      "evidenceUris": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/similarity/TokenSimilarity.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/similarity/TokenSimilarity.java"
+      ]
+    },
+    {
+      "taskId": "AX-P07-05",
+      "phaseId": "P07",
+      "title": "Fusion và calibration",
+      "status": "NOT_RUN",
+      "expected": "Không tune trên test; audit weights/model version.",
+      "observed": "Chưa huấn luyện hoặc calibration fusion, không tạo fusion score.",
+      "evidenceSummary": "experiments/RQ4/experiment.yaml",
+      "evidenceUris": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/similarity/TokenSimilarity.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/similarity/TokenSimilarity.java"
+      ]
+    },
+    {
+      "taskId": "AX-P07-06",
+      "phaseId": "P07",
+      "title": "Benchmark vs JPlag",
+      "status": "NOT_RUN",
+      "expected": "Có comparison hợp lệ; không gắn nhãn đạo văn tự động.",
+      "observed": "Chưa có JPlag và positive/negative lineage benchmark độc lập.",
+      "evidenceSummary": "experiments/RQ4/experiment.yaml",
+      "evidenceUris": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/similarity/TokenSimilarity.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/similarity/TokenSimilarity.java"
+      ]
+    },
+    {
+      "taskId": "AX-P08-01",
+      "phaseId": "P08",
+      "title": "Error taxonomy",
+      "status": "PARTIAL",
+      "expected": "Không có root-cause claim khi chỉ có output mismatch.",
+      "observed": "Tách observation/verdict và không suy root cause từ WA; chưa đủ taxonomy structural/UB/IO chuyên sâu.",
+      "evidenceSummary": "RuleFeedback; fabricatedFeedbackRejected",
+      "evidenceUris": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/feedback/RuleFeedback.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/ai/VerifiedAiFeedback.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/feedback/RuleFeedback.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/ai/VerifiedAiFeedback.java"
+      ]
+    },
+    {
+      "taskId": "AX-P08-02",
+      "phaseId": "P08",
+      "title": "Rule-based feedback VI/EN",
+      "status": "PARTIAL",
+      "expected": "Chạy offline; chính xác và không tiết lộ test bí mật ngoài policy.",
+      "observed": "Rules VI/EN offline và privacy tests đạt; compiler/sanitizer/counterexample templates chưa đầy đủ.",
+      "evidenceSummary": "RuleFeedback; EvidenceTest",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.EvidenceTest.xml",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/feedback/RuleFeedback.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/ai/VerifiedAiFeedback.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/feedback/RuleFeedback.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/ai/VerifiedAiFeedback.java"
+      ]
+    },
+    {
+      "taskId": "AX-P08-03",
+      "phaseId": "P08",
+      "title": "Optional AI adapter",
+      "status": "PASS",
+      "expected": "Không yêu cầu API cho grade; dữ liệu cá nhân không gửi nếu chưa cho phép.",
+      "observed": "Optional AI SPI mặc định không gọi provider; whitelist dữ liệu, fake provider, hallucination rejection và fallback đạt.",
+      "evidenceSummary": "AiAdapterTest",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.AiAdapterTest.xml",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/feedback/RuleFeedback.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/ai/VerifiedAiFeedback.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/feedback/RuleFeedback.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/ai/VerifiedAiFeedback.java"
+      ]
+    },
+    {
+      "taskId": "AX-P08-04",
+      "phaseId": "P08",
+      "title": "Feedback verification",
+      "status": "PASS",
+      "expected": "Confirmed factual claim có chứng cứ; unsupported flagged; không bảo đảm 100% AI truth.",
+      "observed": "Confirmed observation chỉ nhận ID/verdict/message whitelist khớp evidence; claim bịa bị từ chối.",
+      "evidenceSummary": "OrchestrationTest; AiAdapterTest",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.AiAdapterTest.xml",
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.OrchestrationTest.xml",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/feedback/RuleFeedback.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/ai/VerifiedAiFeedback.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/feedback/RuleFeedback.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/ai/VerifiedAiFeedback.java"
+      ]
+    },
+    {
+      "taskId": "AX-P08-05",
+      "phaseId": "P08",
+      "title": "Expert evaluation",
+      "status": "BLOCKED",
+      "expected": "Thống kê có mẫu/CI, không tự tuyên bố AI tốt hơn trước khi thử nghiệm.",
+      "observed": "Chưa có blind expert review, người đánh giá hoặc usefulness labels.",
+      "evidenceSummary": "experiments/RQ5/experiment.yaml",
+      "evidenceUris": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/feedback/RuleFeedback.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/ai/VerifiedAiFeedback.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/feedback/RuleFeedback.java",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/ai/VerifiedAiFeedback.java"
+      ]
+    },
+    {
+      "taskId": "AX-P09-01",
+      "phaseId": "P09",
+      "title": "Rubric Engine",
+      "status": "PARTIAL",
+      "expected": "Trọng số thay config là điểm đổi như quy tắc; không hardcode 60/15/15/10.",
+      "observed": "Weights/max/rounding/missing-policy cấu hình được; cap/penalty engine mở rộng chưa hoàn tất.",
+      "evidenceSummary": "ContractTest; OrchestrationTest",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.ContractTest.xml",
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.OrchestrationTest.xml",
+        "src/main/java/vn/edu/dlu/autograderx/application/RubricEngine.java",
+        "src/main/java/vn/edu/dlu/autograderx/cli/GradeCommand.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/application/RubricEngine.java",
+        "src/main/java/vn/edu/dlu/autograderx/cli/GradeCommand.java"
+      ]
+    },
+    {
+      "taskId": "AX-P09-02",
+      "phaseId": "P09",
+      "title": "Performance calibration",
+      "status": "PARTIAL",
+      "expected": "Không so timing từ runner khác/ASan; overhead được công bố chứ không trừ tùy ý.",
+      "observed": "Đã bỏ trừ 150 ms và không suy CPU/RSS; chưa đo startup calibration trên Docker thật.",
+      "evidenceSummary": "everyTestUsesInjectedSandboxRunner; report limitations",
+      "evidenceUris": [
+        "src/main/java/vn/edu/dlu/autograderx/application/RubricEngine.java",
+        "src/main/java/vn/edu/dlu/autograderx/cli/GradeCommand.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/application/RubricEngine.java",
+        "src/main/java/vn/edu/dlu/autograderx/cli/GradeCommand.java"
+      ]
+    },
+    {
+      "taskId": "AX-P09-03",
+      "phaseId": "P09",
+      "title": "Reliability evaluation",
+      "status": "BLOCKED",
+      "expected": "Correctness variation được cảnh báo; không gộp INFRA errors thành fail.",
+      "observed": "Repeat CLI ghi 0 supported khi Docker thiếu; chưa có N correctness repeats thực.",
+      "evidenceSummary": "reliability-observed/reliability.json",
+      "evidenceUris": [
+        "src/main/java/vn/edu/dlu/autograderx/application/RubricEngine.java",
+        "src/main/java/vn/edu/dlu/autograderx/cli/GradeCommand.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/application/RubricEngine.java",
+        "src/main/java/vn/edu/dlu/autograderx/cli/GradeCommand.java"
+      ]
+    },
+    {
+      "taskId": "AX-P09-04",
+      "phaseId": "P09",
+      "title": "Human grader agreement",
+      "status": "BLOCKED",
+      "expected": "Có signed reference provenance; không chỉ báo correlation để kết luận fairness.",
+      "observed": "Chưa có điểm reference từ người chấm độc lập; chưa đo MAE/kappa/fairness.",
+      "evidenceSummary": "experiments/RQ7/experiment.yaml",
+      "evidenceUris": [
+        "src/main/java/vn/edu/dlu/autograderx/application/RubricEngine.java",
+        "src/main/java/vn/edu/dlu/autograderx/cli/GradeCommand.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/application/RubricEngine.java",
+        "src/main/java/vn/edu/dlu/autograderx/cli/GradeCommand.java"
+      ]
+    },
+    {
+      "taskId": "AX-P09-05",
+      "phaseId": "P09",
+      "title": "Grade explain/replay/compare",
+      "status": "PARTIAL",
+      "expected": "Có lý do thay đổi điểm; replay bất khả thi nói rõ nguyên nhân.",
+      "observed": "Explain/compare/verified replay có code và hash guards; replay actual image còn bị chặn.",
+      "evidenceSummary": "GradeCommand; grade-explain CLI; EvidenceTest",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.EvidenceTest.xml",
+        "artifacts/verification/cli/commands.json",
+        "src/main/java/vn/edu/dlu/autograderx/application/RubricEngine.java",
+        "src/main/java/vn/edu/dlu/autograderx/cli/GradeCommand.java"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/application/RubricEngine.java",
+        "src/main/java/vn/edu/dlu/autograderx/cli/GradeCommand.java"
+      ]
+    },
+    {
+      "taskId": "AX-P10-01",
+      "phaseId": "P10",
+      "title": "Complete command tree",
+      "status": "PARTIAL",
+      "expected": "Mọi advertised command có help & exit; không silently no-op.",
+      "observed": "Toàn bộ nhánh quảng bá có help/status/exit; nhiều capability nghiên cứu trả UNSUPPORTED rõ ràng.",
+      "evidenceSummary": "CliTest.everyAdvertisedSubcommandHasWorkingHelp",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.CliTest.xml",
+        "artifacts/verification/cli/commands.json",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/app/LocalBatchFacade.java",
+        "docs/cli-reference.md"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/app/LocalBatchFacade.java",
+        "docs/cli-reference.md"
+      ]
+    },
+    {
+      "taskId": "AX-P10-02",
+      "phaseId": "P10",
+      "title": "Secure grade vertical slice",
+      "status": "BLOCKED",
+      "expected": "End-to-end được chứng minh bằng run evidence thực; không dùng mock để nghiệm thu E2E.",
+      "observed": "COUNT_DISTINCT chỉ chứng minh nhánh daemon off, chưa có secure compile-run E2E AC/WA/CE/TLE.",
+      "evidenceSummary": "DockerIntegrationTest skipped; observed-daemon-off",
+      "evidenceUris": [
+        "artifacts/verification/cli/commands.json",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/app/LocalBatchFacade.java",
+        "docs/cli-reference.md"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/app/LocalBatchFacade.java",
+        "docs/cli-reference.md"
+      ]
+    },
+    {
+      "taskId": "AX-P10-03",
+      "phaseId": "P10",
+      "title": "Batch grading + resume",
+      "status": "PARTIAL",
+      "expected": "Một bài lỗi không làm hỏng batch; không leak dữ liệu giữa bài.",
+      "observed": "Batch workers/resume có code; 2 bài daemon-off và retry được ghi riêng, chưa có mixed verdict/interrupt Docker.",
+      "evidenceSummary": "batch-observed; LocalBatchFacade",
+      "evidenceUris": [
+        "artifacts/verification/cli/commands.json",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/app/LocalBatchFacade.java",
+        "docs/cli-reference.md"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/app/LocalBatchFacade.java",
+        "docs/cli-reference.md"
+      ]
+    },
+    {
+      "taskId": "AX-P10-04",
+      "phaseId": "P10",
+      "title": "Exporters and formats",
+      "status": "PASS",
+      "expected": "Kết quả CLI machine-readable, Markdown dễ đọc, không phụ thuộc Excel/core.",
+      "observed": "JSON/JSONL/Markdown/CSV/SARIF exporters đã kiểm tra cấu trúc và privacy, không phụ thuộc Excel.",
+      "evidenceSummary": "EvidenceTest; export CLI logs",
+      "evidenceUris": [
+        "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.EvidenceTest.xml",
+        "artifacts/verification/cli/commands.json",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/app/LocalBatchFacade.java",
+        "docs/cli-reference.md"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/app/LocalBatchFacade.java",
+        "docs/cli-reference.md"
+      ]
+    },
+    {
+      "taskId": "AX-P10-05",
+      "phaseId": "P10",
+      "title": "Operational doctor/CI",
+      "status": "PARTIAL",
+      "expected": "Thiếu dependency trả đúng code; không giả vờ security policy đang active.",
+      "observed": "Doctor báo đúng BLOCKED; có CI Linux/Windows, chưa chạy GitHub runners hoặc inspect đầy đủ security thực.",
+      "evidenceSummary": "doctor.stdout; .github/workflows/ci.yml",
+      "evidenceUris": [
+        "artifacts/verification/cli/commands.json",
+        "src/main/java/vn/edu/dlu/autograderx/adapters/app/LocalBatchFacade.java",
+        "docs/cli-reference.md"
+      ],
+      "sourceFiles": [
+        "src/main/java/vn/edu/dlu/autograderx/adapters/app/LocalBatchFacade.java",
+        "docs/cli-reference.md"
+      ]
+    },
+    {
+      "taskId": "AX-P11-01",
+      "phaseId": "P11",
+      "title": "Preregister RQs và metrics",
+      "status": "PASS",
+      "expected": "Không thay primary metric hậu nghiệm mà không ghi amendment.",
+      "observed": "Có protocol 8 RQ, hypotheses/metrics/baselines/split/planned N/CI và seed trước thu dữ liệu nghiên cứu.",
+      "evidenceSummary": "experiments/protocol-v1.md; RQ*/experiment.yaml",
+      "evidenceUris": [
+        "experiments/protocol-v1.md",
+        "scripts/analyze_paired.py"
+      ],
+      "sourceFiles": [
+        "experiments/protocol-v1.md",
+        "scripts/analyze_paired.py"
+      ]
+    },
+    {
+      "taskId": "AX-P11-02",
+      "phaseId": "P11",
+      "title": "Run baseline và ablation",
+      "status": "BLOCKED",
+      "expected": "Mỗi record có origin, missing reason, môi trường và supported flag.",
+      "observed": "Chưa có Docker, external corpus/labels/expert reference; không có raw research records.",
+      "evidenceSummary": "RQ1-RQ8 experiment.yaml",
+      "evidenceUris": [
+        "experiments/protocol-v1.md",
+        "scripts/analyze_paired.py"
+      ],
+      "sourceFiles": [
+        "experiments/protocol-v1.md",
+        "scripts/analyze_paired.py"
+      ]
+    },
+    {
+      "taskId": "AX-P11-03",
+      "phaseId": "P11",
+      "title": "Statistical analysis",
+      "status": "NOT_RUN",
+      "expected": "Có script tái lập bảng; plots không mâu thuẫn numbers.",
+      "observed": "Có script paired analysis nhưng chưa có raw data độc lập để tính kết quả RQ.",
+      "evidenceSummary": "scripts/analyze_paired.py",
+      "evidenceUris": [
+        "experiments/protocol-v1.md",
+        "scripts/analyze_paired.py"
+      ],
+      "sourceFiles": [
+        "experiments/protocol-v1.md",
+        "scripts/analyze_paired.py"
+      ]
+    },
+    {
+      "taskId": "AX-P11-04",
+      "phaseId": "P11",
+      "title": "Threats and negative results",
+      "status": "PARTIAL",
+      "expected": "Không kết luận quá phạm vi mẫu; không bỏ negative findings.",
+      "observed": "Đã phân tích threats, unsupported và negative environment findings; sensitivity study chưa chạy.",
+      "evidenceSummary": "docs/research/threats-to-validity.md",
+      "evidenceUris": [
+        "experiments/protocol-v1.md",
+        "scripts/analyze_paired.py"
+      ],
+      "sourceFiles": [
+        "experiments/protocol-v1.md",
+        "scripts/analyze_paired.py"
+      ]
+    },
+    {
+      "taskId": "AX-P11-05",
+      "phaseId": "P11",
+      "title": "Reproduction package",
+      "status": "BLOCKED",
+      "expected": "Người khác chạy được một RQ mẫu hoặc nhận blocker kiểm chứng được.",
+      "observed": "Core reproduction có hướng dẫn; chưa replay được RQ bằng sandbox/image/dataset thực.",
+      "evidenceSummary": "docs/reproducibility.md",
+      "evidenceUris": [
+        "experiments/protocol-v1.md",
+        "scripts/analyze_paired.py"
+      ],
+      "sourceFiles": [
+        "experiments/protocol-v1.md",
+        "scripts/analyze_paired.py"
+      ]
+    },
+    {
+      "taskId": "AX-P12-01",
+      "phaseId": "P12",
+      "title": "Release packaging",
+      "status": "PARTIAL",
+      "expected": "Các bản phát hành hash khớp, fail-closed và có compatibility notes.",
+      "observed": "Có JAR/hash/launchers và smoke Linux; chưa clean install Windows/WSL2 hoặc grade thực.",
+      "evidenceSummary": "dist; jar-inventory.json; cli logs",
+      "evidenceUris": [
+        "artifacts/verification/cli/commands.json",
+        "README.md",
+        "sbom.json",
+        "docs/release-security-review.md"
+      ],
+      "sourceFiles": [
+        "README.md",
+        "sbom.json",
+        "docs/release-security-review.md"
+      ]
+    },
+    {
+      "taskId": "AX-P12-02",
+      "phaseId": "P12",
+      "title": "Security/privacy supply-chain",
+      "status": "PARTIAL",
+      "expected": "Không phát hành dữ liệu hạn chế hoặc secrets; issues minh bạch.",
+      "observed": "Có runtime SBOM, notices và kiểm tra secrets heuristic; chưa vulnerability audit hoặc license sign-off độc lập.",
+      "evidenceSummary": "sbom.json; release-security-review.md",
+      "evidenceUris": [
+        "README.md",
+        "sbom.json",
+        "docs/release-security-review.md"
+      ],
+      "sourceFiles": [
+        "README.md",
+        "sbom.json",
+        "docs/release-security-review.md"
+      ]
+    },
+    {
+      "taskId": "AX-P12-03",
+      "phaseId": "P12",
+      "title": "Tài liệu sử dụng/thiết kế",
+      "status": "PASS",
+      "expected": "Lệnh minh họa chạy được ở version tương ứng, hoặc ghi rõ future/experimental.",
+      "observed": "Tài liệu as-built ghi commands, schema, algorithms, feature matrix và blockers phù hợp bản hiện hành.",
+      "evidenceSummary": "README.md; docs/*.md",
+      "evidenceUris": [
+        "README.md",
+        "sbom.json",
+        "docs/release-security-review.md"
+      ],
+      "sourceFiles": [
+        "README.md",
+        "sbom.json",
+        "docs/release-security-review.md"
+      ]
+    },
+    {
+      "taskId": "AX-P12-04",
+      "phaseId": "P12",
+      "title": "Báo cáo nghiên cứu hoàn chỉnh",
+      "status": "PARTIAL",
+      "expected": "Kết luận dựa evidence, không tự động công bố bài báo nếu chưa qua đánh giá.",
+      "observed": "Báo cáo đã được cập nhật theo evidence; RQ1–RQ8 và independent peer review chưa hoàn tất.",
+      "evidenceSummary": "report/AutoGrader-X_BaoCao_CapNhat.docx",
+      "evidenceUris": [
+        "README.md",
+        "sbom.json",
+        "docs/release-security-review.md"
+      ],
+      "sourceFiles": [
+        "README.md",
+        "sbom.json",
+        "docs/release-security-review.md"
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "phaseId": "P00",
+      "status": "PARTIAL",
+      "pass": 2,
+      "total": 4,
+      "counts": {
+        "PASS": 2,
+        "PARTIAL": 2
+      }
+    },
+    {
+      "phaseId": "P01",
+      "status": "PARTIAL",
+      "pass": 3,
+      "total": 5,
+      "counts": {
+        "PARTIAL": 2,
+        "PASS": 3
+      }
+    },
+    {
+      "phaseId": "P02",
+      "status": "PARTIAL",
+      "pass": 2,
+      "total": 7,
+      "counts": {
+        "PASS": 2,
+        "PARTIAL": 2,
+        "BLOCKED": 2,
+        "NOT_RUN": 1
+      }
+    },
+    {
+      "phaseId": "P03",
+      "status": "PARTIAL",
+      "pass": 1,
+      "total": 6,
+      "counts": {
+        "PARTIAL": 5,
+        "PASS": 1
+      }
+    },
+    {
+      "phaseId": "P04",
+      "status": "PARTIAL",
+      "pass": 0,
+      "total": 5,
+      "counts": {
+        "BLOCKED": 3,
+        "PARTIAL": 1,
+        "NOT_RUN": 1
+      }
+    },
+    {
+      "phaseId": "P05",
+      "status": "PARTIAL",
+      "pass": 0,
+      "total": 5,
+      "counts": {
+        "PARTIAL": 5
+      }
+    },
+    {
+      "phaseId": "P06",
+      "status": "PARTIAL",
+      "pass": 1,
+      "total": 5,
+      "counts": {
+        "NOT_RUN": 3,
+        "PASS": 1,
+        "PARTIAL": 1
+      }
+    },
+    {
+      "phaseId": "P07",
+      "status": "PARTIAL",
+      "pass": 0,
+      "total": 6,
+      "counts": {
+        "PARTIAL": 1,
+        "NOT_RUN": 4,
+        "BLOCKED": 1
+      }
+    },
+    {
+      "phaseId": "P08",
+      "status": "PARTIAL",
+      "pass": 2,
+      "total": 5,
+      "counts": {
+        "PARTIAL": 2,
+        "PASS": 2,
+        "BLOCKED": 1
+      }
+    },
+    {
+      "phaseId": "P09",
+      "status": "PARTIAL",
+      "pass": 0,
+      "total": 5,
+      "counts": {
+        "PARTIAL": 3,
+        "BLOCKED": 2
+      }
+    },
+    {
+      "phaseId": "P10",
+      "status": "PARTIAL",
+      "pass": 1,
+      "total": 5,
+      "counts": {
+        "PARTIAL": 3,
+        "BLOCKED": 1,
+        "PASS": 1
+      }
+    },
+    {
+      "phaseId": "P11",
+      "status": "PARTIAL",
+      "pass": 1,
+      "total": 5,
+      "counts": {
+        "PASS": 1,
+        "BLOCKED": 2,
+        "NOT_RUN": 1,
+        "PARTIAL": 1
+      }
+    },
+    {
+      "phaseId": "P12",
+      "status": "PARTIAL",
+      "pass": 1,
+      "total": 4,
+      "counts": {
+        "PARTIAL": 3,
+        "PASS": 1
+      }
+    }
+  ],
+  "researchObservedSampleSize": 0,
+  "coreTestCount": 75,
+  "baselineTrustedTestCount": 16,
+  "cliChecks": 26
+}

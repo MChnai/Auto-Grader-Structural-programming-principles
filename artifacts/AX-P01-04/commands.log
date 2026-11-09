@@ -1,0 +1,4 @@
+Task status: PASS
+Shared executed command index: ../verification/cli/commands.json
+Build logs: ../verification/logs/final-core-build.log
+No C++ submission was compiled or executed on host.

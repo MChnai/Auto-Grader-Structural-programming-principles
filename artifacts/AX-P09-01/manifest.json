@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "taskId": "AX-P09-01",
+  "commit": "5f329d715680a0820e3fd9c038d71f337df697e3",
+  "files": {
+    "commands.log": "42830b3b3b439c5ac06416f4c1860c965c0cdc61f5ea686a7165d6afabb1a323",
+    "implementation.md": "4c838cadd54dd13da59a4d825cb3b9db140645d54a1cf6d87df6952ea7062f51",
+    "observed-results.json": "53530a06426d34c1fae2b921fdd4fd5ab48528cb1485a79571c785c7e209430c",
+    "request.md": "fa8e6ed9739768aa85cb43bf5fec1b3b85f3e5cdbeb325a48840b020bfd5d0b7",
+    "conclusion.md": "33c0202cc7cc453575464f20eeb44eaf40f2a575774e4a3c2cd163b0177a1112"
+  },
+  "evidenceIndex": [
+    "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.ContractTest.xml",
+    "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.OrchestrationTest.xml",
+    "src/main/java/vn/edu/dlu/autograderx/application/RubricEngine.java",
+    "src/main/java/vn/edu/dlu/autograderx/cli/GradeCommand.java"
+  ],
+  "researchDataObserved": false
+}

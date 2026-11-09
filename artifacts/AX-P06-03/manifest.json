@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "taskId": "AX-P06-03",
+  "commit": "5f329d715680a0820e3fd9c038d71f337df697e3",
+  "files": {
+    "commands.log": "ac0f4601d42681261a546f1391b646b4031c342896f2361b16874ec4827fc3a3",
+    "implementation.md": "7124f4745fffbe62621ad39f6b5357ffadf2c1910a724c3730779e9208349c8c",
+    "observed-results.json": "888350bb971d6bc5a3908d8e5b525d61187f3725c253ee86fc13f1ec38593bcc",
+    "request.md": "6d0de32725830f38c3a40ce6c9b24e671375ad166941b581c0efbad83bfc4634",
+    "conclusion.md": "1f3d1342616bb5732bd8a58323a0259f721667002f0530df7e4171f84bca5768"
+  },
+  "evidenceIndex": [
+    "artifacts/verification/core-tests/TEST-vn.edu.dlu.autograderx.SelectionSimilarityTest.xml",
+    "src/main/java/vn/edu/dlu/autograderx/application/TestSelector.java",
+    "src/main/java/vn/edu/dlu/autograderx/application/AdaptiveSelector.java"
+  ],
+  "researchDataObserved": false
+}
